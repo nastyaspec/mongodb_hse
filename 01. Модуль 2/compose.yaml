@@ -1,0 +1,27 @@
+name: mongodb-hse
+services:
+  mongo:
+    image: mongo:8.0
+    ports:
+      - "127.0.0.1:27017:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_INITDB_ROOT_USERNAME:?required}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_INITDB_ROOT_PASSWORD:?required}
+      HSE_PASSWORD: ${HSE_PASSWORD:?required}
+    volumes:
+      - data:/data/db
+      - ./init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test:
+        - CMD
+        - mongosh
+        - --quiet
+        - hse_academic_records
+        - --eval
+        - 'if (!db.auth("hse_user", process.env.HSE_PASSWORD).ok || db.runCommand({ping:1}).ok !== 1) quit(1)'
+      interval: 10s
+      timeout: 8s
+      start_period: 25s
+      retries: 6
+volumes:
+  data:
