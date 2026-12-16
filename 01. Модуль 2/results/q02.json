@@ -1,0 +1,203 @@
+{
+  "parameters": {
+    "program": "DE",
+    "year": "2026/2027",
+    "study_year": 1,
+    "half": 1,
+    "student": "S001",
+    "course": "C01"
+  },
+  "count": 1,
+  "rows": [
+    {
+      "course": "Алгоритмический инструментарий",
+      "controls": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "module": 1,
+          "kind": "independent",
+          "weight": 10,
+          "final": false,
+          "due_at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "original": {
+            "control_id": {
+              "$oid": "517e10a287ca20949a551322"
+            },
+            "state": "graded",
+            "at": {
+              "$date": "2026-09-10T07:00:00Z"
+            },
+            "teacher_id": {
+              "$oid": "5c31e2ea1b75316addf6380a"
+            },
+            "score": 8
+          },
+          "effective": {
+            "control_id": {
+              "$oid": "517e10a287ca20949a551322"
+            },
+            "state": "graded",
+            "at": {
+              "$date": "2026-09-10T07:00:00Z"
+            },
+            "teacher_id": {
+              "$oid": "5c31e2ea1b75316addf6380a"
+            },
+            "score": 8
+          }
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "module": 1,
+          "kind": "oral",
+          "weight": 20,
+          "final": false,
+          "due_at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "original": {
+            "control_id": {
+              "$oid": "95a22ed8c53868f37088591d"
+            },
+            "state": "graded",
+            "at": {
+              "$date": "2026-09-24T07:00:00Z"
+            },
+            "teacher_id": {
+              "$oid": "5c31e2ea1b75316addf6380a"
+            },
+            "score": 7
+          },
+          "effective": {
+            "control_id": {
+              "$oid": "95a22ed8c53868f37088591d"
+            },
+            "state": "graded",
+            "at": {
+              "$date": "2026-09-24T07:00:00Z"
+            },
+            "teacher_id": {
+              "$oid": "5c31e2ea1b75316addf6380a"
+            },
+            "score": 7
+          }
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "module": 1,
+          "kind": "project",
+          "weight": 30,
+          "final": false,
+          "due_at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "original": {
+            "control_id": {
+              "$oid": "dc598d5fb99f41bc1e954aab"
+            },
+            "state": "graded",
+            "at": {
+              "$date": "2026-10-14T07:00:00Z"
+            },
+            "teacher_id": {
+              "$oid": "5c31e2ea1b75316addf6380a"
+            },
+            "score": 9
+          },
+          "effective": {
+            "control_id": {
+              "$oid": "dc598d5fb99f41bc1e954aab"
+            },
+            "state": "graded",
+            "at": {
+              "$date": "2026-10-14T07:00:00Z"
+            },
+            "teacher_id": {
+              "$oid": "5c31e2ea1b75316addf6380a"
+            },
+            "score": 9
+          }
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "module": 1,
+          "kind": "exam",
+          "weight": 40,
+          "final": true,
+          "minimum": 4,
+          "due_at": {
+            "$date": "2026-10-26T07:00:00Z"
+          },
+          "original": {
+            "control_id": {
+              "$oid": "3bb177ce2407c0fcbccd5a5f"
+            },
+            "state": "graded",
+            "at": {
+              "$date": "2026-10-26T07:00:00Z"
+            },
+            "teacher_id": {
+              "$oid": "5c31e2ea1b75316addf6380a"
+            },
+            "score": 2
+          },
+          "effective": {
+            "control_id": {
+              "$oid": "3bb177ce2407c0fcbccd5a5f"
+            },
+            "state": "graded",
+            "score": 7,
+            "teacher_id": {
+              "$oid": "5c31e2ea1b75316addf6380a"
+            },
+            "at": {
+              "$date": "2027-01-11T06:00:00Z"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "rule": "weights",
+      "expected": [
+        10,
+        20,
+        30,
+        40
+      ],
+      "actual": [
+        10,
+        20,
+        30,
+        40
+      ],
+      "pass": true
+    },
+    {
+      "rule": "replacement",
+      "expected": [
+        2,
+        7
+      ],
+      "actual": [
+        2,
+        7
+      ],
+      "pass": true
+    }
+  ],
+  "discrepancies": [],
+  "status": "ok"
+}

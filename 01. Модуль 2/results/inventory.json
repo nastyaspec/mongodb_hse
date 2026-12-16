@@ -1,0 +1,401 @@
+[
+  {
+    "collection": "academic_years",
+    "name": "_id_",
+    "key": {
+      "_id": 1
+    },
+    "type": "B-tree",
+    "unique": true,
+    "partial": null,
+    "multikey": false,
+    "paths": null,
+    "bytes": 20480,
+    "purpose": "Идентификатор документа и соединения",
+    "queries": "01–22"
+  },
+  {
+    "collection": "academic_years",
+    "name": "uq_year",
+    "key": {
+      "label": 1
+    },
+    "type": "B-tree",
+    "unique": true,
+    "partial": null,
+    "multikey": false,
+    "paths": {
+      "label": []
+    },
+    "bytes": 20480,
+    "purpose": "Календарь по обозначению",
+    "queries": "06,14"
+  },
+  {
+    "collection": "course_offerings",
+    "name": "_id_",
+    "key": {
+      "_id": 1
+    },
+    "type": "B-tree",
+    "unique": true,
+    "partial": null,
+    "multikey": false,
+    "paths": null,
+    "bytes": 20480,
+    "purpose": "Идентификатор документа и соединения",
+    "queries": "01–22"
+  },
+  {
+    "collection": "course_offerings",
+    "name": "uq_delivery",
+    "key": {
+      "program_id": 1,
+      "course_id": 1
+    },
+    "type": "B-tree",
+    "unique": true,
+    "partial": null,
+    "multikey": false,
+    "paths": {
+      "program_id": [],
+      "course_id": []
+    },
+    "bytes": 20480,
+    "purpose": "Одна реализация на позицию плана",
+    "queries": "07–09,13–20"
+  },
+  {
+    "collection": "course_offerings",
+    "name": "ix_teacher_year",
+    "key": {
+      "teacher_ids": 1,
+      "year_id": 1
+    },
+    "type": "B-tree",
+    "unique": false,
+    "partial": null,
+    "multikey": true,
+    "paths": {
+      "teacher_ids": [
+        "teacher_ids"
+      ],
+      "year_id": []
+    },
+    "bytes": 20480,
+    "purpose": "Выбор назначений по преподавателю и году",
+    "queries": "08,09,13 (поиск перед ведомостью)"
+  },
+  {
+    "collection": "courses",
+    "name": "_id_",
+    "key": {
+      "_id": 1
+    },
+    "type": "B-tree",
+    "unique": true,
+    "partial": null,
+    "multikey": false,
+    "paths": null,
+    "bytes": 20480,
+    "purpose": "Идентификатор документа и соединения",
+    "queries": "01–22"
+  },
+  {
+    "collection": "courses",
+    "name": "uq_course",
+    "key": {
+      "code": 1
+    },
+    "type": "B-tree",
+    "unique": true,
+    "partial": null,
+    "multikey": false,
+    "paths": {
+      "code": []
+    },
+    "bytes": 20480,
+    "purpose": "Код дисциплины",
+    "queries": "02,08,13"
+  },
+  {
+    "collection": "enrollments",
+    "name": "_id_",
+    "key": {
+      "_id": 1
+    },
+    "type": "B-tree",
+    "unique": true,
+    "partial": null,
+    "multikey": false,
+    "paths": null,
+    "bytes": 40960,
+    "purpose": "Идентификатор документа и соединения",
+    "queries": "01–22"
+  },
+  {
+    "collection": "enrollments",
+    "name": "uq_enrollment",
+    "key": {
+      "student_id": 1,
+      "offering_id": 1
+    },
+    "type": "B-tree",
+    "unique": true,
+    "partial": null,
+    "multikey": false,
+    "paths": {
+      "student_id": [],
+      "offering_id": []
+    },
+    "bytes": 77824,
+    "purpose": "Одна запись на пару, книжка",
+    "queries": "01–07,10–12,14–16,19,21,22"
+  },
+  {
+    "collection": "enrollments",
+    "name": "ix_sheet",
+    "key": {
+      "offering_id": 1,
+      "student_id": 1
+    },
+    "type": "B-tree",
+    "unique": false,
+    "partial": null,
+    "multikey": false,
+    "paths": {
+      "offering_id": [],
+      "student_id": []
+    },
+    "bytes": 40960,
+    "purpose": "Строки реализации",
+    "queries": "08,09,13,17,18,20"
+  },
+  {
+    "collection": "enrollments",
+    "name": "ix_debt",
+    "key": {
+      "student_id": 1
+    },
+    "type": "B-tree",
+    "unique": false,
+    "partial": {
+      "status": "debt"
+    },
+    "multikey": false,
+    "paths": {
+      "student_id": []
+    },
+    "bytes": 20480,
+    "purpose": "Открытые долги",
+    "queries": "04,16"
+  },
+  {
+    "collection": "programs",
+    "name": "_id_",
+    "key": {
+      "_id": 1
+    },
+    "type": "B-tree",
+    "unique": true,
+    "partial": null,
+    "multikey": false,
+    "paths": null,
+    "bytes": 20480,
+    "purpose": "Идентификатор документа и соединения",
+    "queries": "01–22"
+  },
+  {
+    "collection": "programs",
+    "name": "uq_program",
+    "key": {
+      "code": 1,
+      "year_id": 1,
+      "study_year": 1
+    },
+    "type": "B-tree",
+    "unique": true,
+    "partial": null,
+    "multikey": false,
+    "paths": {
+      "code": [],
+      "year_id": [],
+      "study_year": []
+    },
+    "bytes": 20480,
+    "purpose": "Когорта",
+    "queries": "06,14–20"
+  },
+  {
+    "collection": "students",
+    "name": "_id_",
+    "key": {
+      "_id": 1
+    },
+    "type": "B-tree",
+    "unique": true,
+    "partial": null,
+    "multikey": false,
+    "paths": null,
+    "bytes": 20480,
+    "purpose": "Идентификатор документа и соединения",
+    "queries": "01–22"
+  },
+  {
+    "collection": "students",
+    "name": "uq_student",
+    "key": {
+      "student_no": 1
+    },
+    "type": "B-tree",
+    "unique": true,
+    "partial": null,
+    "multikey": false,
+    "paths": {
+      "student_no": []
+    },
+    "bytes": 20480,
+    "purpose": "Студенческий номер",
+    "queries": "01–07,22"
+  },
+  {
+    "collection": "students",
+    "name": "ix_cohort",
+    "key": {
+      "program_id": 1,
+      "group_id": 1
+    },
+    "type": "B-tree",
+    "unique": false,
+    "partial": null,
+    "multikey": false,
+    "paths": {
+      "program_id": [],
+      "group_id": []
+    },
+    "bytes": 20480,
+    "purpose": "Программа и группа",
+    "queries": "08,14–16,19"
+  },
+  {
+    "collection": "teachers",
+    "name": "_id_",
+    "key": {
+      "_id": 1
+    },
+    "type": "B-tree",
+    "unique": true,
+    "partial": null,
+    "multikey": false,
+    "paths": null,
+    "bytes": 20480,
+    "purpose": "Идентификатор документа и соединения",
+    "queries": "01–22"
+  },
+  {
+    "collection": "teachers",
+    "name": "uq_teacher",
+    "key": {
+      "teacher_no": 1
+    },
+    "type": "B-tree",
+    "unique": true,
+    "partial": null,
+    "multikey": false,
+    "paths": {
+      "teacher_no": []
+    },
+    "bytes": 20480,
+    "purpose": "Табельный номер",
+    "queries": "08–13,21"
+  },
+  {
+    "collection": "demo_6b216708d2b9074134250ed1",
+    "name": "_id_",
+    "key": {
+      "_id": 1
+    },
+    "type": "B-tree",
+    "unique": true,
+    "partial": null,
+    "multikey": false,
+    "paths": null,
+    "bytes": 4096,
+    "purpose": "Идентификатор документа и соединения",
+    "queries": "01–22"
+  },
+  {
+    "collection": "demo_6b216708d2b9074134250ed1",
+    "name": "uq_enrollment",
+    "key": {
+      "student_id": 1,
+      "offering_id": 1
+    },
+    "type": "B-tree",
+    "unique": true,
+    "partial": null,
+    "multikey": false,
+    "paths": {
+      "student_id": [],
+      "offering_id": []
+    },
+    "bytes": 4096,
+    "purpose": "Одна запись на пару, книжка",
+    "queries": "01–07,10–12,14–16,19,21,22"
+  },
+  {
+    "collection": "demo_6b216708d2b9074134250ed1",
+    "name": "ix_sheet",
+    "key": {
+      "offering_id": 1,
+      "student_id": 1
+    },
+    "type": "B-tree",
+    "unique": false,
+    "partial": null,
+    "multikey": false,
+    "paths": {
+      "offering_id": [],
+      "student_id": []
+    },
+    "bytes": 4096,
+    "purpose": "Строки реализации",
+    "queries": "08,09,13,17,18,20"
+  },
+  {
+    "collection": "demo_6b216708d2b9074134250ed1",
+    "name": "ix_debt",
+    "key": {
+      "student_id": 1
+    },
+    "type": "B-tree",
+    "unique": false,
+    "partial": {
+      "status": "debt"
+    },
+    "multikey": false,
+    "paths": {
+      "student_id": []
+    },
+    "bytes": 4096,
+    "purpose": "Открытые долги",
+    "queries": "04,16"
+  },
+  {
+    "collection": "demo_6b216708d2b9074134250ed1",
+    "name": "single",
+    "key": {
+      "offering_id": 1
+    },
+    "type": "B-tree",
+    "unique": false,
+    "partial": null,
+    "multikey": false,
+    "paths": {
+      "offering_id": []
+    },
+    "bytes": 24576,
+    "purpose": "Эксперимент по префиксу",
+    "queries": "08,09"
+  }
+]

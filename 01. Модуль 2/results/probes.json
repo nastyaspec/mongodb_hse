@@ -1,0 +1,74 @@
+{
+  "source": "in-memory copies",
+  "detected": 10,
+  "expected_violations": [
+    {
+      "id": "00504e8568df11d6383fcb39",
+      "rule": "base raw",
+      "expected": 3.9,
+      "actual": 99
+    },
+    {
+      "id": "1204b51b7a5359c2a185f474",
+      "rule": "five days",
+      "expected": true,
+      "actual": false
+    },
+    {
+      "id": "1204b51b7a5359c2a185f474",
+      "rule": "commission",
+      "expected": true,
+      "actual": false
+    },
+    {
+      "id": "1204b51b7a5359c2a185f474",
+      "rule": "failed predecessor",
+      "expected": false,
+      "actual": true
+    },
+    {
+      "id": "0738297d67b31624d121d1fc",
+      "rule": "initial signed",
+      "expected": {
+        "passed": true
+      },
+      "actual": {
+        "score": 7
+      }
+    },
+    {
+      "id": "1204b51b7a5359c2a185f474",
+      "rule": "current",
+      "expected": {
+        "score": 4
+      },
+      "actual": {
+        "score": 99
+      }
+    },
+    {
+      "id": "0f14bd0edba1669df9b2c3c9",
+      "rule": "permission",
+      "expected": true,
+      "actual": false
+    },
+    {
+      "id": "00504e8568df11d6383fcb39",
+      "rule": "last session",
+      "expected": true,
+      "actual": false
+    },
+    {
+      "id": "00504e8568df11d6383fcb39",
+      "rule": "event bounds",
+      "expected": true,
+      "actual": false
+    },
+    {
+      "id": "00504e8568df11d6383fcb39",
+      "rule": "enrollment references",
+      "expected": true,
+      "actual": false
+    }
+  ]
+}

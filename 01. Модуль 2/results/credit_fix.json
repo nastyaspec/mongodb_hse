@@ -1,0 +1,41 @@
+{
+  "changes": [
+    {
+      "_id": {
+        "$oid": "2a7b6c2eae86ac2e4bea91e9"
+      },
+      "from": 7,
+      "to": 5,
+      "course": "C02",
+      "modified": 1
+    },
+    {
+      "_id": {
+        "$oid": "65432acebe355f9c0ce0e336"
+      },
+      "from": 7,
+      "to": 5,
+      "course": "C16",
+      "modified": 1
+    },
+    {
+      "_id": {
+        "$oid": "7e3e90ae39beea72ad83f991"
+      },
+      "from": 5,
+      "to": 7,
+      "course": "C13",
+      "modified": 1
+    },
+    {
+      "_id": {
+        "$oid": "c43e2c06807a29139434a6f0"
+      },
+      "from": 5,
+      "to": 7,
+      "course": "C15",
+      "modified": 1
+    }
+  ],
+  "final": "ac3173e9eb4dc9ac05a8d4b2133bcc0c2e42fa9921ad2b7dff8e23353f296f47"
+}

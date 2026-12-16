@@ -1,0 +1,132 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "hse_academic.demo_6b216708d2b9074134250ed1",
+    "parsedQuery": {
+      "$and": [
+        {
+          "offering_id": {
+            "$eq": {
+              "$oid": "87d128976aefc06970e12b01"
+            }
+          }
+        },
+        {
+          "student_id": {
+            "$eq": {
+              "$oid": "395a869a9598d8afaf9324cc"
+            }
+          }
+        }
+      ]
+    },
+    "indexFilterSet": false,
+    "queryHash": "0601E107",
+    "planCacheShapeHash": "0601E107",
+    "planCacheKey": "FDFF02C9",
+    "optimizationTimeMillis": 0,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "COLLSCAN",
+      "filter": {
+        "$and": [
+          {
+            "offering_id": {
+              "$eq": {
+                "$oid": "87d128976aefc06970e12b01"
+              }
+            }
+          },
+          {
+            "student_id": {
+              "$eq": {
+                "$oid": "395a869a9598d8afaf9324cc"
+              }
+            }
+          }
+        ]
+      },
+      "direction": "forward"
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 1,
+    "executionTimeMillis": 0,
+    "totalKeysExamined": 0,
+    "totalDocsExamined": 1200,
+    "executionStages": {
+      "isCached": false,
+      "stage": "COLLSCAN",
+      "filter": {
+        "$and": [
+          {
+            "offering_id": {
+              "$eq": {
+                "$oid": "87d128976aefc06970e12b01"
+              }
+            }
+          },
+          {
+            "student_id": {
+              "$eq": {
+                "$oid": "395a869a9598d8afaf9324cc"
+              }
+            }
+          }
+        ]
+      },
+      "nReturned": 1,
+      "executionTimeMillisEstimate": 0,
+      "works": 1201,
+      "advanced": 1,
+      "needTime": 1199,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "direction": "forward",
+      "docsExamined": 1200
+    }
+  },
+  "queryShapeHash": "A352E8B01A6E0D5B1EDDC7AF3F48F617344A92E79283AE42E01091E532097E85",
+  "command": {
+    "find": "demo_6b216708d2b9074134250ed1",
+    "filter": {
+      "student_id": {
+        "$oid": "395a869a9598d8afaf9324cc"
+      },
+      "offering_id": {
+        "$oid": "87d128976aefc06970e12b01"
+      }
+    },
+    "hint": {
+      "$natural": 1
+    },
+    "$db": "hse_academic"
+  },
+  "serverInfo": {
+    "host": "4986ea77d821",
+    "port": 27017,
+    "version": "8.0.40",
+    "gitVersion": "64a02417d09c0fed482bc8ac72ac57125884961e"
+  },
+  "serverParameters": {
+    "internalQueryFacetBufferSizeBytes": 104857600,
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+    "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryMaxAddToSetBytes": 104857600,
+    "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1
+}

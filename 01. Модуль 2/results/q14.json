@@ -1,0 +1,1276 @@
+{
+  "parameters": {
+    "program": "DE",
+    "year": "2026/2027",
+    "study_year": 1,
+    "half": 1
+  },
+  "count": 40,
+  "rows": [
+    {
+      "_id": "S020",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 31,
+      "coefficient": {
+        "$numberDecimal": "0.9354838709677419354838709677419355"
+      },
+      "after": {
+        "K": 281,
+        "score": {
+          "$numberDecimal": "262.8709677419354838709677419354839"
+        },
+        "start": 1,
+        "end": 1
+      },
+      "before": {
+        "K": 281,
+        "score": {
+          "$numberDecimal": "262.8709677419354838709677419354839"
+        },
+        "start": 1,
+        "end": 1
+      }
+    },
+    {
+      "_id": "S030",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 29,
+      "coefficient": {
+        "$numberDecimal": "1"
+      },
+      "after": {
+        "K": 255,
+        "score": {
+          "$numberDecimal": "255"
+        },
+        "start": 2,
+        "end": 2
+      },
+      "before": {
+        "K": 255,
+        "score": {
+          "$numberDecimal": "255"
+        },
+        "start": 2,
+        "end": 2
+      }
+    },
+    {
+      "_id": "S019",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 29,
+      "coefficient": {
+        "$numberDecimal": "1"
+      },
+      "after": {
+        "K": 253,
+        "score": {
+          "$numberDecimal": "253"
+        },
+        "start": 3,
+        "end": 3
+      },
+      "before": {
+        "K": 253,
+        "score": {
+          "$numberDecimal": "253"
+        },
+        "start": 3,
+        "end": 3
+      }
+    },
+    {
+      "_id": "S025",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 31,
+      "coefficient": {
+        "$numberDecimal": "0.9354838709677419354838709677419355"
+      },
+      "after": {
+        "K": 264,
+        "score": {
+          "$numberDecimal": "246.9677419354838709677419354838710"
+        },
+        "start": 4,
+        "end": 4
+      },
+      "before": {
+        "K": 264,
+        "score": {
+          "$numberDecimal": "246.9677419354838709677419354838710"
+        },
+        "start": 4,
+        "end": 4
+      }
+    },
+    {
+      "_id": "S035",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 31,
+      "coefficient": {
+        "$numberDecimal": "0.9354838709677419354838709677419355"
+      },
+      "after": {
+        "K": 260,
+        "score": {
+          "$numberDecimal": "243.2258064516129032258064516129032"
+        },
+        "start": 5,
+        "end": 5
+      },
+      "before": {
+        "K": 260,
+        "score": {
+          "$numberDecimal": "243.2258064516129032258064516129032"
+        },
+        "start": 5,
+        "end": 5
+      }
+    },
+    {
+      "_id": "S024",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 29,
+      "coefficient": {
+        "$numberDecimal": "1"
+      },
+      "after": {
+        "K": 241,
+        "score": {
+          "$numberDecimal": "241"
+        },
+        "start": 6,
+        "end": 6
+      },
+      "before": {
+        "K": 241,
+        "score": {
+          "$numberDecimal": "241"
+        },
+        "start": 6,
+        "end": 6
+      }
+    },
+    {
+      "_id": "S040",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 29,
+      "coefficient": {
+        "$numberDecimal": "1"
+      },
+      "after": {
+        "K": 237,
+        "score": {
+          "$numberDecimal": "237"
+        },
+        "start": 7,
+        "end": 7
+      },
+      "before": {
+        "K": 237,
+        "score": {
+          "$numberDecimal": "237"
+        },
+        "start": 7,
+        "end": 7
+      }
+    },
+    {
+      "_id": "S028",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 29,
+      "coefficient": {
+        "$numberDecimal": "1"
+      },
+      "after": {
+        "K": 236,
+        "score": {
+          "$numberDecimal": "236"
+        },
+        "start": 8,
+        "end": 9
+      },
+      "before": {
+        "K": 236,
+        "score": {
+          "$numberDecimal": "236"
+        },
+        "start": 8,
+        "end": 8
+      }
+    },
+    {
+      "_id": "S029",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 29,
+      "coefficient": {
+        "$numberDecimal": "1"
+      },
+      "after": {
+        "K": 236,
+        "score": {
+          "$numberDecimal": "236"
+        },
+        "start": 8,
+        "end": 9
+      },
+      "before": {
+        "K": 191,
+        "score": {
+          "$numberDecimal": "191"
+        },
+        "start": 24,
+        "end": 24
+      }
+    },
+    {
+      "_id": "S031",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 31,
+      "coefficient": {
+        "$numberDecimal": "0.9354838709677419354838709677419355"
+      },
+      "after": {
+        "K": 243,
+        "score": {
+          "$numberDecimal": "227.3225806451612903225806451612903"
+        },
+        "start": 10,
+        "end": 10
+      },
+      "before": {
+        "K": 243,
+        "score": {
+          "$numberDecimal": "227.3225806451612903225806451612903"
+        },
+        "start": 9,
+        "end": 9
+      }
+    },
+    {
+      "_id": "S015",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 29,
+      "coefficient": {
+        "$numberDecimal": "1"
+      },
+      "after": {
+        "K": 227,
+        "score": {
+          "$numberDecimal": "227"
+        },
+        "start": 11,
+        "end": 11
+      },
+      "before": {
+        "K": 227,
+        "score": {
+          "$numberDecimal": "227"
+        },
+        "start": 10,
+        "end": 10
+      }
+    },
+    {
+      "_id": "S010",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 29,
+      "coefficient": {
+        "$numberDecimal": "1"
+      },
+      "after": {
+        "K": 226,
+        "score": {
+          "$numberDecimal": "226"
+        },
+        "start": 12,
+        "end": 12
+      },
+      "before": {
+        "K": 226,
+        "score": {
+          "$numberDecimal": "226"
+        },
+        "start": 11,
+        "end": 11
+      }
+    },
+    {
+      "_id": "S036",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 31,
+      "coefficient": {
+        "$numberDecimal": "0.9354838709677419354838709677419355"
+      },
+      "after": {
+        "K": 237,
+        "score": {
+          "$numberDecimal": "221.7096774193548387096774193548387"
+        },
+        "start": 13,
+        "end": 13
+      },
+      "before": {
+        "K": 237,
+        "score": {
+          "$numberDecimal": "221.7096774193548387096774193548387"
+        },
+        "start": 12,
+        "end": 12
+      }
+    },
+    {
+      "_id": "S023",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 29,
+      "coefficient": {
+        "$numberDecimal": "1"
+      },
+      "after": {
+        "K": 220,
+        "score": {
+          "$numberDecimal": "220"
+        },
+        "start": 14,
+        "end": 14
+      },
+      "before": {
+        "K": 220,
+        "score": {
+          "$numberDecimal": "220"
+        },
+        "start": 13,
+        "end": 13
+      }
+    },
+    {
+      "_id": "S022",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 31,
+      "coefficient": {
+        "$numberDecimal": "0.9354838709677419354838709677419355"
+      },
+      "after": {
+        "K": 229,
+        "score": {
+          "$numberDecimal": "214.2258064516129032258064516129032"
+        },
+        "start": 15,
+        "end": 15
+      },
+      "before": {
+        "K": 229,
+        "score": {
+          "$numberDecimal": "214.2258064516129032258064516129032"
+        },
+        "start": 14,
+        "end": 14
+      }
+    },
+    {
+      "_id": "S039",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 29,
+      "coefficient": {
+        "$numberDecimal": "1"
+      },
+      "after": {
+        "K": 214,
+        "score": {
+          "$numberDecimal": "214"
+        },
+        "start": 16,
+        "end": 16
+      },
+      "before": {
+        "K": 214,
+        "score": {
+          "$numberDecimal": "214"
+        },
+        "start": 15,
+        "end": 15
+      }
+    },
+    {
+      "_id": "S037",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 31,
+      "coefficient": {
+        "$numberDecimal": "0.9354838709677419354838709677419355"
+      },
+      "after": {
+        "K": 228,
+        "score": {
+          "$numberDecimal": "213.2903225806451612903225806451613"
+        },
+        "start": 17,
+        "end": 17
+      },
+      "before": {
+        "K": 228,
+        "score": {
+          "$numberDecimal": "213.2903225806451612903225806451613"
+        },
+        "start": 16,
+        "end": 16
+      }
+    },
+    {
+      "_id": "S007",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 29,
+      "coefficient": {
+        "$numberDecimal": "1"
+      },
+      "after": {
+        "K": 205,
+        "score": {
+          "$numberDecimal": "205"
+        },
+        "start": 18,
+        "end": 18
+      },
+      "before": {
+        "K": 205,
+        "score": {
+          "$numberDecimal": "205"
+        },
+        "start": 17,
+        "end": 17
+      }
+    },
+    {
+      "_id": "S021",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 31,
+      "coefficient": {
+        "$numberDecimal": "0.9354838709677419354838709677419355"
+      },
+      "after": {
+        "K": 217,
+        "score": {
+          "$numberDecimal": "203"
+        },
+        "start": 19,
+        "end": 20
+      },
+      "before": {
+        "K": 217,
+        "score": {
+          "$numberDecimal": "203"
+        },
+        "start": 18,
+        "end": 19
+      }
+    },
+    {
+      "_id": "S033",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 29,
+      "coefficient": {
+        "$numberDecimal": "1"
+      },
+      "after": {
+        "K": 203,
+        "score": {
+          "$numberDecimal": "203"
+        },
+        "start": 19,
+        "end": 20
+      },
+      "before": {
+        "K": 203,
+        "score": {
+          "$numberDecimal": "203"
+        },
+        "start": 18,
+        "end": 19
+      }
+    },
+    {
+      "_id": "S032",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 31,
+      "coefficient": {
+        "$numberDecimal": "0.9354838709677419354838709677419355"
+      },
+      "after": {
+        "K": 212,
+        "score": {
+          "$numberDecimal": "198.3225806451612903225806451612903"
+        },
+        "start": 21,
+        "end": 21
+      },
+      "before": {
+        "K": 212,
+        "score": {
+          "$numberDecimal": "198.3225806451612903225806451612903"
+        },
+        "start": 20,
+        "end": 20
+      }
+    },
+    {
+      "_id": "S006",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 29,
+      "coefficient": {
+        "$numberDecimal": "1"
+      },
+      "after": {
+        "K": 195,
+        "score": {
+          "$numberDecimal": "195"
+        },
+        "start": 22,
+        "end": 22
+      },
+      "before": {
+        "K": 195,
+        "score": {
+          "$numberDecimal": "195"
+        },
+        "start": 21,
+        "end": 21
+      }
+    },
+    {
+      "_id": "S008",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 31,
+      "coefficient": {
+        "$numberDecimal": "0.9354838709677419354838709677419355"
+      },
+      "after": {
+        "K": 207,
+        "score": {
+          "$numberDecimal": "193.6451612903225806451612903225806"
+        },
+        "start": 23,
+        "end": 23
+      },
+      "before": {
+        "K": 207,
+        "score": {
+          "$numberDecimal": "193.6451612903225806451612903225806"
+        },
+        "start": 22,
+        "end": 22
+      }
+    },
+    {
+      "_id": "S012",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 29,
+      "coefficient": {
+        "$numberDecimal": "1"
+      },
+      "after": {
+        "K": 192,
+        "score": {
+          "$numberDecimal": "192"
+        },
+        "start": 24,
+        "end": 24
+      },
+      "before": {
+        "K": 192,
+        "score": {
+          "$numberDecimal": "192"
+        },
+        "start": 23,
+        "end": 23
+      }
+    },
+    {
+      "_id": "S016",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 29,
+      "coefficient": {
+        "$numberDecimal": "1"
+      },
+      "after": {
+        "K": 189,
+        "score": {
+          "$numberDecimal": "189"
+        },
+        "start": 25,
+        "end": 25
+      },
+      "before": {
+        "K": 189,
+        "score": {
+          "$numberDecimal": "189"
+        },
+        "start": 25,
+        "end": 25
+      }
+    },
+    {
+      "_id": "S034",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 31,
+      "coefficient": {
+        "$numberDecimal": "0.9354838709677419354838709677419355"
+      },
+      "after": {
+        "K": 198,
+        "score": {
+          "$numberDecimal": "185.2258064516129032258064516129032"
+        },
+        "start": 26,
+        "end": 26
+      },
+      "before": {
+        "K": 198,
+        "score": {
+          "$numberDecimal": "185.2258064516129032258064516129032"
+        },
+        "start": 26,
+        "end": 26
+      }
+    },
+    {
+      "_id": "S004",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 29,
+      "coefficient": {
+        "$numberDecimal": "1"
+      },
+      "after": {
+        "K": 177,
+        "score": {
+          "$numberDecimal": "177"
+        },
+        "start": 27,
+        "end": 27
+      },
+      "before": {
+        "K": 161,
+        "score": {
+          "$numberDecimal": "161"
+        },
+        "start": 29,
+        "end": 29
+      }
+    },
+    {
+      "_id": "S026",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 29,
+      "coefficient": {
+        "$numberDecimal": "1"
+      },
+      "after": {
+        "K": 172,
+        "score": {
+          "$numberDecimal": "172"
+        },
+        "start": 28,
+        "end": 28
+      },
+      "before": {
+        "K": 172,
+        "score": {
+          "$numberDecimal": "172"
+        },
+        "start": 27,
+        "end": 27
+      }
+    },
+    {
+      "_id": "S018",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 31,
+      "coefficient": {
+        "$numberDecimal": "0.9354838709677419354838709677419355"
+      },
+      "after": {
+        "K": 183,
+        "score": {
+          "$numberDecimal": "171.1935483870967741935483870967742"
+        },
+        "start": 29,
+        "end": 29
+      },
+      "before": {
+        "K": 183,
+        "score": {
+          "$numberDecimal": "171.1935483870967741935483870967742"
+        },
+        "start": 28,
+        "end": 28
+      }
+    },
+    {
+      "_id": "S017",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 29,
+      "coefficient": {
+        "$numberDecimal": "1"
+      },
+      "after": {
+        "K": 154,
+        "score": {
+          "$numberDecimal": "154"
+        },
+        "start": 30,
+        "end": 30
+      },
+      "before": {
+        "K": 124,
+        "score": {
+          "$numberDecimal": "124"
+        },
+        "start": 33,
+        "end": 33
+      }
+    },
+    {
+      "_id": "S013",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 29,
+      "coefficient": {
+        "$numberDecimal": "1"
+      },
+      "after": {
+        "K": 150,
+        "score": {
+          "$numberDecimal": "150"
+        },
+        "start": 31,
+        "end": 31
+      },
+      "before": {
+        "K": 138,
+        "score": {
+          "$numberDecimal": "138"
+        },
+        "start": 32,
+        "end": 32
+      }
+    },
+    {
+      "_id": "S005",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 29,
+      "coefficient": {
+        "$numberDecimal": "1"
+      },
+      "after": {
+        "K": 149,
+        "score": {
+          "$numberDecimal": "149"
+        },
+        "start": 32,
+        "end": 32
+      },
+      "before": {
+        "K": 149,
+        "score": {
+          "$numberDecimal": "149"
+        },
+        "start": 30,
+        "end": 30
+      }
+    },
+    {
+      "_id": "S003",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 31,
+      "coefficient": {
+        "$numberDecimal": "0.9354838709677419354838709677419355"
+      },
+      "after": {
+        "K": 154,
+        "score": {
+          "$numberDecimal": "144.0645161290322580645161290322581"
+        },
+        "start": 33,
+        "end": 33
+      },
+      "before": {
+        "K": 154,
+        "score": {
+          "$numberDecimal": "144.0645161290322580645161290322581"
+        },
+        "start": 31,
+        "end": 31
+      }
+    },
+    {
+      "_id": "S011",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 31,
+      "coefficient": {
+        "$numberDecimal": "0.9354838709677419354838709677419355"
+      },
+      "after": {
+        "K": 153,
+        "score": {
+          "$numberDecimal": "143.1290322580645161290322580645161"
+        },
+        "start": 34,
+        "end": 34
+      },
+      "before": {
+        "K": 125,
+        "score": {
+          "$numberDecimal": "116.9354838709677419354838709677419"
+        },
+        "start": 34,
+        "end": 35
+      }
+    },
+    {
+      "_id": "S001",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 31,
+      "coefficient": {
+        "$numberDecimal": "0.9354838709677419354838709677419355"
+      },
+      "after": {
+        "K": 152,
+        "score": {
+          "$numberDecimal": "142.1935483870967741935483870967742"
+        },
+        "start": 35,
+        "end": 35
+      },
+      "before": {
+        "K": 40,
+        "score": {
+          "$numberDecimal": "37.41935483870967741935483870967742"
+        },
+        "start": 40,
+        "end": 40
+      }
+    },
+    {
+      "_id": "S027",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 31,
+      "coefficient": {
+        "$numberDecimal": "0.9354838709677419354838709677419355"
+      },
+      "after": {
+        "K": 150,
+        "score": {
+          "$numberDecimal": "140.3225806451612903225806451612903"
+        },
+        "start": 36,
+        "end": 36
+      },
+      "before": {
+        "K": 125,
+        "score": {
+          "$numberDecimal": "116.9354838709677419354838709677419"
+        },
+        "start": 34,
+        "end": 35
+      }
+    },
+    {
+      "_id": "S014",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 29,
+      "coefficient": {
+        "$numberDecimal": "1"
+      },
+      "after": {
+        "K": 128,
+        "score": {
+          "$numberDecimal": "128"
+        },
+        "start": 37,
+        "end": 37
+      },
+      "before": {
+        "K": 63,
+        "score": {
+          "$numberDecimal": "63"
+        },
+        "start": 38,
+        "end": 38
+      }
+    },
+    {
+      "_id": "S002",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 31,
+      "coefficient": {
+        "$numberDecimal": "0.9354838709677419354838709677419355"
+      },
+      "after": {
+        "K": 136,
+        "score": {
+          "$numberDecimal": "127.2258064516129032258064516129032"
+        },
+        "start": 38,
+        "end": 38
+      },
+      "before": {
+        "K": 68,
+        "score": {
+          "$numberDecimal": "63.61290322580645161290322580645161"
+        },
+        "start": 37,
+        "end": 37
+      }
+    },
+    {
+      "_id": "S009",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 29,
+      "coefficient": {
+        "$numberDecimal": "1"
+      },
+      "after": {
+        "K": 127,
+        "score": {
+          "$numberDecimal": "127"
+        },
+        "start": 39,
+        "end": 39
+      },
+      "before": {
+        "K": 72,
+        "score": {
+          "$numberDecimal": "72"
+        },
+        "start": 36,
+        "end": 36
+      }
+    },
+    {
+      "_id": "S038",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 29,
+      "coefficient": {
+        "$numberDecimal": "1"
+      },
+      "after": {
+        "K": 126,
+        "score": {
+          "$numberDecimal": "126"
+        },
+        "start": 40,
+        "end": 40
+      },
+      "before": {
+        "K": 56,
+        "score": {
+          "$numberDecimal": "56"
+        },
+        "start": 39,
+        "end": 39
+      }
+    }
+  ],
+  "controls": {
+    "DE": {
+      "mode": 29,
+      "changed": 31,
+      "tied": 4
+    },
+    "DS": {
+      "mode": 29,
+      "changed": 35,
+      "tied": 11
+    },
+    "SE": {
+      "mode": 29,
+      "changed": 29,
+      "tied": 4
+    }
+  },
+  "tests": [
+    {
+      "rule": "DE pairwise exact K and intervals",
+      "expected": 40,
+      "actual": 40,
+      "pass": true
+    },
+    {
+      "rule": "DE",
+      "expected": {
+        "mode": 29,
+        "changed": 31,
+        "tied": 4
+      },
+      "actual": {
+        "mode": 29,
+        "changed": 31,
+        "tied": 4
+      },
+      "pass": true
+    },
+    {
+      "rule": "DE size",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "rule": "DS pairwise exact K and intervals",
+      "expected": 40,
+      "actual": 40,
+      "pass": true
+    },
+    {
+      "rule": "DS",
+      "expected": {
+        "mode": 29,
+        "changed": 35,
+        "tied": 11
+      },
+      "actual": {
+        "mode": 29,
+        "changed": 35,
+        "tied": 11
+      },
+      "pass": true
+    },
+    {
+      "rule": "DS size",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "rule": "SE pairwise exact K and intervals",
+      "expected": 40,
+      "actual": 40,
+      "pass": true
+    },
+    {
+      "rule": "SE",
+      "expected": {
+        "mode": 29,
+        "changed": 29,
+        "tied": 4
+      },
+      "actual": {
+        "mode": 29,
+        "changed": 29,
+        "tied": 4
+      },
+      "pass": true
+    },
+    {
+      "rule": "SE size",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "rule": "incomplete",
+      "expected": 40,
+      "actual": 40,
+      "pass": true
+    }
+  ],
+  "discrepancies": [],
+  "status": "ok"
+}

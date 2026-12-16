@@ -1,0 +1,128 @@
+{
+  "parameters": {
+    "program": "DE",
+    "year": "2026/2027",
+    "study_year": 1,
+    "half": 1,
+    "scope": "all",
+    "halves": [
+      1,
+      2
+    ]
+  },
+  "count": 12,
+  "rows": [
+    {
+      "program": "DE",
+      "course": "C09",
+      "eligible": 40,
+      "chosen": 23,
+      "share": 0.575
+    },
+    {
+      "program": "DE",
+      "course": "C12",
+      "eligible": 40,
+      "chosen": 23,
+      "share": 0.575
+    },
+    {
+      "program": "DE",
+      "course": "C10",
+      "eligible": 40,
+      "chosen": 17,
+      "share": 0.425
+    },
+    {
+      "program": "DE",
+      "course": "C11",
+      "eligible": 40,
+      "chosen": 17,
+      "share": 0.425
+    },
+    {
+      "program": "DS",
+      "course": "C09",
+      "eligible": 40,
+      "chosen": 30,
+      "share": 0.75
+    },
+    {
+      "program": "DS",
+      "course": "C12",
+      "eligible": 40,
+      "chosen": 28,
+      "share": 0.7
+    },
+    {
+      "program": "DS",
+      "course": "C11",
+      "eligible": 40,
+      "chosen": 12,
+      "share": 0.3
+    },
+    {
+      "program": "DS",
+      "course": "C10",
+      "eligible": 40,
+      "chosen": 10,
+      "share": 0.25
+    },
+    {
+      "program": "SE",
+      "course": "C09",
+      "eligible": 40,
+      "chosen": 27,
+      "share": 0.675
+    },
+    {
+      "program": "SE",
+      "course": "C11",
+      "eligible": 40,
+      "chosen": 20,
+      "share": 0.5
+    },
+    {
+      "program": "SE",
+      "course": "C12",
+      "eligible": 40,
+      "chosen": 20,
+      "share": 0.5
+    },
+    {
+      "program": "SE",
+      "course": "C10",
+      "eligible": 40,
+      "chosen": 13,
+      "share": 0.325
+    }
+  ],
+  "tests": [
+    {
+      "rule": "elective counts",
+      "expected": 12,
+      "actual": 12,
+      "pass": true
+    },
+    {
+      "rule": "choices",
+      "expected": 240,
+      "actual": 240,
+      "pass": true
+    },
+    {
+      "rule": "positions",
+      "expected": 12,
+      "actual": 12,
+      "pass": true
+    },
+    {
+      "rule": "eligible",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    }
+  ],
+  "discrepancies": [],
+  "status": "ok"
+}

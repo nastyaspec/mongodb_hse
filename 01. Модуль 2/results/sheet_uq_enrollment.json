@@ -1,0 +1,158 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "hse_academic.enrollments",
+    "parsedQuery": {
+      "offering_id": {
+        "$eq": {
+          "$oid": "87d128976aefc06970e12b01"
+        }
+      }
+    },
+    "indexFilterSet": false,
+    "queryHash": "B2E7F117",
+    "planCacheShapeHash": "B2E7F117",
+    "planCacheKey": "536F9C56",
+    "optimizationTimeMillis": 0,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "FETCH",
+      "filter": {
+        "offering_id": {
+          "$eq": {
+            "$oid": "87d128976aefc06970e12b01"
+          }
+        }
+      },
+      "inputStage": {
+        "stage": "IXSCAN",
+        "keyPattern": {
+          "student_id": 1,
+          "offering_id": 1
+        },
+        "indexName": "uq_enrollment",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+          "student_id": [],
+          "offering_id": []
+        },
+        "isUnique": true,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+          "student_id": [
+            "[MinKey, MaxKey]"
+          ],
+          "offering_id": [
+            "[MinKey, MaxKey]"
+          ]
+        }
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 40,
+    "executionTimeMillis": 0,
+    "totalKeysExamined": 1200,
+    "totalDocsExamined": 1200,
+    "executionStages": {
+      "isCached": false,
+      "stage": "FETCH",
+      "filter": {
+        "offering_id": {
+          "$eq": {
+            "$oid": "87d128976aefc06970e12b01"
+          }
+        }
+      },
+      "nReturned": 40,
+      "executionTimeMillisEstimate": 0,
+      "works": 1201,
+      "advanced": 40,
+      "needTime": 1160,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "docsExamined": 1200,
+      "alreadyHasObj": 0,
+      "inputStage": {
+        "stage": "IXSCAN",
+        "nReturned": 1200,
+        "executionTimeMillisEstimate": 0,
+        "works": 1201,
+        "advanced": 1200,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 0,
+        "restoreState": 0,
+        "isEOF": 1,
+        "keyPattern": {
+          "student_id": 1,
+          "offering_id": 1
+        },
+        "indexName": "uq_enrollment",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+          "student_id": [],
+          "offering_id": []
+        },
+        "isUnique": true,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+          "student_id": [
+            "[MinKey, MaxKey]"
+          ],
+          "offering_id": [
+            "[MinKey, MaxKey]"
+          ]
+        },
+        "keysExamined": 1200,
+        "seeks": 1,
+        "dupsTested": 0,
+        "dupsDropped": 0
+      }
+    }
+  },
+  "queryShapeHash": "628EC6A506EA3F078117C5F1D842BE88B722A691D5700E8A64B37F1A3BA0510D",
+  "command": {
+    "find": "enrollments",
+    "filter": {
+      "offering_id": {
+        "$oid": "87d128976aefc06970e12b01"
+      }
+    },
+    "hint": "uq_enrollment",
+    "$db": "hse_academic"
+  },
+  "serverInfo": {
+    "host": "4986ea77d821",
+    "port": 27017,
+    "version": "8.0.40",
+    "gitVersion": "64a02417d09c0fed482bc8ac72ac57125884961e"
+  },
+  "serverParameters": {
+    "internalQueryFacetBufferSizeBytes": 104857600,
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+    "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryMaxAddToSetBytes": 104857600,
+    "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1
+}

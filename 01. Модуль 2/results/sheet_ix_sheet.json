@@ -1,0 +1,144 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "hse_academic.enrollments",
+    "parsedQuery": {
+      "offering_id": {
+        "$eq": {
+          "$oid": "87d128976aefc06970e12b01"
+        }
+      }
+    },
+    "indexFilterSet": false,
+    "queryHash": "B2E7F117",
+    "planCacheShapeHash": "B2E7F117",
+    "planCacheKey": "536F9C56",
+    "optimizationTimeMillis": 0,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": true,
+      "stage": "FETCH",
+      "inputStage": {
+        "stage": "IXSCAN",
+        "keyPattern": {
+          "offering_id": 1,
+          "student_id": 1
+        },
+        "indexName": "ix_sheet",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+          "offering_id": [],
+          "student_id": []
+        },
+        "isUnique": false,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+          "offering_id": [
+            "[ObjectId('87d128976aefc06970e12b01'), ObjectId('87d128976aefc06970e12b01')]"
+          ],
+          "student_id": [
+            "[MinKey, MaxKey]"
+          ]
+        }
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 40,
+    "executionTimeMillis": 0,
+    "totalKeysExamined": 40,
+    "totalDocsExamined": 40,
+    "executionStages": {
+      "isCached": true,
+      "stage": "FETCH",
+      "nReturned": 40,
+      "executionTimeMillisEstimate": 0,
+      "works": 41,
+      "advanced": 40,
+      "needTime": 0,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "docsExamined": 40,
+      "alreadyHasObj": 0,
+      "inputStage": {
+        "stage": "IXSCAN",
+        "nReturned": 40,
+        "executionTimeMillisEstimate": 0,
+        "works": 41,
+        "advanced": 40,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 0,
+        "restoreState": 0,
+        "isEOF": 1,
+        "keyPattern": {
+          "offering_id": 1,
+          "student_id": 1
+        },
+        "indexName": "ix_sheet",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+          "offering_id": [],
+          "student_id": []
+        },
+        "isUnique": false,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+          "offering_id": [
+            "[ObjectId('87d128976aefc06970e12b01'), ObjectId('87d128976aefc06970e12b01')]"
+          ],
+          "student_id": [
+            "[MinKey, MaxKey]"
+          ]
+        },
+        "keysExamined": 40,
+        "seeks": 1,
+        "dupsTested": 0,
+        "dupsDropped": 0
+      }
+    }
+  },
+  "queryShapeHash": "628EC6A506EA3F078117C5F1D842BE88B722A691D5700E8A64B37F1A3BA0510D",
+  "command": {
+    "find": "enrollments",
+    "filter": {
+      "offering_id": {
+        "$oid": "87d128976aefc06970e12b01"
+      }
+    },
+    "hint": "ix_sheet",
+    "$db": "hse_academic"
+  },
+  "serverInfo": {
+    "host": "4986ea77d821",
+    "port": 27017,
+    "version": "8.0.40",
+    "gitVersion": "64a02417d09c0fed482bc8ac72ac57125884961e"
+  },
+  "serverParameters": {
+    "internalQueryFacetBufferSizeBytes": 104857600,
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+    "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryMaxAddToSetBytes": 104857600,
+    "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1
+}

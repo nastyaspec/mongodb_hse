@@ -1,0 +1,53 @@
+{
+  "parameters": {
+    "program": "DE",
+    "year": "2026/2027",
+    "study_year": 1,
+    "half": 1,
+    "scope": "all",
+    "minimum": 2
+  },
+  "count": 3,
+  "rows": [
+    {
+      "courses": [
+        "C02",
+        "C01"
+      ],
+      "n": 2,
+      "student": "S003"
+    },
+    {
+      "courses": [
+        "C10",
+        "C13"
+      ],
+      "n": 2,
+      "student": "S072"
+    },
+    {
+      "courses": [
+        "C15",
+        "C01"
+      ],
+      "n": 2,
+      "student": "S105"
+    }
+  ],
+  "tests": [
+    {
+      "rule": "multiple",
+      "expected": 3,
+      "actual": 3,
+      "pass": true
+    },
+    {
+      "rule": "unique",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    }
+  ],
+  "discrepancies": [],
+  "status": "ok"
+}

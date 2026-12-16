@@ -1,0 +1,114 @@
+{
+  "parameters": {
+    "program": "DE",
+    "year": "2026/2027",
+    "study_year": 1,
+    "half": 1,
+    "scope": "all",
+    "limit": 20,
+    "min_rows": 1
+  },
+  "count": 12,
+  "rows": [
+    {
+      "_id": "C14",
+      "total": 40,
+      "failed": 7,
+      "share": 0.175,
+      "place": 1
+    },
+    {
+      "_id": "C04",
+      "total": 40,
+      "failed": 6,
+      "share": 0.15,
+      "place": 2
+    },
+    {
+      "_id": "C02",
+      "total": 80,
+      "failed": 11,
+      "share": 0.1375,
+      "place": 3
+    },
+    {
+      "_id": "C13",
+      "total": 40,
+      "failed": 4,
+      "share": 0.1,
+      "place": 4
+    },
+    {
+      "_id": "C15",
+      "total": 40,
+      "failed": 4,
+      "share": 0.1,
+      "place": 4
+    },
+    {
+      "_id": "C03",
+      "total": 120,
+      "failed": 9,
+      "share": 0.075,
+      "place": 6
+    },
+    {
+      "_id": "C01",
+      "total": 120,
+      "failed": 8,
+      "share": 0.06666666666666667,
+      "place": 7
+    },
+    {
+      "_id": "C05",
+      "total": 40,
+      "failed": 2,
+      "share": 0.05,
+      "place": 8
+    },
+    {
+      "_id": "C09",
+      "total": 80,
+      "failed": 3,
+      "share": 0.0375,
+      "place": 9
+    },
+    {
+      "_id": "C07",
+      "total": 40,
+      "failed": 1,
+      "share": 0.025,
+      "place": 10
+    },
+    {
+      "_id": "C10",
+      "total": 40,
+      "failed": 1,
+      "share": 0.025,
+      "place": 10
+    },
+    {
+      "_id": "C16",
+      "total": 40,
+      "failed": 0,
+      "share": 0,
+      "place": 12
+    }
+  ],
+  "tests": [
+    {
+      "rule": "denominator",
+      "expected": 720,
+      "actual": 720,
+      "pass": true
+    },
+    {
+      "rule": "initial",
+      "expected": 56,
+      "actual": 56,
+      "pass": true
+    }
+  ],
+  "discrepancies": [],
+  "status": "ok"
+}

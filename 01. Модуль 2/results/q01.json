@@ -1,0 +1,148 @@
+{
+  "parameters": {
+    "program": "DE",
+    "year": "2026/2027",
+    "study_year": 1,
+    "half": 1,
+    "student": "S001"
+  },
+  "count": 10,
+  "rows": [
+    {
+      "status": "passed",
+      "course": "C01",
+      "title": "Алгоритмический инструментарий",
+      "modules": [
+        1
+      ],
+      "credits": 4,
+      "form": "exam",
+      "current": {
+        "score": 8
+      }
+    },
+    {
+      "status": "passed",
+      "course": "C02",
+      "title": "Python для инженерии данных",
+      "modules": [
+        1
+      ],
+      "credits": 5,
+      "form": "graded_credit",
+      "current": {
+        "score": 4
+      }
+    },
+    {
+      "status": "passed",
+      "course": "C05",
+      "title": "ETL-процессы",
+      "modules": [
+        1,
+        2
+      ],
+      "credits": 7,
+      "form": "exam",
+      "current": {
+        "score": 5
+      }
+    },
+    {
+      "status": "passed",
+      "course": "C03",
+      "title": "Нереляционные базы данных",
+      "modules": [
+        2
+      ],
+      "credits": 5,
+      "form": "exam",
+      "current": {
+        "score": 5
+      }
+    },
+    {
+      "status": "passed",
+      "course": "C04",
+      "title": "Продвинутый SQL",
+      "modules": [
+        2
+      ],
+      "credits": 5,
+      "form": "exam",
+      "current": {
+        "score": 4
+      }
+    },
+    {
+      "status": "passed",
+      "course": "C10",
+      "title": "MLOps",
+      "modules": [
+        2
+      ],
+      "credits": 5,
+      "form": "graded_credit",
+      "current": {
+        "score": 4
+      }
+    },
+    {
+      "status": "active",
+      "course": "C06",
+      "title": "Системы хранения данных",
+      "modules": [
+        3
+      ],
+      "credits": 7,
+      "form": "exam"
+    },
+    {
+      "status": "active",
+      "course": "C08",
+      "title": "SQL: моделирование и управление базами данных",
+      "modules": [
+        3
+      ],
+      "credits": 7,
+      "form": "exam"
+    },
+    {
+      "status": "active",
+      "course": "C19",
+      "title": "Распределённая обработка данных",
+      "modules": [
+        3,
+        4
+      ],
+      "credits": 12,
+      "form": "exam"
+    },
+    {
+      "status": "active",
+      "course": "C12",
+      "title": "Проект «Дата-хакатон»",
+      "modules": [
+        4
+      ],
+      "credits": 5,
+      "form": "graded_credit"
+    }
+  ],
+  "tests": [
+    {
+      "rule": "courses",
+      "expected": 10,
+      "actual": 10,
+      "pass": true
+    },
+    {
+      "rule": "unique",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    }
+  ],
+  "discrepancies": [],
+  "status": "ok"
+}

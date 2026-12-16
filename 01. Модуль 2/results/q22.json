@@ -1,0 +1,846 @@
+{
+  "parameters": {
+    "program": "DE",
+    "year": "2026/2027",
+    "study_year": 1,
+    "half": 1,
+    "scope": "all"
+  },
+  "count": 32,
+  "rows": [
+    {
+      "student": "S039",
+      "course": "C01",
+      "kind": "oral",
+      "teacher": {
+        "family": "Ильина",
+        "given": "Светлана",
+        "patronymic": "Романовна"
+      },
+      "teacher_no": "T001",
+      "change": {
+        "control_id": {
+          "$oid": "95a22ed8c53868f37088591d"
+        },
+        "old_score": 10,
+        "new_score": 9,
+        "at": {
+          "$date": "2026-09-24T09:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "5c31e2ea1b75316addf6380a"
+        },
+        "reason": "Повторная проверка решения"
+      }
+    },
+    {
+      "student": "S027",
+      "course": "C01",
+      "kind": "oral",
+      "teacher": {
+        "family": "Ильина",
+        "given": "Светлана",
+        "patronymic": "Романовна"
+      },
+      "teacher_no": "T001",
+      "change": {
+        "control_id": {
+          "$oid": "95a22ed8c53868f37088591d"
+        },
+        "old_score": 5,
+        "new_score": 6,
+        "at": {
+          "$date": "2026-09-24T09:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "5c31e2ea1b75316addf6380a"
+        },
+        "reason": "Повторная проверка решения"
+      }
+    },
+    {
+      "student": "S005",
+      "course": "C01",
+      "kind": "oral",
+      "teacher": {
+        "family": "Ильина",
+        "given": "Светлана",
+        "patronymic": "Романовна"
+      },
+      "teacher_no": "T001",
+      "change": {
+        "control_id": {
+          "$oid": "95a22ed8c53868f37088591d"
+        },
+        "old_score": 7,
+        "new_score": 8,
+        "at": {
+          "$date": "2026-09-24T09:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "5c31e2ea1b75316addf6380a"
+        },
+        "reason": "Повторная проверка решения"
+      }
+    },
+    {
+      "student": "S113",
+      "course": "C01",
+      "kind": "oral",
+      "teacher": {
+        "family": "Ильина",
+        "given": "Светлана",
+        "patronymic": "Романовна"
+      },
+      "teacher_no": "T001",
+      "change": {
+        "control_id": {
+          "$oid": "1206a720d37797d117a00328"
+        },
+        "old_score": 7,
+        "new_score": 8,
+        "at": {
+          "$date": "2026-09-24T09:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "5c31e2ea1b75316addf6380a"
+        },
+        "reason": "Повторная проверка решения"
+      }
+    },
+    {
+      "student": "S116",
+      "course": "C07",
+      "kind": "oral",
+      "teacher": {
+        "family": "Аверина",
+        "given": "Наталья",
+        "patronymic": "Олеговна"
+      },
+      "teacher_no": "T007",
+      "change": {
+        "control_id": {
+          "$oid": "178a5bc5b2139a58e98adfa2"
+        },
+        "old_score": 8,
+        "new_score": 9,
+        "at": {
+          "$date": "2026-09-24T10:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "09bc14a82c286a674b433ea2"
+        },
+        "reason": "Повторная проверка решения"
+      }
+    },
+    {
+      "student": "S106",
+      "course": "C07",
+      "kind": "oral",
+      "teacher": {
+        "family": "Аверина",
+        "given": "Наталья",
+        "patronymic": "Олеговна"
+      },
+      "teacher_no": "T007",
+      "change": {
+        "control_id": {
+          "$oid": "178a5bc5b2139a58e98adfa2"
+        },
+        "old_score": 6,
+        "new_score": 7,
+        "at": {
+          "$date": "2026-09-24T10:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "09bc14a82c286a674b433ea2"
+        },
+        "reason": "Повторная проверка решения"
+      }
+    },
+    {
+      "student": "S032",
+      "course": "C02",
+      "kind": "quiz",
+      "teacher": {
+        "family": "Игнатов",
+        "given": "Степан",
+        "patronymic": "Дмитриевич"
+      },
+      "teacher_no": "T002",
+      "change": {
+        "control_id": {
+          "$oid": "55093aaf7dfc79795b89f0c8"
+        },
+        "old_score": 7,
+        "new_score": 8,
+        "at": {
+          "$date": "2026-09-24T10:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "fa4222f1a7298375c587690b"
+        },
+        "reason": "Повторная проверка решения"
+      }
+    },
+    {
+      "student": "S098",
+      "course": "C07",
+      "kind": "oral",
+      "teacher": {
+        "family": "Аверина",
+        "given": "Наталья",
+        "patronymic": "Олеговна"
+      },
+      "teacher_no": "T007",
+      "change": {
+        "control_id": {
+          "$oid": "178a5bc5b2139a58e98adfa2"
+        },
+        "old_score": 10,
+        "new_score": 9,
+        "at": {
+          "$date": "2026-09-24T10:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "09bc14a82c286a674b433ea2"
+        },
+        "reason": "Повторная проверка решения"
+      }
+    },
+    {
+      "student": "S076",
+      "course": "C13",
+      "kind": "oral",
+      "teacher": {
+        "family": "Рябов",
+        "given": "Андрей",
+        "patronymic": "Алексеевич"
+      },
+      "teacher_no": "T013",
+      "change": {
+        "control_id": {
+          "$oid": "ebcf87d20fcddb463a00e518"
+        },
+        "old_score": 8,
+        "new_score": 9,
+        "at": {
+          "$date": "2026-09-24T12:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "8cbdee96d6762e96aceedecb"
+        },
+        "reason": "Повторная проверка решения"
+      }
+    },
+    {
+      "student": "S004",
+      "course": "C05",
+      "kind": "quiz",
+      "teacher": {
+        "family": "Котов",
+        "given": "Сергей",
+        "patronymic": "Андреевич"
+      },
+      "teacher_no": "T005",
+      "change": {
+        "control_id": {
+          "$oid": "9d69ea3b716a22bc90e10a68"
+        },
+        "old_score": 7,
+        "new_score": 8,
+        "at": {
+          "$date": "2026-09-24T13:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "69e3a05685e9ce1c4f9b29ef"
+        },
+        "reason": "Повторная проверка решения"
+      }
+    },
+    {
+      "student": "S023",
+      "course": "C05",
+      "kind": "quiz",
+      "teacher": {
+        "family": "Котов",
+        "given": "Сергей",
+        "patronymic": "Андреевич"
+      },
+      "teacher_no": "T005",
+      "change": {
+        "control_id": {
+          "$oid": "9d69ea3b716a22bc90e10a68"
+        },
+        "old_score": 8,
+        "new_score": 9,
+        "at": {
+          "$date": "2026-09-24T13:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "69e3a05685e9ce1c4f9b29ef"
+        },
+        "reason": "Повторная проверка решения"
+      }
+    },
+    {
+      "student": "S030",
+      "course": "C01",
+      "kind": "exam",
+      "teacher": {
+        "family": "Ильина",
+        "given": "Светлана",
+        "patronymic": "Романовна"
+      },
+      "teacher_no": "T001",
+      "change": {
+        "control_id": {
+          "$oid": "3bb177ce2407c0fcbccd5a5f"
+        },
+        "old_score": 9,
+        "new_score": 10,
+        "at": {
+          "$date": "2026-10-26T10:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "5c31e2ea1b75316addf6380a"
+        },
+        "reason": "Ошибка переноса в ведомость",
+        "approval_ref": "УО-S030-0"
+      }
+    },
+    {
+      "student": "S006",
+      "course": "C01",
+      "kind": "exam",
+      "teacher": {
+        "family": "Ильина",
+        "given": "Светлана",
+        "patronymic": "Романовна"
+      },
+      "teacher_no": "T001",
+      "change": {
+        "control_id": {
+          "$oid": "3bb177ce2407c0fcbccd5a5f"
+        },
+        "old_score": 6,
+        "new_score": 7,
+        "at": {
+          "$date": "2026-10-26T10:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "5c31e2ea1b75316addf6380a"
+        },
+        "reason": "Ошибка переноса в ведомость",
+        "approval_ref": "УО-S006-0"
+      }
+    },
+    {
+      "student": "S041",
+      "course": "C14",
+      "kind": "project",
+      "teacher": {
+        "family": "Шилова",
+        "given": "Людмила",
+        "patronymic": "Игоревна"
+      },
+      "teacher_no": "T014",
+      "change": {
+        "control_id": {
+          "$oid": "ab0cc4dcbe2cf16ffc44b996"
+        },
+        "old_score": 7,
+        "new_score": 8,
+        "at": {
+          "$date": "2026-10-27T11:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "9c0220ae635bf8dfd2f122f3"
+        },
+        "reason": "Ошибка переноса в ведомость",
+        "approval_ref": "УО-S041-1"
+      }
+    },
+    {
+      "student": "S060",
+      "course": "C14",
+      "kind": "project",
+      "teacher": {
+        "family": "Шилова",
+        "given": "Людмила",
+        "patronymic": "Игоревна"
+      },
+      "teacher_no": "T014",
+      "change": {
+        "control_id": {
+          "$oid": "ab0cc4dcbe2cf16ffc44b996"
+        },
+        "old_score": 8,
+        "new_score": 9,
+        "at": {
+          "$date": "2026-10-27T11:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "9c0220ae635bf8dfd2f122f3"
+        },
+        "reason": "Ошибка переноса в ведомость",
+        "approval_ref": "УО-S060-1"
+      }
+    },
+    {
+      "student": "S006",
+      "course": "C02",
+      "kind": "project",
+      "teacher": {
+        "family": "Игнатов",
+        "given": "Степан",
+        "patronymic": "Дмитриевич"
+      },
+      "teacher_no": "T002",
+      "change": {
+        "control_id": {
+          "$oid": "b2b3c26a58463b2432bc4823"
+        },
+        "old_score": 5,
+        "new_score": 6,
+        "at": {
+          "$date": "2026-10-27T11:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "fa4222f1a7298375c587690b"
+        },
+        "reason": "Ошибка переноса в ведомость",
+        "approval_ref": "УО-S006-1"
+      }
+    },
+    {
+      "student": "S117",
+      "course": "C07",
+      "kind": "project",
+      "teacher": {
+        "family": "Аверина",
+        "given": "Наталья",
+        "patronymic": "Олеговна"
+      },
+      "teacher_no": "T007",
+      "change": {
+        "control_id": {
+          "$oid": "8081f6f3f25e5cb01350b36f"
+        },
+        "old_score": 8,
+        "new_score": 9,
+        "at": {
+          "$date": "2026-10-27T11:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "09bc14a82c286a674b433ea2"
+        },
+        "reason": "Ошибка переноса в ведомость",
+        "approval_ref": "УО-S117-1"
+      }
+    },
+    {
+      "student": "S110",
+      "course": "C03",
+      "kind": "lab",
+      "teacher": {
+        "family": "Сорокин",
+        "given": "Вадим",
+        "patronymic": "Владимирович"
+      },
+      "teacher_no": "T003",
+      "change": {
+        "control_id": {
+          "$oid": "f6cfb1d8a1f1397d407b2015"
+        },
+        "old_score": 8,
+        "new_score": 9,
+        "at": {
+          "$date": "2026-11-20T11:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "274942c0a3f003f20d2d39f4"
+        },
+        "reason": "Повторная проверка решения"
+      }
+    },
+    {
+      "student": "S068",
+      "course": "C03",
+      "kind": "lab",
+      "teacher": {
+        "family": "Сорокин",
+        "given": "Вадим",
+        "patronymic": "Владимирович"
+      },
+      "teacher_no": "T003",
+      "change": {
+        "control_id": {
+          "$oid": "7f7d0c1b839f0f4e3ad7d25a"
+        },
+        "old_score": 7,
+        "new_score": 8,
+        "at": {
+          "$date": "2026-11-20T11:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "274942c0a3f003f20d2d39f4"
+        },
+        "reason": "Повторная проверка решения"
+      }
+    },
+    {
+      "student": "S011",
+      "course": "C03",
+      "kind": "lab",
+      "teacher": {
+        "family": "Сорокин",
+        "given": "Вадим",
+        "patronymic": "Владимирович"
+      },
+      "teacher_no": "T003",
+      "change": {
+        "control_id": {
+          "$oid": "76b941c79265a90e950f4fcb"
+        },
+        "old_score": 7,
+        "new_score": 8,
+        "at": {
+          "$date": "2026-11-20T11:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "274942c0a3f003f20d2d39f4"
+        },
+        "reason": "Повторная проверка решения"
+      }
+    },
+    {
+      "student": "S084",
+      "course": "C03",
+      "kind": "lab",
+      "teacher": {
+        "family": "Сорокин",
+        "given": "Вадим",
+        "patronymic": "Владимирович"
+      },
+      "teacher_no": "T003",
+      "change": {
+        "control_id": {
+          "$oid": "f6cfb1d8a1f1397d407b2015"
+        },
+        "old_score": 6,
+        "new_score": 7,
+        "at": {
+          "$date": "2026-11-20T11:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "274942c0a3f003f20d2d39f4"
+        },
+        "reason": "Повторная проверка решения"
+      }
+    },
+    {
+      "student": "S113",
+      "course": "C16",
+      "kind": "oral",
+      "teacher": {
+        "family": "Чистяков",
+        "given": "Лев",
+        "patronymic": "Андреевич"
+      },
+      "teacher_no": "T016",
+      "change": {
+        "control_id": {
+          "$oid": "96325b12b6296726b6cf357a"
+        },
+        "old_score": 6,
+        "new_score": 7,
+        "at": {
+          "$date": "2026-11-20T13:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "de9af9a3e3ec49589b5a263f"
+        },
+        "reason": "Повторная проверка решения"
+      }
+    },
+    {
+      "student": "S105",
+      "course": "C16",
+      "kind": "oral",
+      "teacher": {
+        "family": "Чистяков",
+        "given": "Лев",
+        "patronymic": "Андреевич"
+      },
+      "teacher_no": "T016",
+      "change": {
+        "control_id": {
+          "$oid": "96325b12b6296726b6cf357a"
+        },
+        "old_score": 4,
+        "new_score": 5,
+        "at": {
+          "$date": "2026-11-20T13:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "de9af9a3e3ec49589b5a263f"
+        },
+        "reason": "Повторная проверка решения"
+      }
+    },
+    {
+      "student": "S013",
+      "course": "C09",
+      "kind": "lab",
+      "teacher": {
+        "family": "Котова",
+        "given": "Надежда",
+        "patronymic": "Павловна"
+      },
+      "teacher_no": "T009",
+      "change": {
+        "control_id": {
+          "$oid": "c7a3c3c6d51551f658096bad"
+        },
+        "old_score": 5,
+        "new_score": 6,
+        "at": {
+          "$date": "2026-11-20T17:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "2e896cb818bf68e2930a5f26"
+        },
+        "reason": "Повторная проверка решения"
+      }
+    },
+    {
+      "student": "S076",
+      "course": "C09",
+      "kind": "lab",
+      "teacher": {
+        "family": "Котова",
+        "given": "Надежда",
+        "patronymic": "Павловна"
+      },
+      "teacher_no": "T009",
+      "change": {
+        "control_id": {
+          "$oid": "78fc16846df7f523d7012076"
+        },
+        "old_score": 8,
+        "new_score": 9,
+        "at": {
+          "$date": "2026-11-20T17:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "2e896cb818bf68e2930a5f26"
+        },
+        "reason": "Повторная проверка решения"
+      }
+    },
+    {
+      "student": "S098",
+      "course": "C09",
+      "kind": "lab",
+      "teacher": {
+        "family": "Котова",
+        "given": "Надежда",
+        "patronymic": "Павловна"
+      },
+      "teacher_no": "T009",
+      "change": {
+        "control_id": {
+          "$oid": "31d26cefe386b6e54a6c6e33"
+        },
+        "old_score": 9,
+        "new_score": 10,
+        "at": {
+          "$date": "2026-11-20T17:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "2e896cb818bf68e2930a5f26"
+        },
+        "reason": "Повторная проверка решения"
+      }
+    },
+    {
+      "student": "S104",
+      "course": "C03",
+      "kind": "exam",
+      "teacher": {
+        "family": "Сорокин",
+        "given": "Вадим",
+        "patronymic": "Владимирович"
+      },
+      "teacher_no": "T003",
+      "change": {
+        "control_id": {
+          "$oid": "6f69ff8347476b78a658d807"
+        },
+        "old_score": 7,
+        "new_score": 8,
+        "at": {
+          "$date": "2026-12-23T12:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "274942c0a3f003f20d2d39f4"
+        },
+        "reason": "Ошибка переноса в ведомость",
+        "approval_ref": "УО-S104-2"
+      }
+    },
+    {
+      "student": "S082",
+      "course": "C03",
+      "kind": "exam",
+      "teacher": {
+        "family": "Сорокин",
+        "given": "Вадим",
+        "patronymic": "Владимирович"
+      },
+      "teacher_no": "T003",
+      "change": {
+        "control_id": {
+          "$oid": "6f69ff8347476b78a658d807"
+        },
+        "old_score": 8,
+        "new_score": 9,
+        "at": {
+          "$date": "2026-12-23T12:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "274942c0a3f003f20d2d39f4"
+        },
+        "reason": "Ошибка переноса в ведомость",
+        "approval_ref": "УО-S082-2"
+      }
+    },
+    {
+      "student": "S081",
+      "course": "C15",
+      "kind": "exam",
+      "teacher": {
+        "family": "Харитонов",
+        "given": "Виктор",
+        "patronymic": "Владимирович"
+      },
+      "teacher_no": "T015",
+      "change": {
+        "control_id": {
+          "$oid": "6da355d684b1f4804de9af9e"
+        },
+        "old_score": 4,
+        "new_score": 5,
+        "at": {
+          "$date": "2026-12-24T13:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "4d2a981dfed365cd7d7d808a"
+        },
+        "reason": "Ошибка переноса в ведомость",
+        "approval_ref": "УО-S081-3"
+      }
+    },
+    {
+      "student": "S099",
+      "course": "C15",
+      "kind": "exam",
+      "teacher": {
+        "family": "Харитонов",
+        "given": "Виктор",
+        "patronymic": "Владимирович"
+      },
+      "teacher_no": "T015",
+      "change": {
+        "control_id": {
+          "$oid": "6da355d684b1f4804de9af9e"
+        },
+        "old_score": 7,
+        "new_score": 8,
+        "at": {
+          "$date": "2026-12-24T13:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "4d2a981dfed365cd7d7d808a"
+        },
+        "reason": "Ошибка переноса в ведомость",
+        "approval_ref": "УО-S099-3"
+      }
+    },
+    {
+      "student": "S095",
+      "course": "C15",
+      "kind": "exam",
+      "teacher": {
+        "family": "Харитонов",
+        "given": "Виктор",
+        "patronymic": "Владимирович"
+      },
+      "teacher_no": "T015",
+      "change": {
+        "control_id": {
+          "$oid": "6da355d684b1f4804de9af9e"
+        },
+        "old_score": 4,
+        "new_score": 5,
+        "at": {
+          "$date": "2026-12-24T13:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "4d2a981dfed365cd7d7d808a"
+        },
+        "reason": "Ошибка переноса в ведомость",
+        "approval_ref": "УО-S095-3"
+      }
+    },
+    {
+      "student": "S023",
+      "course": "C09",
+      "kind": "credit",
+      "teacher": {
+        "family": "Котова",
+        "given": "Надежда",
+        "patronymic": "Павловна"
+      },
+      "teacher_no": "T009",
+      "change": {
+        "control_id": {
+          "$oid": "7c16e842f49d8f8ba3e3e3fb"
+        },
+        "old_score": 9,
+        "new_score": 10,
+        "at": {
+          "$date": "2026-12-28T18:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "2e896cb818bf68e2930a5f26"
+        },
+        "reason": "Ошибка переноса в ведомость",
+        "approval_ref": "УО-S023-8"
+      }
+    }
+  ],
+  "tests": [
+    {
+      "rule": "edits",
+      "expected": 32,
+      "actual": 32,
+      "pass": true
+    },
+    {
+      "rule": "optional approval",
+      "expected": 12,
+      "actual": 12,
+      "pass": true
+    },
+    {
+      "rule": "empty history",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    }
+  ],
+  "discrepancies": [],
+  "status": "ok"
+}

@@ -1,0 +1,523 @@
+{
+  "server": "8.0.40",
+  "collections": {
+    "academic_years": {
+      "schemaOk": true,
+      "indexesOk": true,
+      "indexesFound": [
+        {
+          "key": {
+            "_id": 1
+          },
+          "name": "_id_"
+        },
+        {
+          "key": {
+            "label": 1
+          },
+          "name": "uq_year",
+          "unique": true
+        }
+      ],
+      "documents": 1
+    },
+    "programs": {
+      "schemaOk": true,
+      "indexesOk": true,
+      "indexesFound": [
+        {
+          "key": {
+            "_id": 1
+          },
+          "name": "_id_"
+        },
+        {
+          "key": {
+            "code": 1,
+            "year_id": 1,
+            "study_year": 1
+          },
+          "name": "uq_program",
+          "unique": true
+        }
+      ],
+      "documents": 3
+    },
+    "students": {
+      "schemaOk": true,
+      "indexesOk": true,
+      "indexesFound": [
+        {
+          "key": {
+            "_id": 1
+          },
+          "name": "_id_"
+        },
+        {
+          "key": {
+            "student_no": 1
+          },
+          "name": "uq_student",
+          "unique": true
+        },
+        {
+          "key": {
+            "program_id": 1,
+            "group_id": 1
+          },
+          "name": "ix_cohort"
+        }
+      ],
+      "documents": 120
+    },
+    "teachers": {
+      "schemaOk": true,
+      "indexesOk": true,
+      "indexesFound": [
+        {
+          "key": {
+            "_id": 1
+          },
+          "name": "_id_"
+        },
+        {
+          "key": {
+            "teacher_no": 1
+          },
+          "name": "uq_teacher",
+          "unique": true
+        }
+      ],
+      "documents": 20
+    },
+    "courses": {
+      "schemaOk": true,
+      "indexesOk": true,
+      "indexesFound": [
+        {
+          "key": {
+            "_id": 1
+          },
+          "name": "_id_"
+        },
+        {
+          "key": {
+            "code": 1
+          },
+          "name": "uq_course",
+          "unique": true
+        }
+      ],
+      "documents": 20
+    },
+    "course_offerings": {
+      "schemaOk": true,
+      "indexesOk": true,
+      "indexesFound": [
+        {
+          "key": {
+            "_id": 1
+          },
+          "name": "_id_"
+        },
+        {
+          "key": {
+            "program_id": 1,
+            "course_id": 1
+          },
+          "name": "uq_delivery",
+          "unique": true
+        },
+        {
+          "key": {
+            "teacher_ids": 1,
+            "year_id": 1
+          },
+          "name": "ix_teacher_year"
+        }
+      ],
+      "documents": 36
+    },
+    "enrollments": {
+      "schemaOk": true,
+      "indexesOk": true,
+      "indexesFound": [
+        {
+          "key": {
+            "_id": 1
+          },
+          "name": "_id_"
+        },
+        {
+          "key": {
+            "student_id": 1,
+            "offering_id": 1
+          },
+          "name": "uq_enrollment",
+          "unique": true
+        },
+        {
+          "key": {
+            "offering_id": 1,
+            "student_id": 1
+          },
+          "name": "ix_sheet"
+        },
+        {
+          "key": {
+            "student_id": 1
+          },
+          "name": "ix_debt",
+          "partialFilterExpression": {
+            "status": "debt"
+          }
+        }
+      ],
+      "documents": 1200
+    }
+  },
+  "tests": [
+    {
+      "label": "academic_years valid",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "label": "academic_years duplicate",
+      "expected": 11000,
+      "actual": 11000,
+      "pass": true
+    },
+    {
+      "label": "academic_years unknown field",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "programs valid",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "label": "programs duplicate",
+      "expected": 11000,
+      "actual": 11000,
+      "pass": true
+    },
+    {
+      "label": "programs unknown field",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "students valid",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "label": "students duplicate",
+      "expected": 11000,
+      "actual": 11000,
+      "pass": true
+    },
+    {
+      "label": "students unknown field",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "teachers valid",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "label": "teachers duplicate",
+      "expected": 11000,
+      "actual": 11000,
+      "pass": true
+    },
+    {
+      "label": "teachers unknown field",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "courses valid",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "label": "courses duplicate",
+      "expected": 11000,
+      "actual": 11000,
+      "pass": true
+    },
+    {
+      "label": "courses unknown field",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "course_offerings valid",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "label": "course_offerings duplicate",
+      "expected": 11000,
+      "actual": 11000,
+      "pass": true
+    },
+    {
+      "label": "course_offerings unknown field",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "enrollments valid",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "label": "enrollments duplicate",
+      "expected": 11000,
+      "actual": 11000,
+      "pass": true
+    },
+    {
+      "label": "enrollments unknown field",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "year gap",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "overlap",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "duplicate group",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "missing block",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "boolean type",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "blank title",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "null patronymic",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "weight sum",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "unreachable 34%",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "missing final in policy",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "foreign control",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "module outside course",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "duplicate control",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "invalid score -1",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "invalid score 11",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "invalid score 2.5",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "invalid score \"7\"",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "invalid score null",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "missing student",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "review with score",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "duplicate result",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "unsigned debt",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "mixed outcome",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "empty outcome",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "no change",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "history limit",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "decimal and numeric outcome",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "label": "status conflict",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "binary outcome shape",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "label": "attempt gap",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "small commission",
+      "expected": 121,
+      "actual": 121,
+      "pass": true
+    },
+    {
+      "label": "two attempts and correction shape",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "label": "three groups and one block",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "label": "another year label",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    }
+  ],
+  "failed": 0,
+  "passed": 55,
+  "remaining_scratch": [],
+  "after": {
+    "academic_years": 1,
+    "programs": 3,
+    "students": 120,
+    "teachers": 20,
+    "courses": 20,
+    "course_offerings": 36,
+    "enrollments": 1200
+  }
+}

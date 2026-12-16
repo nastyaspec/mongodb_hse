@@ -1,0 +1,268 @@
+{
+  "parameters": {
+    "program": "DE",
+    "year": "2026/2027",
+    "study_year": 1,
+    "half": 1,
+    "scope": "all",
+    "level": "group",
+    "split": true
+  },
+  "count": 7,
+  "rows": [
+    {
+      "_id": {
+        "unit": "DE-26-1",
+        "international": false
+      },
+      "students": 15,
+      "average": 6.655555555555555,
+      "passed": 87,
+      "approved": 90,
+      "suppressed": false,
+      "success": 0.9666666666666667
+    },
+    {
+      "_id": {
+        "unit": "DE-26-1",
+        "international": true
+      },
+      "students": 5,
+      "average": 5.486666666666666,
+      "passed": 30,
+      "approved": 30,
+      "suppressed": false,
+      "success": 1
+    },
+    {
+      "_id": {
+        "unit": "DE-26-2",
+        "international": null
+      },
+      "students": 20,
+      "average": 7.49,
+      "passed": 120,
+      "approved": 120,
+      "suppressed": true,
+      "success": 1
+    },
+    {
+      "_id": {
+        "unit": "DS-26-1",
+        "international": null
+      },
+      "students": 20,
+      "average": 6.734999999999999,
+      "passed": 120,
+      "approved": 120,
+      "suppressed": true,
+      "success": 1
+    },
+    {
+      "_id": {
+        "unit": "DS-26-2",
+        "international": null
+      },
+      "students": 20,
+      "average": 6.966666666666667,
+      "passed": 118,
+      "approved": 120,
+      "suppressed": true,
+      "success": 0.9833333333333333
+    },
+    {
+      "_id": {
+        "unit": "SE-26-1",
+        "international": null
+      },
+      "students": 20,
+      "average": 7.456666666666666,
+      "passed": 120,
+      "approved": 120,
+      "suppressed": true,
+      "success": 1
+    },
+    {
+      "_id": {
+        "unit": "SE-26-2",
+        "international": null
+      },
+      "students": 20,
+      "average": 7.245,
+      "passed": 118,
+      "approved": 120,
+      "suppressed": true,
+      "success": 0.9833333333333333
+    }
+  ],
+  "programs": [
+    {
+      "_id": {
+        "unit": "DE",
+        "international": false
+      },
+      "students": 34,
+      "average": 7.065686274509804,
+      "passed": 201,
+      "approved": 204,
+      "suppressed": false,
+      "success": 0.9852941176470589
+    },
+    {
+      "_id": {
+        "unit": "DE",
+        "international": true
+      },
+      "students": 6,
+      "average": 6.138888888888889,
+      "passed": 36,
+      "approved": 36,
+      "suppressed": false,
+      "success": 1
+    },
+    {
+      "_id": {
+        "unit": "DS",
+        "international": false
+      },
+      "students": 35,
+      "average": 6.806666666666667,
+      "passed": 208,
+      "approved": 210,
+      "suppressed": false,
+      "success": 0.9904761904761905
+    },
+    {
+      "_id": {
+        "unit": "DS",
+        "international": true
+      },
+      "students": 5,
+      "average": 7.159999999999999,
+      "passed": 30,
+      "approved": 30,
+      "suppressed": false,
+      "success": 1
+    },
+    {
+      "_id": {
+        "unit": "SE",
+        "international": null
+      },
+      "students": 40,
+      "average": 7.350833333333332,
+      "passed": 238,
+      "approved": 240,
+      "suppressed": true,
+      "success": 0.9916666666666667
+    }
+  ],
+  "university": [
+    {
+      "_id": {
+        "unit": "all",
+        "international": false
+      },
+      "students": 108,
+      "average": 7.078703703703703,
+      "passed": 641,
+      "approved": 648,
+      "suppressed": false,
+      "success": 0.9891975308641975
+    },
+    {
+      "_id": {
+        "unit": "all",
+        "international": true
+      },
+      "students": 12,
+      "average": 6.719444444444445,
+      "passed": 72,
+      "approved": 72,
+      "suppressed": false,
+      "success": 1
+    }
+  ],
+  "tests": [
+    {
+      "rule": "coverage",
+      "expected": 120,
+      "actual": 120,
+      "pass": true
+    },
+    {
+      "rule": "privacy",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "rule": "approved",
+      "expected": 720,
+      "actual": 720,
+      "pass": true
+    },
+    {
+      "rule": "coverage",
+      "expected": 120,
+      "actual": 120,
+      "pass": true
+    },
+    {
+      "rule": "privacy",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "rule": "approved",
+      "expected": 720,
+      "actual": 720,
+      "pass": true
+    },
+    {
+      "rule": "coverage",
+      "expected": 120,
+      "actual": 120,
+      "pass": true
+    },
+    {
+      "rule": "privacy",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "rule": "approved",
+      "expected": 720,
+      "actual": 720,
+      "pass": true
+    },
+    {
+      "rule": "numeric averages",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "rule": "small subgroups",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "rule": "international",
+      "expected": 12,
+      "actual": 12,
+      "pass": true
+    },
+    {
+      "rule": "no closed rows",
+      "expected": null,
+      "actual": null,
+      "pass": true
+    }
+  ],
+  "discrepancies": [],
+  "status": "ok"
+}

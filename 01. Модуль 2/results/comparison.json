@@ -1,0 +1,1958 @@
+[
+  {
+    "id": "student",
+    "collection": "enrollments",
+    "mode": "auto",
+    "file": "student_auto.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "uq_enrollment"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 10,
+    "keys": 10,
+    "nReturned": 10,
+    "cursorDocs": 10,
+    "cursorKeys": 10,
+    "executionTimeMillis": 0,
+    "rows": 10,
+    "hash": "39677b517fae7b5d46c90847571df1ddeae6fce3ecdd929aa5fe1a5f7a8d2d95",
+    "identical": true,
+    "K": 120,
+    "P": 99.16666666666667
+  },
+  {
+    "id": "student",
+    "collection": "enrollments",
+    "mode": "uq_enrollment",
+    "file": "student_uq_enrollment.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "uq_enrollment"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 10,
+    "keys": 10,
+    "nReturned": 10,
+    "cursorDocs": 10,
+    "cursorKeys": 10,
+    "executionTimeMillis": 0,
+    "rows": 10,
+    "hash": "39677b517fae7b5d46c90847571df1ddeae6fce3ecdd929aa5fe1a5f7a8d2d95",
+    "identical": true,
+    "K": 120,
+    "P": 99.16666666666667
+  },
+  {
+    "id": "student",
+    "collection": "enrollments",
+    "mode": "ix_sheet",
+    "file": "student_ix_sheet.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "ix_sheet"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 1200,
+    "keys": 1200,
+    "nReturned": 10,
+    "cursorDocs": 1200,
+    "cursorKeys": 1200,
+    "executionTimeMillis": 0,
+    "rows": 10,
+    "hash": "39677b517fae7b5d46c90847571df1ddeae6fce3ecdd929aa5fe1a5f7a8d2d95",
+    "identical": true,
+    "K": 1,
+    "P": 0
+  },
+  {
+    "id": "student",
+    "collection": "enrollments",
+    "mode": "natural",
+    "file": "student_natural.json",
+    "stages": [
+      "COLLSCAN"
+    ],
+    "indexes": [],
+    "lookups": [],
+    "operators": [],
+    "scans": 1,
+    "docs": 1200,
+    "keys": 0,
+    "nReturned": 10,
+    "cursorDocs": 1200,
+    "cursorKeys": 0,
+    "executionTimeMillis": 0,
+    "rows": 10,
+    "hash": "39677b517fae7b5d46c90847571df1ddeae6fce3ecdd929aa5fe1a5f7a8d2d95",
+    "identical": true,
+    "K": 1,
+    "P": 0
+  },
+  {
+    "id": "pair",
+    "collection": "enrollments",
+    "mode": "auto",
+    "file": "pair_auto.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "uq_enrollment"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 1,
+    "keys": 1,
+    "nReturned": 1,
+    "cursorDocs": 1,
+    "cursorKeys": 1,
+    "executionTimeMillis": 0,
+    "rows": 1,
+    "hash": "0b4a41c53169f373f2306d342a50df5e02e1207452f93c1bb2495a05815d28d3",
+    "identical": true,
+    "K": 1200,
+    "P": 99.91666666666667
+  },
+  {
+    "id": "pair",
+    "collection": "enrollments",
+    "mode": "uq_enrollment",
+    "file": "pair_uq_enrollment.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "uq_enrollment"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 1,
+    "keys": 1,
+    "nReturned": 1,
+    "cursorDocs": 1,
+    "cursorKeys": 1,
+    "executionTimeMillis": 0,
+    "rows": 1,
+    "hash": "0b4a41c53169f373f2306d342a50df5e02e1207452f93c1bb2495a05815d28d3",
+    "identical": true,
+    "K": 1200,
+    "P": 99.91666666666667
+  },
+  {
+    "id": "pair",
+    "collection": "enrollments",
+    "mode": "ix_sheet",
+    "file": "pair_ix_sheet.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "ix_sheet"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 1,
+    "keys": 1,
+    "nReturned": 1,
+    "cursorDocs": 1,
+    "cursorKeys": 1,
+    "executionTimeMillis": 0,
+    "rows": 1,
+    "hash": "0b4a41c53169f373f2306d342a50df5e02e1207452f93c1bb2495a05815d28d3",
+    "identical": true,
+    "K": 1200,
+    "P": 99.91666666666667
+  },
+  {
+    "id": "pair",
+    "collection": "enrollments",
+    "mode": "natural",
+    "file": "pair_natural.json",
+    "stages": [
+      "COLLSCAN"
+    ],
+    "indexes": [],
+    "lookups": [],
+    "operators": [],
+    "scans": 1,
+    "docs": 1200,
+    "keys": 0,
+    "nReturned": 1,
+    "cursorDocs": 1200,
+    "cursorKeys": 0,
+    "executionTimeMillis": 0,
+    "rows": 1,
+    "hash": "0b4a41c53169f373f2306d342a50df5e02e1207452f93c1bb2495a05815d28d3",
+    "identical": true,
+    "K": 1,
+    "P": 0
+  },
+  {
+    "id": "debt",
+    "collection": "enrollments",
+    "mode": "auto",
+    "file": "debt_auto.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "ix_debt"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 2,
+    "keys": 2,
+    "nReturned": 2,
+    "cursorDocs": 2,
+    "cursorKeys": 2,
+    "executionTimeMillis": 0,
+    "rows": 2,
+    "hash": "c197bd1b91041ee9744685539169c42a5ec01b1220a573d6ef11b2add4ab1a46",
+    "identical": true,
+    "K": 600,
+    "P": 99.83333333333333
+  },
+  {
+    "id": "debt",
+    "collection": "enrollments",
+    "mode": "ix_debt",
+    "file": "debt_ix_debt.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "ix_debt"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 2,
+    "keys": 2,
+    "nReturned": 2,
+    "cursorDocs": 2,
+    "cursorKeys": 2,
+    "executionTimeMillis": 0,
+    "rows": 2,
+    "hash": "c197bd1b91041ee9744685539169c42a5ec01b1220a573d6ef11b2add4ab1a46",
+    "identical": true,
+    "K": 600,
+    "P": 99.83333333333333
+  },
+  {
+    "id": "debt",
+    "collection": "enrollments",
+    "mode": "uq_enrollment",
+    "file": "debt_uq_enrollment.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "uq_enrollment"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 10,
+    "keys": 10,
+    "nReturned": 2,
+    "cursorDocs": 10,
+    "cursorKeys": 10,
+    "executionTimeMillis": 0,
+    "rows": 2,
+    "hash": "c197bd1b91041ee9744685539169c42a5ec01b1220a573d6ef11b2add4ab1a46",
+    "identical": true,
+    "K": 120,
+    "P": 99.16666666666667
+  },
+  {
+    "id": "debt",
+    "collection": "enrollments",
+    "mode": "natural",
+    "file": "debt_natural.json",
+    "stages": [
+      "COLLSCAN"
+    ],
+    "indexes": [],
+    "lookups": [],
+    "operators": [],
+    "scans": 1,
+    "docs": 1200,
+    "keys": 0,
+    "nReturned": 2,
+    "cursorDocs": 1200,
+    "cursorKeys": 0,
+    "executionTimeMillis": 0,
+    "rows": 2,
+    "hash": "c197bd1b91041ee9744685539169c42a5ec01b1220a573d6ef11b2add4ab1a46",
+    "identical": true,
+    "K": 1,
+    "P": 0
+  },
+  {
+    "id": "clear",
+    "collection": "enrollments",
+    "mode": "auto",
+    "file": "clear_auto.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "ix_debt"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 0,
+    "keys": 0,
+    "nReturned": 0,
+    "cursorDocs": 0,
+    "cursorKeys": 0,
+    "executionTimeMillis": 0,
+    "rows": 0,
+    "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "identical": true,
+    "K": null,
+    "P": 100
+  },
+  {
+    "id": "clear",
+    "collection": "enrollments",
+    "mode": "ix_debt",
+    "file": "clear_ix_debt.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "ix_debt"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 0,
+    "keys": 0,
+    "nReturned": 0,
+    "cursorDocs": 0,
+    "cursorKeys": 0,
+    "executionTimeMillis": 0,
+    "rows": 0,
+    "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "identical": true,
+    "K": null,
+    "P": 100
+  },
+  {
+    "id": "clear",
+    "collection": "enrollments",
+    "mode": "uq_enrollment",
+    "file": "clear_uq_enrollment.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "uq_enrollment"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 10,
+    "keys": 10,
+    "nReturned": 0,
+    "cursorDocs": 10,
+    "cursorKeys": 10,
+    "executionTimeMillis": 0,
+    "rows": 0,
+    "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "identical": true,
+    "K": 120,
+    "P": 99.16666666666667
+  },
+  {
+    "id": "clear",
+    "collection": "enrollments",
+    "mode": "natural",
+    "file": "clear_natural.json",
+    "stages": [
+      "COLLSCAN"
+    ],
+    "indexes": [],
+    "lookups": [],
+    "operators": [],
+    "scans": 1,
+    "docs": 1200,
+    "keys": 0,
+    "nReturned": 0,
+    "cursorDocs": 1200,
+    "cursorKeys": 0,
+    "executionTimeMillis": 0,
+    "rows": 0,
+    "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "identical": true,
+    "K": 1,
+    "P": 0
+  },
+  {
+    "id": "sheet",
+    "collection": "enrollments",
+    "mode": "auto",
+    "file": "sheet_auto.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "ix_sheet"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 40,
+    "keys": 40,
+    "nReturned": 40,
+    "cursorDocs": 40,
+    "cursorKeys": 40,
+    "executionTimeMillis": 0,
+    "rows": 40,
+    "hash": "ef7e4f81081fc431dca8eb145712b0b14e3f6a7149f8246aeea055aac4977107",
+    "identical": true,
+    "K": 30,
+    "P": 96.66666666666667
+  },
+  {
+    "id": "sheet",
+    "collection": "enrollments",
+    "mode": "ix_sheet",
+    "file": "sheet_ix_sheet.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "ix_sheet"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 40,
+    "keys": 40,
+    "nReturned": 40,
+    "cursorDocs": 40,
+    "cursorKeys": 40,
+    "executionTimeMillis": 0,
+    "rows": 40,
+    "hash": "ef7e4f81081fc431dca8eb145712b0b14e3f6a7149f8246aeea055aac4977107",
+    "identical": true,
+    "K": 30,
+    "P": 96.66666666666667
+  },
+  {
+    "id": "sheet",
+    "collection": "enrollments",
+    "mode": "uq_enrollment",
+    "file": "sheet_uq_enrollment.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "uq_enrollment"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 1200,
+    "keys": 1200,
+    "nReturned": 40,
+    "cursorDocs": 1200,
+    "cursorKeys": 1200,
+    "executionTimeMillis": 0,
+    "rows": 40,
+    "hash": "ef7e4f81081fc431dca8eb145712b0b14e3f6a7149f8246aeea055aac4977107",
+    "identical": true,
+    "K": 1,
+    "P": 0
+  },
+  {
+    "id": "sheet",
+    "collection": "enrollments",
+    "mode": "natural",
+    "file": "sheet_natural.json",
+    "stages": [
+      "COLLSCAN"
+    ],
+    "indexes": [],
+    "lookups": [],
+    "operators": [],
+    "scans": 1,
+    "docs": 1200,
+    "keys": 0,
+    "nReturned": 40,
+    "cursorDocs": 1200,
+    "cursorKeys": 0,
+    "executionTimeMillis": 0,
+    "rows": 40,
+    "hash": "ef7e4f81081fc431dca8eb145712b0b14e3f6a7149f8246aeea055aac4977107",
+    "identical": true,
+    "K": 1,
+    "P": 0
+  },
+  {
+    "id": "missing",
+    "collection": "enrollments",
+    "mode": "auto",
+    "file": "missing_auto.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "ix_sheet"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 40,
+    "keys": 40,
+    "nReturned": 9,
+    "cursorDocs": 40,
+    "cursorKeys": 40,
+    "executionTimeMillis": 0,
+    "rows": 9,
+    "hash": "e157c1830ec5fedd03a3a6c41a1e9249ea163fa586fa103bc5d16ccb0fee7db9",
+    "identical": true,
+    "K": 30,
+    "P": 96.66666666666667
+  },
+  {
+    "id": "missing",
+    "collection": "enrollments",
+    "mode": "ix_sheet",
+    "file": "missing_ix_sheet.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "ix_sheet"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 40,
+    "keys": 40,
+    "nReturned": 9,
+    "cursorDocs": 40,
+    "cursorKeys": 40,
+    "executionTimeMillis": 0,
+    "rows": 9,
+    "hash": "e157c1830ec5fedd03a3a6c41a1e9249ea163fa586fa103bc5d16ccb0fee7db9",
+    "identical": true,
+    "K": 30,
+    "P": 96.66666666666667
+  },
+  {
+    "id": "missing",
+    "collection": "enrollments",
+    "mode": "natural",
+    "file": "missing_natural.json",
+    "stages": [
+      "COLLSCAN"
+    ],
+    "indexes": [],
+    "lookups": [],
+    "operators": [],
+    "scans": 1,
+    "docs": 1200,
+    "keys": 0,
+    "nReturned": 9,
+    "cursorDocs": 1200,
+    "cursorKeys": 0,
+    "executionTimeMillis": 0,
+    "rows": 9,
+    "hash": "e157c1830ec5fedd03a3a6c41a1e9249ea163fa586fa103bc5d16ccb0fee7db9",
+    "identical": true,
+    "K": 1,
+    "P": 0
+  },
+  {
+    "id": "teacher",
+    "collection": "course_offerings",
+    "mode": "auto",
+    "file": "teacher_auto.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "ix_teacher_year"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 3,
+    "keys": 3,
+    "nReturned": 3,
+    "cursorDocs": 3,
+    "cursorKeys": 3,
+    "executionTimeMillis": 0,
+    "rows": 3,
+    "hash": "a7638c27c98a50b2d786e06553b26500c314bea35aa2b44a493223963600df86",
+    "identical": true,
+    "K": 12,
+    "P": 91.66666666666666
+  },
+  {
+    "id": "teacher",
+    "collection": "course_offerings",
+    "mode": "ix_teacher_year",
+    "file": "teacher_ix_teacher_year.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "ix_teacher_year"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 3,
+    "keys": 3,
+    "nReturned": 3,
+    "cursorDocs": 3,
+    "cursorKeys": 3,
+    "executionTimeMillis": 0,
+    "rows": 3,
+    "hash": "a7638c27c98a50b2d786e06553b26500c314bea35aa2b44a493223963600df86",
+    "identical": true,
+    "K": 12,
+    "P": 91.66666666666666
+  },
+  {
+    "id": "teacher",
+    "collection": "course_offerings",
+    "mode": "natural",
+    "file": "teacher_natural.json",
+    "stages": [
+      "COLLSCAN"
+    ],
+    "indexes": [],
+    "lookups": [],
+    "operators": [],
+    "scans": 1,
+    "docs": 36,
+    "keys": 0,
+    "nReturned": 3,
+    "cursorDocs": 36,
+    "cursorKeys": 0,
+    "executionTimeMillis": 0,
+    "rows": 3,
+    "hash": "a7638c27c98a50b2d786e06553b26500c314bea35aa2b44a493223963600df86",
+    "identical": true,
+    "K": 1,
+    "P": 0
+  },
+  {
+    "id": "rating",
+    "collection": "programs",
+    "mode": "auto",
+    "file": "rating_auto.json",
+    "stages": [
+      "EXPRESS_IXSCAN"
+    ],
+    "indexes": [
+      "_id_",
+      "ix_cohort",
+      "uq_enrollment",
+      "uq_delivery"
+    ],
+    "lookups": [
+      {
+        "from": "students",
+        "indexes": [
+          "ix_cohort"
+        ],
+        "docs": 120,
+        "keys": 120,
+        "scans": 0
+      },
+      {
+        "from": "enrollments",
+        "indexes": [
+          "uq_enrollment"
+        ],
+        "docs": 400,
+        "keys": 400,
+        "scans": 0
+      },
+      {
+        "from": "course_offerings",
+        "indexes": [
+          "_id_"
+        ],
+        "docs": 400,
+        "keys": 640,
+        "scans": 0
+      },
+      {
+        "from": "course_offerings",
+        "indexes": [
+          "uq_delivery"
+        ],
+        "docs": 480,
+        "keys": 480,
+        "scans": 0
+      }
+    ],
+    "operators": [
+      {
+        "op": "$cursor",
+        "rows": 1,
+        "msEstimate": 1,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$lookup",
+        "rows": 40,
+        "msEstimate": 1,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$lookup",
+        "rows": 40,
+        "msEstimate": 3,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$lookup",
+        "rows": 40,
+        "msEstimate": 4,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$set",
+        "rows": 40,
+        "msEstimate": 4,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$set",
+        "rows": 40,
+        "msEstimate": 4,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$lookup",
+        "rows": 40,
+        "msEstimate": 9,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$set",
+        "rows": 40,
+        "msEstimate": 9,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$set",
+        "rows": 40,
+        "msEstimate": 9,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$set",
+        "rows": 40,
+        "msEstimate": 9,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$project",
+        "rows": 40,
+        "msEstimate": 9,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$facet",
+        "rows": 1,
+        "msEstimate": 9,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$internalFacetTeeConsumer",
+        "rows": 40,
+        "msEstimate": 9,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$match",
+        "rows": 0,
+        "msEstimate": 9,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$project",
+        "rows": 0,
+        "msEstimate": 9,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$internalFacetTeeConsumer",
+        "rows": 40,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$group",
+        "rows": 2,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": 0
+      },
+      {
+        "op": "$sort",
+        "rows": 2,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": 0
+      },
+      {
+        "op": "$group",
+        "rows": 1,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": 0
+      },
+      {
+        "op": "$set",
+        "rows": 1,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$unwind",
+        "rows": 2,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$unwind",
+        "rows": 40,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$replaceRoot",
+        "rows": 40,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$unwind",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$set",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$sort",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": 0
+      },
+      {
+        "op": "$_internalSetWindowFields",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": null
+      },
+      {
+        "op": "$addFields",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$sort",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": 0
+      },
+      {
+        "op": "$_internalSetWindowFields",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": null
+      },
+      {
+        "op": "$project",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$set",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$group",
+        "rows": 40,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": 0
+      },
+      {
+        "op": "$replaceRoot",
+        "rows": 40,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$project",
+        "rows": 40,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$sort",
+        "rows": 40,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": 0
+      }
+    ],
+    "scans": 0,
+    "docs": 1401,
+    "keys": 1641,
+    "nReturned": 1,
+    "cursorDocs": 1,
+    "cursorKeys": 1,
+    "executionTimeMillis": 10,
+    "rows": 40,
+    "hash": "8cf56de30d7813739fc3a5b790aad1ff1315e95fd43ce1ff19f3068eb8f9f9c4",
+    "identical": true,
+    "K": 1.001427551748751,
+    "P": 0.14255167498218313
+  },
+  {
+    "id": "rating",
+    "collection": "programs",
+    "mode": "_id_",
+    "file": "rating__id_.json",
+    "stages": [
+      "PROJECTION_SIMPLE",
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "_id_",
+      "ix_cohort",
+      "uq_enrollment",
+      "uq_delivery"
+    ],
+    "lookups": [
+      {
+        "from": "students",
+        "indexes": [
+          "ix_cohort"
+        ],
+        "docs": 120,
+        "keys": 120,
+        "scans": 0
+      },
+      {
+        "from": "enrollments",
+        "indexes": [
+          "uq_enrollment"
+        ],
+        "docs": 400,
+        "keys": 400,
+        "scans": 0
+      },
+      {
+        "from": "course_offerings",
+        "indexes": [
+          "_id_"
+        ],
+        "docs": 400,
+        "keys": 640,
+        "scans": 0
+      },
+      {
+        "from": "course_offerings",
+        "indexes": [
+          "uq_delivery"
+        ],
+        "docs": 480,
+        "keys": 480,
+        "scans": 0
+      }
+    ],
+    "operators": [
+      {
+        "op": "$cursor",
+        "rows": 1,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$lookup",
+        "rows": 40,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$lookup",
+        "rows": 40,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$lookup",
+        "rows": 40,
+        "msEstimate": 3,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$set",
+        "rows": 40,
+        "msEstimate": 3,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$set",
+        "rows": 40,
+        "msEstimate": 3,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$lookup",
+        "rows": 40,
+        "msEstimate": 10,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$set",
+        "rows": 40,
+        "msEstimate": 10,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$set",
+        "rows": 40,
+        "msEstimate": 10,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$set",
+        "rows": 40,
+        "msEstimate": 10,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$project",
+        "rows": 40,
+        "msEstimate": 10,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$facet",
+        "rows": 1,
+        "msEstimate": 10,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$internalFacetTeeConsumer",
+        "rows": 40,
+        "msEstimate": 10,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$match",
+        "rows": 0,
+        "msEstimate": 10,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$project",
+        "rows": 0,
+        "msEstimate": 10,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$internalFacetTeeConsumer",
+        "rows": 40,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$group",
+        "rows": 2,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": 0
+      },
+      {
+        "op": "$sort",
+        "rows": 2,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": 0
+      },
+      {
+        "op": "$group",
+        "rows": 1,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": 0
+      },
+      {
+        "op": "$set",
+        "rows": 1,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$unwind",
+        "rows": 2,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$unwind",
+        "rows": 40,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$replaceRoot",
+        "rows": 40,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$unwind",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$set",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$sort",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": 0
+      },
+      {
+        "op": "$_internalSetWindowFields",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": null
+      },
+      {
+        "op": "$addFields",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$sort",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": 0
+      },
+      {
+        "op": "$_internalSetWindowFields",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": null
+      },
+      {
+        "op": "$project",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$set",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$group",
+        "rows": 40,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": 0
+      },
+      {
+        "op": "$replaceRoot",
+        "rows": 40,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$project",
+        "rows": 40,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$sort",
+        "rows": 40,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": 0
+      }
+    ],
+    "scans": 0,
+    "docs": 1401,
+    "keys": 1641,
+    "nReturned": 1,
+    "cursorDocs": 1,
+    "cursorKeys": 1,
+    "executionTimeMillis": 12,
+    "rows": 40,
+    "hash": "8cf56de30d7813739fc3a5b790aad1ff1315e95fd43ce1ff19f3068eb8f9f9c4",
+    "identical": true,
+    "K": 1.001427551748751,
+    "P": 0.14255167498218313
+  },
+  {
+    "id": "rating",
+    "collection": "programs",
+    "mode": "natural",
+    "file": "rating_natural.json",
+    "stages": [
+      "PROJECTION_SIMPLE",
+      "COLLSCAN"
+    ],
+    "indexes": [
+      "ix_cohort",
+      "uq_enrollment",
+      "_id_",
+      "uq_delivery"
+    ],
+    "lookups": [
+      {
+        "from": "students",
+        "indexes": [
+          "ix_cohort"
+        ],
+        "docs": 120,
+        "keys": 120,
+        "scans": 0
+      },
+      {
+        "from": "enrollments",
+        "indexes": [
+          "uq_enrollment"
+        ],
+        "docs": 400,
+        "keys": 400,
+        "scans": 0
+      },
+      {
+        "from": "course_offerings",
+        "indexes": [
+          "_id_"
+        ],
+        "docs": 400,
+        "keys": 640,
+        "scans": 0
+      },
+      {
+        "from": "course_offerings",
+        "indexes": [
+          "uq_delivery"
+        ],
+        "docs": 480,
+        "keys": 480,
+        "scans": 0
+      }
+    ],
+    "operators": [
+      {
+        "op": "$cursor",
+        "rows": 1,
+        "msEstimate": 1,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$lookup",
+        "rows": 40,
+        "msEstimate": 1,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$lookup",
+        "rows": 40,
+        "msEstimate": 4,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$lookup",
+        "rows": 40,
+        "msEstimate": 5,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$set",
+        "rows": 40,
+        "msEstimate": 5,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$set",
+        "rows": 40,
+        "msEstimate": 5,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$lookup",
+        "rows": 40,
+        "msEstimate": 8,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$set",
+        "rows": 40,
+        "msEstimate": 8,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$set",
+        "rows": 40,
+        "msEstimate": 8,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$set",
+        "rows": 40,
+        "msEstimate": 8,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$project",
+        "rows": 40,
+        "msEstimate": 8,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$facet",
+        "rows": 1,
+        "msEstimate": 8,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$internalFacetTeeConsumer",
+        "rows": 40,
+        "msEstimate": 8,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$match",
+        "rows": 0,
+        "msEstimate": 8,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$project",
+        "rows": 0,
+        "msEstimate": 8,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$internalFacetTeeConsumer",
+        "rows": 40,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$group",
+        "rows": 2,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": 0
+      },
+      {
+        "op": "$sort",
+        "rows": 2,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": 0
+      },
+      {
+        "op": "$group",
+        "rows": 1,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": 0
+      },
+      {
+        "op": "$set",
+        "rows": 1,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$unwind",
+        "rows": 2,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$unwind",
+        "rows": 40,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$replaceRoot",
+        "rows": 40,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$unwind",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$set",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$sort",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": 0
+      },
+      {
+        "op": "$_internalSetWindowFields",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": null
+      },
+      {
+        "op": "$addFields",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$sort",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": 0
+      },
+      {
+        "op": "$_internalSetWindowFields",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": null
+      },
+      {
+        "op": "$project",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$set",
+        "rows": 80,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$group",
+        "rows": 40,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": 0
+      },
+      {
+        "op": "$replaceRoot",
+        "rows": 40,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$project",
+        "rows": 40,
+        "msEstimate": 0,
+        "usedDisk": null,
+        "spills": null
+      },
+      {
+        "op": "$sort",
+        "rows": 40,
+        "msEstimate": 0,
+        "usedDisk": false,
+        "spills": 0
+      }
+    ],
+    "scans": 1,
+    "docs": 1403,
+    "keys": 1640,
+    "nReturned": 1,
+    "cursorDocs": 3,
+    "cursorKeys": 0,
+    "executionTimeMillis": 8,
+    "rows": 40,
+    "hash": "8cf56de30d7813739fc3a5b790aad1ff1315e95fd43ce1ff19f3068eb8f9f9c4",
+    "identical": true,
+    "K": 1,
+    "P": 0
+  },
+  {
+    "id": "copy_sheet",
+    "collection": "demo_6b216708d2b9074134250ed1",
+    "mode": "auto",
+    "file": "copy_sheet_auto.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "single"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 40,
+    "keys": 40,
+    "nReturned": 40,
+    "cursorDocs": 40,
+    "cursorKeys": 40,
+    "executionTimeMillis": 0,
+    "rows": 40,
+    "hash": "ef7e4f81081fc431dca8eb145712b0b14e3f6a7149f8246aeea055aac4977107",
+    "identical": true,
+    "K": 30,
+    "P": 96.66666666666667
+  },
+  {
+    "id": "copy_sheet",
+    "collection": "demo_6b216708d2b9074134250ed1",
+    "mode": "ix_sheet",
+    "file": "copy_sheet_ix_sheet.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "ix_sheet"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 40,
+    "keys": 40,
+    "nReturned": 40,
+    "cursorDocs": 40,
+    "cursorKeys": 40,
+    "executionTimeMillis": 0,
+    "rows": 40,
+    "hash": "ef7e4f81081fc431dca8eb145712b0b14e3f6a7149f8246aeea055aac4977107",
+    "identical": true,
+    "K": 30,
+    "P": 96.66666666666667
+  },
+  {
+    "id": "copy_sheet",
+    "collection": "demo_6b216708d2b9074134250ed1",
+    "mode": "single",
+    "file": "copy_sheet_single.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "single"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 40,
+    "keys": 40,
+    "nReturned": 40,
+    "cursorDocs": 40,
+    "cursorKeys": 40,
+    "executionTimeMillis": 0,
+    "rows": 40,
+    "hash": "ef7e4f81081fc431dca8eb145712b0b14e3f6a7149f8246aeea055aac4977107",
+    "identical": true,
+    "K": 30,
+    "P": 96.66666666666667
+  },
+  {
+    "id": "copy_sheet",
+    "collection": "demo_6b216708d2b9074134250ed1",
+    "mode": "natural",
+    "file": "copy_sheet_natural.json",
+    "stages": [
+      "COLLSCAN"
+    ],
+    "indexes": [],
+    "lookups": [],
+    "operators": [],
+    "scans": 1,
+    "docs": 1200,
+    "keys": 0,
+    "nReturned": 40,
+    "cursorDocs": 1200,
+    "cursorKeys": 0,
+    "executionTimeMillis": 0,
+    "rows": 40,
+    "hash": "ef7e4f81081fc431dca8eb145712b0b14e3f6a7149f8246aeea055aac4977107",
+    "identical": true,
+    "K": 1,
+    "P": 0
+  },
+  {
+    "id": "copy_missing",
+    "collection": "demo_6b216708d2b9074134250ed1",
+    "mode": "auto",
+    "file": "copy_missing_auto.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "single"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 40,
+    "keys": 40,
+    "nReturned": 9,
+    "cursorDocs": 40,
+    "cursorKeys": 40,
+    "executionTimeMillis": 0,
+    "rows": 9,
+    "hash": "e157c1830ec5fedd03a3a6c41a1e9249ea163fa586fa103bc5d16ccb0fee7db9",
+    "identical": true,
+    "K": 30,
+    "P": 96.66666666666667
+  },
+  {
+    "id": "copy_missing",
+    "collection": "demo_6b216708d2b9074134250ed1",
+    "mode": "ix_sheet",
+    "file": "copy_missing_ix_sheet.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "ix_sheet"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 40,
+    "keys": 40,
+    "nReturned": 9,
+    "cursorDocs": 40,
+    "cursorKeys": 40,
+    "executionTimeMillis": 0,
+    "rows": 9,
+    "hash": "e157c1830ec5fedd03a3a6c41a1e9249ea163fa586fa103bc5d16ccb0fee7db9",
+    "identical": true,
+    "K": 30,
+    "P": 96.66666666666667
+  },
+  {
+    "id": "copy_missing",
+    "collection": "demo_6b216708d2b9074134250ed1",
+    "mode": "single",
+    "file": "copy_missing_single.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "single"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 40,
+    "keys": 40,
+    "nReturned": 9,
+    "cursorDocs": 40,
+    "cursorKeys": 40,
+    "executionTimeMillis": 0,
+    "rows": 9,
+    "hash": "e157c1830ec5fedd03a3a6c41a1e9249ea163fa586fa103bc5d16ccb0fee7db9",
+    "identical": true,
+    "K": 30,
+    "P": 96.66666666666667
+  },
+  {
+    "id": "copy_missing",
+    "collection": "demo_6b216708d2b9074134250ed1",
+    "mode": "natural",
+    "file": "copy_missing_natural.json",
+    "stages": [
+      "COLLSCAN"
+    ],
+    "indexes": [],
+    "lookups": [],
+    "operators": [],
+    "scans": 1,
+    "docs": 1200,
+    "keys": 0,
+    "nReturned": 9,
+    "cursorDocs": 1200,
+    "cursorKeys": 0,
+    "executionTimeMillis": 0,
+    "rows": 9,
+    "hash": "e157c1830ec5fedd03a3a6c41a1e9249ea163fa586fa103bc5d16ccb0fee7db9",
+    "identical": true,
+    "K": 1,
+    "P": 0
+  },
+  {
+    "id": "copy_pair",
+    "collection": "demo_6b216708d2b9074134250ed1",
+    "mode": "auto",
+    "file": "copy_pair_auto.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "uq_enrollment"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 1,
+    "keys": 1,
+    "nReturned": 1,
+    "cursorDocs": 1,
+    "cursorKeys": 1,
+    "executionTimeMillis": 0,
+    "rows": 1,
+    "hash": "0b4a41c53169f373f2306d342a50df5e02e1207452f93c1bb2495a05815d28d3",
+    "identical": true,
+    "K": 1200,
+    "P": 99.91666666666667
+  },
+  {
+    "id": "copy_pair",
+    "collection": "demo_6b216708d2b9074134250ed1",
+    "mode": "ix_sheet",
+    "file": "copy_pair_ix_sheet.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "ix_sheet"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 1,
+    "keys": 1,
+    "nReturned": 1,
+    "cursorDocs": 1,
+    "cursorKeys": 1,
+    "executionTimeMillis": 0,
+    "rows": 1,
+    "hash": "0b4a41c53169f373f2306d342a50df5e02e1207452f93c1bb2495a05815d28d3",
+    "identical": true,
+    "K": 1200,
+    "P": 99.91666666666667
+  },
+  {
+    "id": "copy_pair",
+    "collection": "demo_6b216708d2b9074134250ed1",
+    "mode": "single",
+    "file": "copy_pair_single.json",
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "indexes": [
+      "single"
+    ],
+    "lookups": [],
+    "operators": [],
+    "scans": 0,
+    "docs": 40,
+    "keys": 40,
+    "nReturned": 1,
+    "cursorDocs": 40,
+    "cursorKeys": 40,
+    "executionTimeMillis": 0,
+    "rows": 1,
+    "hash": "0b4a41c53169f373f2306d342a50df5e02e1207452f93c1bb2495a05815d28d3",
+    "identical": true,
+    "K": 30,
+    "P": 96.66666666666667
+  },
+  {
+    "id": "copy_pair",
+    "collection": "demo_6b216708d2b9074134250ed1",
+    "mode": "natural",
+    "file": "copy_pair_natural.json",
+    "stages": [
+      "COLLSCAN"
+    ],
+    "indexes": [],
+    "lookups": [],
+    "operators": [],
+    "scans": 1,
+    "docs": 1200,
+    "keys": 0,
+    "nReturned": 1,
+    "cursorDocs": 1200,
+    "cursorKeys": 0,
+    "executionTimeMillis": 0,
+    "rows": 1,
+    "hash": "0b4a41c53169f373f2306d342a50df5e02e1207452f93c1bb2495a05815d28d3",
+    "identical": true,
+    "K": 1,
+    "P": 0
+  }
+]

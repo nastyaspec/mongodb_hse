@@ -1,0 +1,96 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "hse_academic.enrollments",
+    "parsedQuery": {
+      "student_id": {
+        "$eq": {
+          "$oid": "395a869a9598d8afaf9324cc"
+        }
+      }
+    },
+    "indexFilterSet": false,
+    "queryHash": "840990DF",
+    "planCacheShapeHash": "840990DF",
+    "planCacheKey": "D3EE6431",
+    "optimizationTimeMillis": 0,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "COLLSCAN",
+      "filter": {
+        "student_id": {
+          "$eq": {
+            "$oid": "395a869a9598d8afaf9324cc"
+          }
+        }
+      },
+      "direction": "forward"
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 10,
+    "executionTimeMillis": 0,
+    "totalKeysExamined": 0,
+    "totalDocsExamined": 1200,
+    "executionStages": {
+      "isCached": false,
+      "stage": "COLLSCAN",
+      "filter": {
+        "student_id": {
+          "$eq": {
+            "$oid": "395a869a9598d8afaf9324cc"
+          }
+        }
+      },
+      "nReturned": 10,
+      "executionTimeMillisEstimate": 0,
+      "works": 1201,
+      "advanced": 10,
+      "needTime": 1190,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "direction": "forward",
+      "docsExamined": 1200
+    }
+  },
+  "queryShapeHash": "F4DD3BECF7FDCDA6AD05A8E4E2B8A28CC0BAB107905D495A9A01400257402226",
+  "command": {
+    "find": "enrollments",
+    "filter": {
+      "student_id": {
+        "$oid": "395a869a9598d8afaf9324cc"
+      }
+    },
+    "hint": {
+      "$natural": 1
+    },
+    "$db": "hse_academic"
+  },
+  "serverInfo": {
+    "host": "4986ea77d821",
+    "port": 27017,
+    "version": "8.0.40",
+    "gitVersion": "64a02417d09c0fed482bc8ac72ac57125884961e"
+  },
+  "serverParameters": {
+    "internalQueryFacetBufferSizeBytes": 104857600,
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+    "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryMaxAddToSetBytes": 104857600,
+    "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1
+}

@@ -1,0 +1,62 @@
+{
+  "parameters": {
+    "program": "DE",
+    "year": "2026/2027",
+    "study_year": 1,
+    "half": 1,
+    "student": "S003"
+  },
+  "count": 2,
+  "rows": [
+    {
+      "remaining": 0,
+      "course": "C01",
+      "title": "Алгоритмический инструментарий",
+      "current": {
+        "score": 3
+      },
+      "period": {
+        "start": {
+          "$date": "2027-01-09T21:00:00Z"
+        },
+        "end": {
+          "$date": "2027-02-15T21:00:00Z"
+        }
+      },
+      "available": false
+    },
+    {
+      "remaining": 0,
+      "course": "C02",
+      "title": "Python для инженерии данных",
+      "current": {
+        "score": 3
+      },
+      "period": {
+        "start": {
+          "$date": "2027-01-09T21:00:00Z"
+        },
+        "end": {
+          "$date": "2027-02-15T21:00:00Z"
+        }
+      },
+      "available": false
+    }
+  ],
+  "tests": [
+    {
+      "rule": "debts",
+      "expected": 2,
+      "actual": 2,
+      "pass": true
+    },
+    {
+      "rule": "no debt",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    }
+  ],
+  "discrepancies": [],
+  "status": "ok"
+}

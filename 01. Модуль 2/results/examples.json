@@ -1,0 +1,1623 @@
+{
+  "academic_years": [
+    {
+      "_id": {
+        "$oid": "92471c7845e8fbdafbf495d5"
+      },
+      "label": "2026/2027",
+      "cutoff": {
+        "$date": "2027-03-01T21:00:00Z"
+      },
+      "modules": [
+        {
+          "number": 1,
+          "teaching": {
+            "start": {
+              "$date": "2026-08-31T21:00:00Z"
+            },
+            "end": {
+              "$date": "2026-10-25T21:00:00Z"
+            }
+          },
+          "session": {
+            "start": {
+              "$date": "2026-10-25T21:00:00Z"
+            },
+            "end": {
+              "$date": "2026-10-31T21:00:00Z"
+            }
+          }
+        },
+        {
+          "number": 2,
+          "teaching": {
+            "start": {
+              "$date": "2026-10-31T21:00:00Z"
+            },
+            "end": {
+              "$date": "2026-12-20T21:00:00Z"
+            }
+          },
+          "session": {
+            "start": {
+              "$date": "2026-12-20T21:00:00Z"
+            },
+            "end": {
+              "$date": "2026-12-30T21:00:00Z"
+            }
+          }
+        },
+        {
+          "number": 3,
+          "teaching": {
+            "start": {
+              "$date": "2027-01-08T21:00:00Z"
+            },
+            "end": {
+              "$date": "2027-03-24T21:00:00Z"
+            }
+          },
+          "session": {
+            "start": {
+              "$date": "2027-03-24T21:00:00Z"
+            },
+            "end": {
+              "$date": "2027-03-31T21:00:00Z"
+            }
+          }
+        },
+        {
+          "number": 4,
+          "teaching": {
+            "start": {
+              "$date": "2027-03-31T21:00:00Z"
+            },
+            "end": {
+              "$date": "2027-06-20T21:00:00Z"
+            }
+          },
+          "session": {
+            "start": {
+              "$date": "2027-06-20T21:00:00Z"
+            },
+            "end": {
+              "$date": "2027-06-30T21:00:00Z"
+            }
+          }
+        }
+      ],
+      "windows": [
+        {
+          "half": 1,
+          "period": {
+            "start": {
+              "$date": "2027-01-09T21:00:00Z"
+            },
+            "end": {
+              "$date": "2027-02-15T21:00:00Z"
+            }
+          }
+        },
+        {
+          "half": 2,
+          "period": {
+            "start": {
+              "$date": "2027-08-31T21:00:00Z"
+            },
+            "end": {
+              "$date": "2027-10-15T21:00:00Z"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "_id": {
+        "$oid": "1cb26be13b454f54c0cf8571"
+      },
+      "code": "DS",
+      "name": "Науки о данных (Data Science)",
+      "year_id": {
+        "$oid": "92471c7845e8fbdafbf495d5"
+      },
+      "study_year": 1,
+      "groups": [
+        {
+          "group_id": {
+            "$oid": "aa18366b98277423ac2eea08"
+          },
+          "code": "DS-26-1"
+        },
+        {
+          "group_id": {
+            "$oid": "4684ea51dbff3a7838d8c27c"
+          },
+          "code": "DS-26-2"
+        }
+      ],
+      "plan": [
+        {
+          "course_id": {
+            "$oid": "3c4233abca14e1eb6ce2a8a0"
+          },
+          "kind": "required"
+        },
+        {
+          "course_id": {
+            "$oid": "0d21dd92a9a264b1adaca14d"
+          },
+          "kind": "required"
+        },
+        {
+          "course_id": {
+            "$oid": "171ad5ec27a8160ed3798256"
+          },
+          "kind": "required"
+        },
+        {
+          "course_id": {
+            "$oid": "1874178a45b8f249946bd582"
+          },
+          "kind": "required"
+        },
+        {
+          "course_id": {
+            "$oid": "ad48ee9a59aac8d25c9cdf8b"
+          },
+          "kind": "required"
+        },
+        {
+          "course_id": {
+            "$oid": "5b87d92164b0bc7bce09378a"
+          },
+          "kind": "required"
+        },
+        {
+          "course_id": {
+            "$oid": "b476fd3eea52520ba4568fb4"
+          },
+          "kind": "required"
+        },
+        {
+          "course_id": {
+            "$oid": "df07951fc9f10f4b2fb67cc7"
+          },
+          "kind": "required"
+        },
+        {
+          "course_id": {
+            "$oid": "a2e48a3f829ade94c35b7d30"
+          },
+          "kind": "elective",
+          "block_id": {
+            "$oid": "d18b775276945b9f4f064260"
+          }
+        },
+        {
+          "course_id": {
+            "$oid": "b026623f8580aaacef32da7a"
+          },
+          "kind": "elective",
+          "block_id": {
+            "$oid": "d18b775276945b9f4f064260"
+          }
+        },
+        {
+          "course_id": {
+            "$oid": "83435f68adbe2c822371e377"
+          },
+          "kind": "elective",
+          "block_id": {
+            "$oid": "9d65fa766e3b64517a23500c"
+          }
+        },
+        {
+          "course_id": {
+            "$oid": "8583f352f4a507444bcaf9cf"
+          },
+          "kind": "elective",
+          "block_id": {
+            "$oid": "9d65fa766e3b64517a23500c"
+          }
+        }
+      ],
+      "blocks": [
+        {
+          "block_id": {
+            "$oid": "d18b775276945b9f4f064260"
+          },
+          "half": 1,
+          "count": 1,
+          "min_credits": 3,
+          "max_credits": 5
+        },
+        {
+          "block_id": {
+            "$oid": "9d65fa766e3b64517a23500c"
+          },
+          "half": 2,
+          "count": 1,
+          "min_credits": 3,
+          "max_credits": 5
+        }
+      ]
+    },
+    {
+      "_id": {
+        "$oid": "5212b6d4232a104a62bff34a"
+      },
+      "code": "SE",
+      "name": "Системная и программная инженерия",
+      "year_id": {
+        "$oid": "92471c7845e8fbdafbf495d5"
+      },
+      "study_year": 1,
+      "groups": [
+        {
+          "group_id": {
+            "$oid": "d30aff3790a7172f550679e0"
+          },
+          "code": "SE-26-1"
+        },
+        {
+          "group_id": {
+            "$oid": "ac39fb03d621e2e3348e6ae6"
+          },
+          "code": "SE-26-2"
+        }
+      ],
+      "plan": [
+        {
+          "course_id": {
+            "$oid": "3c4233abca14e1eb6ce2a8a0"
+          },
+          "kind": "required"
+        },
+        {
+          "course_id": {
+            "$oid": "e0cad7d60e2dd12ac7935847"
+          },
+          "kind": "required"
+        },
+        {
+          "course_id": {
+            "$oid": "171ad5ec27a8160ed3798256"
+          },
+          "kind": "required"
+        },
+        {
+          "course_id": {
+            "$oid": "5b37c441d84b3323d430f682"
+          },
+          "kind": "required"
+        },
+        {
+          "course_id": {
+            "$oid": "66c6ac86f739947e6cca107f"
+          },
+          "kind": "required"
+        },
+        {
+          "course_id": {
+            "$oid": "bead6461d65b9b30b43841c1"
+          },
+          "kind": "required"
+        },
+        {
+          "course_id": {
+            "$oid": "7cf1a5935fb776b00eda1cbb"
+          },
+          "kind": "required"
+        },
+        {
+          "course_id": {
+            "$oid": "346a623e3d7ab10e89bdd3b9"
+          },
+          "kind": "required"
+        },
+        {
+          "course_id": {
+            "$oid": "a2e48a3f829ade94c35b7d30"
+          },
+          "kind": "elective",
+          "block_id": {
+            "$oid": "49bf207adcd26516814c7731"
+          }
+        },
+        {
+          "course_id": {
+            "$oid": "b026623f8580aaacef32da7a"
+          },
+          "kind": "elective",
+          "block_id": {
+            "$oid": "49bf207adcd26516814c7731"
+          }
+        },
+        {
+          "course_id": {
+            "$oid": "83435f68adbe2c822371e377"
+          },
+          "kind": "elective",
+          "block_id": {
+            "$oid": "5b6a3688fc9cc30260e9c80a"
+          }
+        },
+        {
+          "course_id": {
+            "$oid": "8583f352f4a507444bcaf9cf"
+          },
+          "kind": "elective",
+          "block_id": {
+            "$oid": "5b6a3688fc9cc30260e9c80a"
+          }
+        }
+      ],
+      "blocks": [
+        {
+          "block_id": {
+            "$oid": "49bf207adcd26516814c7731"
+          },
+          "half": 1,
+          "count": 1,
+          "min_credits": 3,
+          "max_credits": 5
+        },
+        {
+          "block_id": {
+            "$oid": "5b6a3688fc9cc30260e9c80a"
+          },
+          "half": 2,
+          "count": 1,
+          "min_credits": 3,
+          "max_credits": 5
+        }
+      ]
+    },
+    {
+      "_id": {
+        "$oid": "b45f02762625093245512300"
+      },
+      "code": "DE",
+      "name": "Инженерия данных",
+      "year_id": {
+        "$oid": "92471c7845e8fbdafbf495d5"
+      },
+      "study_year": 1,
+      "groups": [
+        {
+          "group_id": {
+            "$oid": "5f770075096e4525c4bfb862"
+          },
+          "code": "DE-26-1"
+        },
+        {
+          "group_id": {
+            "$oid": "67ff48c627d977b0b2875b32"
+          },
+          "code": "DE-26-2"
+        }
+      ],
+      "plan": [
+        {
+          "course_id": {
+            "$oid": "3c4233abca14e1eb6ce2a8a0"
+          },
+          "kind": "required"
+        },
+        {
+          "course_id": {
+            "$oid": "ad48ee9a59aac8d25c9cdf8b"
+          },
+          "kind": "required"
+        },
+        {
+          "course_id": {
+            "$oid": "171ad5ec27a8160ed3798256"
+          },
+          "kind": "required"
+        },
+        {
+          "course_id": {
+            "$oid": "7cf1a5935fb776b00eda1cbb"
+          },
+          "kind": "required"
+        },
+        {
+          "course_id": {
+            "$oid": "b476fd3eea52520ba4568fb4"
+          },
+          "kind": "required"
+        },
+        {
+          "course_id": {
+            "$oid": "5b87d92164b0bc7bce09378a"
+          },
+          "kind": "required"
+        },
+        {
+          "course_id": {
+            "$oid": "0496591709ac1bc090e65259"
+          },
+          "kind": "required"
+        },
+        {
+          "course_id": {
+            "$oid": "b5dc9c2ef2a8bb1704fac51f"
+          },
+          "kind": "required"
+        },
+        {
+          "course_id": {
+            "$oid": "a2e48a3f829ade94c35b7d30"
+          },
+          "kind": "elective",
+          "block_id": {
+            "$oid": "0ffd51a1dae59b7eb93018b6"
+          }
+        },
+        {
+          "course_id": {
+            "$oid": "b026623f8580aaacef32da7a"
+          },
+          "kind": "elective",
+          "block_id": {
+            "$oid": "0ffd51a1dae59b7eb93018b6"
+          }
+        },
+        {
+          "course_id": {
+            "$oid": "83435f68adbe2c822371e377"
+          },
+          "kind": "elective",
+          "block_id": {
+            "$oid": "8ee1d3070a93da4646fc22ea"
+          }
+        },
+        {
+          "course_id": {
+            "$oid": "8583f352f4a507444bcaf9cf"
+          },
+          "kind": "elective",
+          "block_id": {
+            "$oid": "8ee1d3070a93da4646fc22ea"
+          }
+        }
+      ],
+      "blocks": [
+        {
+          "block_id": {
+            "$oid": "0ffd51a1dae59b7eb93018b6"
+          },
+          "half": 1,
+          "count": 1,
+          "min_credits": 3,
+          "max_credits": 5
+        },
+        {
+          "block_id": {
+            "$oid": "8ee1d3070a93da4646fc22ea"
+          },
+          "half": 2,
+          "count": 1,
+          "min_credits": 3,
+          "max_credits": 5
+        }
+      ]
+    }
+  ],
+  "students": [
+    {
+      "_id": {
+        "$oid": "01b0e71aa6aeadd2a1a8673a"
+      },
+      "student_no": "S073",
+      "name": {
+        "family": "Елизарова",
+        "given": "Варвара",
+        "patronymic": "Сергеевна"
+      },
+      "program_id": {
+        "$oid": "1cb26be13b454f54c0cf8571"
+      },
+      "group_id": {
+        "$oid": "4684ea51dbff3a7838d8c27c"
+      },
+      "is_international": false
+    },
+    {
+      "_id": {
+        "$oid": "02cd2aa0483e8fe909a80a58"
+      },
+      "student_no": "S102",
+      "name": {
+        "family": "Лобанова",
+        "given": "Марина",
+        "patronymic": "Константиновна"
+      },
+      "program_id": {
+        "$oid": "5212b6d4232a104a62bff34a"
+      },
+      "group_id": {
+        "$oid": "ac39fb03d621e2e3348e6ae6"
+      },
+      "is_international": false
+    },
+    {
+      "_id": {
+        "$oid": "04d0a336ff9abfedff14c04a"
+      },
+      "student_no": "S040",
+      "name": {
+        "family": "Ярова",
+        "given": "Ольга",
+        "patronymic": "Евгеньевна"
+      },
+      "program_id": {
+        "$oid": "b45f02762625093245512300"
+      },
+      "group_id": {
+        "$oid": "67ff48c627d977b0b2875b32"
+      },
+      "is_international": false
+    }
+  ],
+  "teachers": [
+    {
+      "_id": {
+        "$oid": "09bc14a82c286a674b433ea2"
+      },
+      "teacher_no": "T007",
+      "name": {
+        "family": "Аверина",
+        "given": "Наталья",
+        "patronymic": "Олеговна"
+      }
+    },
+    {
+      "_id": {
+        "$oid": "0cb90c683b964e4a3c8dc25b"
+      },
+      "teacher_no": "T017",
+      "name": {
+        "family": "Гусев",
+        "given": "Владислав",
+        "patronymic": "Константинович"
+      }
+    },
+    {
+      "_id": {
+        "$oid": "274942c0a3f003f20d2d39f4"
+      },
+      "teacher_no": "T003",
+      "name": {
+        "family": "Сорокин",
+        "given": "Вадим",
+        "patronymic": "Владимирович"
+      }
+    }
+  ],
+  "courses": [
+    {
+      "_id": {
+        "$oid": "0496591709ac1bc090e65259"
+      },
+      "code": "C08",
+      "title": "SQL: моделирование и управление базами данных"
+    },
+    {
+      "_id": {
+        "$oid": "0d21dd92a9a264b1adaca14d"
+      },
+      "code": "C14",
+      "title": "Теория вероятностей"
+    },
+    {
+      "_id": {
+        "$oid": "171ad5ec27a8160ed3798256"
+      },
+      "code": "C03",
+      "title": "Нереляционные базы данных"
+    }
+  ],
+  "course_offerings": [
+    {
+      "_id": {
+        "$oid": "0120608518f4e15501162323"
+      },
+      "course_id": {
+        "$oid": "a2e48a3f829ade94c35b7d30"
+      },
+      "program_id": {
+        "$oid": "5212b6d4232a104a62bff34a"
+      },
+      "year_id": {
+        "$oid": "92471c7845e8fbdafbf495d5"
+      },
+      "modules": [
+        2
+      ],
+      "teacher_ids": [
+        {
+          "$oid": "2e896cb818bf68e2930a5f26"
+        }
+      ],
+      "credits": 3,
+      "form": "pass_fail",
+      "formula": "weighted_sum",
+      "rounding": "half_up",
+      "pass_min": 4,
+      "controls": [
+        {
+          "control_id": {
+            "$oid": "61a5ea8d8f80ac6a987f6eeb"
+          },
+          "module": 2,
+          "kind": "homework",
+          "weight": 10,
+          "final": false,
+          "due_at": {
+            "$date": "2026-11-10T15:00:00Z"
+          }
+        },
+        {
+          "control_id": {
+            "$oid": "31d26cefe386b6e54a6c6e33"
+          },
+          "module": 2,
+          "kind": "lab",
+          "weight": 20,
+          "final": false,
+          "due_at": {
+            "$date": "2026-11-20T15:00:00Z"
+          }
+        },
+        {
+          "control_id": {
+            "$oid": "3706c9df9268fd313d3706e6"
+          },
+          "module": 2,
+          "kind": "project",
+          "weight": 30,
+          "final": false,
+          "due_at": {
+            "$date": "2026-12-11T15:00:00Z"
+          }
+        },
+        {
+          "control_id": {
+            "$oid": "18462c0a24834639ccbcc311"
+          },
+          "module": 2,
+          "kind": "credit",
+          "weight": 40,
+          "final": true,
+          "minimum": 4,
+          "due_at": {
+            "$date": "2026-12-28T15:00:00Z"
+          }
+        }
+      ],
+      "retake_policy": {
+        "mode": "replace_controls",
+        "control_ids": [
+          {
+            "$oid": "18462c0a24834639ccbcc311"
+          }
+        ]
+      }
+    },
+    {
+      "_id": {
+        "$oid": "0120d527c4844dd774d01c80"
+      },
+      "course_id": {
+        "$oid": "7cf1a5935fb776b00eda1cbb"
+      },
+      "program_id": {
+        "$oid": "b45f02762625093245512300"
+      },
+      "year_id": {
+        "$oid": "92471c7845e8fbdafbf495d5"
+      },
+      "modules": [
+        2
+      ],
+      "teacher_ids": [
+        {
+          "$oid": "d2f21a87ddaefdc91cc43c01"
+        }
+      ],
+      "credits": 5,
+      "form": "exam",
+      "formula": "weighted_sum",
+      "rounding": "half_up",
+      "pass_min": 4,
+      "controls": [
+        {
+          "control_id": {
+            "$oid": "89de33aefd07541eff6e0acb"
+          },
+          "module": 2,
+          "kind": "independent",
+          "weight": 20,
+          "final": false,
+          "due_at": {
+            "$date": "2026-11-10T10:00:00Z"
+          }
+        },
+        {
+          "control_id": {
+            "$oid": "9a79b90a4932ab686178dcb6"
+          },
+          "module": 2,
+          "kind": "oral",
+          "weight": 20,
+          "final": false,
+          "due_at": {
+            "$date": "2026-11-20T10:00:00Z"
+          }
+        },
+        {
+          "control_id": {
+            "$oid": "f897d9151c8aedb13c8000f4"
+          },
+          "module": 2,
+          "kind": "test_paper",
+          "weight": 20,
+          "final": false,
+          "due_at": {
+            "$date": "2026-12-11T10:00:00Z"
+          }
+        },
+        {
+          "control_id": {
+            "$oid": "b5aebb11e03803fdb793a1e2"
+          },
+          "module": 2,
+          "kind": "exam",
+          "weight": 40,
+          "final": true,
+          "minimum": 4,
+          "due_at": {
+            "$date": "2026-12-24T10:00:00Z"
+          }
+        }
+      ],
+      "retake_policy": {
+        "mode": "replace_controls",
+        "control_ids": [
+          {
+            "$oid": "b5aebb11e03803fdb793a1e2"
+          }
+        ]
+      }
+    },
+    {
+      "_id": {
+        "$oid": "0744e94326731d440cfe35af"
+      },
+      "course_id": {
+        "$oid": "ad48ee9a59aac8d25c9cdf8b"
+      },
+      "program_id": {
+        "$oid": "b45f02762625093245512300"
+      },
+      "year_id": {
+        "$oid": "92471c7845e8fbdafbf495d5"
+      },
+      "modules": [
+        1
+      ],
+      "teacher_ids": [
+        {
+          "$oid": "fa4222f1a7298375c587690b"
+        }
+      ],
+      "credits": 5,
+      "form": "graded_credit",
+      "formula": "weighted_sum",
+      "rounding": "half_up",
+      "pass_min": 4,
+      "controls": [
+        {
+          "control_id": {
+            "$oid": "cadec12e6a2f8c9f53eb6be1"
+          },
+          "module": 1,
+          "kind": "quiz",
+          "weight": 20,
+          "final": false,
+          "due_at": {
+            "$date": "2026-09-10T08:00:00Z"
+          }
+        },
+        {
+          "control_id": {
+            "$oid": "55093aaf7dfc79795b89f0c8"
+          },
+          "module": 1,
+          "kind": "quiz",
+          "weight": 20,
+          "final": false,
+          "due_at": {
+            "$date": "2026-09-24T08:00:00Z"
+          }
+        },
+        {
+          "control_id": {
+            "$oid": "1ed8883dcb6ef92a66db4ce5"
+          },
+          "module": 1,
+          "kind": "test_paper",
+          "weight": 20,
+          "final": false,
+          "due_at": {
+            "$date": "2026-10-14T08:00:00Z"
+          }
+        },
+        {
+          "control_id": {
+            "$oid": "b2b3c26a58463b2432bc4823"
+          },
+          "module": 1,
+          "kind": "project",
+          "weight": 40,
+          "final": true,
+          "minimum": 4,
+          "due_at": {
+            "$date": "2026-10-27T08:00:00Z"
+          }
+        }
+      ],
+      "retake_policy": {
+        "mode": "replace_controls",
+        "control_ids": [
+          {
+            "$oid": "b2b3c26a58463b2432bc4823"
+          }
+        ]
+      }
+    }
+  ],
+  "enrollments": [
+    {
+      "_id": {
+        "$oid": "00504e8568df11d6383fcb39"
+      },
+      "student_id": {
+        "$oid": "fba449b46e3482604f044de7"
+      },
+      "offering_id": {
+        "$oid": "d1df067d4e8845dfbfc4c7e1"
+      },
+      "enrolled_at": {
+        "$date": "2026-09-01T05:00:00Z"
+      },
+      "results": [
+        {
+          "control_id": {
+            "$oid": "d12bed45ac89400cc11e964f"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-11-10T09:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "274942c0a3f003f20d2d39f4"
+          },
+          "score": 5
+        },
+        {
+          "control_id": {
+            "$oid": "7f7d0c1b839f0f4e3ad7d25a"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-11-20T09:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "274942c0a3f003f20d2d39f4"
+          },
+          "score": 5
+        },
+        {
+          "control_id": {
+            "$oid": "c5261d7b46fcf6d7e93032b1"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-12-11T09:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "274942c0a3f003f20d2d39f4"
+          },
+          "score": 4
+        },
+        {
+          "control_id": {
+            "$oid": "5d70f9eb69516c8bce74d539"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-12-23T09:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "274942c0a3f003f20d2d39f4"
+          },
+          "score": 3
+        }
+      ],
+      "status": "passed",
+      "version": 7,
+      "retakes": [
+        {
+          "number": 1,
+          "at": {
+            "$date": "2027-01-13T08:00:00Z"
+          },
+          "examiner_ids": [
+            {
+              "$oid": "274942c0a3f003f20d2d39f4"
+            }
+          ],
+          "replacements": [
+            {
+              "control_id": {
+                "$oid": "5d70f9eb69516c8bce74d539"
+              },
+              "state": "graded",
+              "score": 6,
+              "teacher_id": {
+                "$oid": "274942c0a3f003f20d2d39f4"
+              },
+              "at": {
+                "$date": "2027-01-13T08:00:00Z"
+              }
+            }
+          ],
+          "calculated": {
+            "raw": {
+              "$numberDecimal": "5.10"
+            },
+            "result": {
+              "score": 5
+            }
+          }
+        }
+      ],
+      "corrections": [],
+      "initial": {
+        "result": {
+          "score": 3
+        },
+        "at": {
+          "$date": "2026-12-23T10:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "274942c0a3f003f20d2d39f4"
+        }
+      },
+      "calculated": {
+        "raw": {
+          "$numberDecimal": "3.90"
+        },
+        "result": {
+          "score": 3
+        }
+      },
+      "current": {
+        "result": {
+          "score": 5
+        },
+        "at": {
+          "$date": "2027-01-13T08:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "274942c0a3f003f20d2d39f4"
+        }
+      }
+    },
+    {
+      "_id": {
+        "$oid": "006b207c1a9920faa821abe9"
+      },
+      "student_id": {
+        "$oid": "cc37886ab69e7fc63813e8de"
+      },
+      "offering_id": {
+        "$oid": "825666e4a0414d639f77b9e0"
+      },
+      "enrolled_at": {
+        "$date": "2026-09-01T05:00:00Z"
+      },
+      "results": [
+        {
+          "control_id": {
+            "$oid": "1a6eee750a377ceb4e5cee74"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 8
+        },
+        {
+          "control_id": {
+            "$oid": "9d97f0a940c99c7b04bfc04d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 7
+        },
+        {
+          "control_id": {
+            "$oid": "19c348a8783d6995ed3b257d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 7
+        },
+        {
+          "control_id": {
+            "$oid": "6d8a0b407a9810b977edcaca"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-26T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 7
+        }
+      ],
+      "status": "passed",
+      "version": 6,
+      "retakes": [],
+      "corrections": [],
+      "initial": {
+        "result": {
+          "score": 7
+        },
+        "at": {
+          "$date": "2026-10-26T08:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "5c31e2ea1b75316addf6380a"
+        }
+      },
+      "calculated": {
+        "raw": {
+          "$numberDecimal": "7.10"
+        },
+        "result": {
+          "score": 7
+        }
+      },
+      "current": {
+        "result": {
+          "score": 7
+        },
+        "at": {
+          "$date": "2026-10-26T08:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "5c31e2ea1b75316addf6380a"
+        }
+      }
+    },
+    {
+      "_id": {
+        "$oid": "00aa5af26a8cef81e55c42db"
+      },
+      "student_id": {
+        "$oid": "478afbd5cf8dd67865b2b377"
+      },
+      "offering_id": {
+        "$oid": "23703942c5fcf78dd62a8f25"
+      },
+      "enrolled_at": {
+        "$date": "2026-09-01T05:00:00Z"
+      },
+      "results": [
+        {
+          "control_id": {
+            "$oid": "0a3c4ffd804fa663f9fe618c"
+          },
+          "state": "planned"
+        },
+        {
+          "control_id": {
+            "$oid": "dce5455972ebf389492e6ffc"
+          },
+          "state": "planned"
+        },
+        {
+          "control_id": {
+            "$oid": "39fe1ced0dce9a2c2d49b672"
+          },
+          "state": "planned"
+        },
+        {
+          "control_id": {
+            "$oid": "4ef5206ce672b57c5a3f0135"
+          },
+          "state": "planned"
+        }
+      ],
+      "status": "active",
+      "version": 1,
+      "retakes": [],
+      "corrections": []
+    },
+    {
+      "_id": {
+        "$oid": "1204b51b7a5359c2a185f474"
+      },
+      "student_id": {
+        "$oid": "7ae8f8d584dc17cce6a3e997"
+      },
+      "offering_id": {
+        "$oid": "1fa3e4610cf7af770ce935f0"
+      },
+      "enrolled_at": {
+        "$date": "2026-09-01T05:00:00Z"
+      },
+      "results": [
+        {
+          "control_id": {
+            "$oid": "02f5a6027ae694900b3c8334"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T08:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "09bc14a82c286a674b433ea2"
+          },
+          "score": 5
+        },
+        {
+          "control_id": {
+            "$oid": "178a5bc5b2139a58e98adfa2"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T08:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "09bc14a82c286a674b433ea2"
+          },
+          "score": 3
+        },
+        {
+          "control_id": {
+            "$oid": "202644050e1aeda9f5177ee6"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T08:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "09bc14a82c286a674b433ea2"
+          },
+          "score": 4
+        },
+        {
+          "control_id": {
+            "$oid": "8081f6f3f25e5cb01350b36f"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-27T08:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "09bc14a82c286a674b433ea2"
+          },
+          "score": 1
+        }
+      ],
+      "status": "passed",
+      "version": 8,
+      "retakes": [
+        {
+          "number": 1,
+          "at": {
+            "$date": "2027-01-12T07:00:00Z"
+          },
+          "examiner_ids": [
+            {
+              "$oid": "09bc14a82c286a674b433ea2"
+            }
+          ],
+          "replacements": [
+            {
+              "control_id": {
+                "$oid": "8081f6f3f25e5cb01350b36f"
+              },
+              "state": "graded",
+              "score": 1,
+              "teacher_id": {
+                "$oid": "09bc14a82c286a674b433ea2"
+              },
+              "at": {
+                "$date": "2027-01-12T07:00:00Z"
+              }
+            }
+          ],
+          "calculated": {
+            "raw": {
+              "$numberDecimal": "2.70"
+            },
+            "result": {
+              "score": 3
+            }
+          }
+        },
+        {
+          "number": 2,
+          "at": {
+            "$date": "2027-02-02T07:00:00Z"
+          },
+          "examiner_ids": [
+            {
+              "$oid": "09bc14a82c286a674b433ea2"
+            },
+            {
+              "$oid": "ad9f39c2cbf2b1fac7f30f5e"
+            },
+            {
+              "$oid": "2e896cb818bf68e2930a5f26"
+            }
+          ],
+          "replacements": [
+            {
+              "control_id": {
+                "$oid": "8081f6f3f25e5cb01350b36f"
+              },
+              "state": "graded",
+              "score": 5,
+              "teacher_id": {
+                "$oid": "09bc14a82c286a674b433ea2"
+              },
+              "at": {
+                "$date": "2027-02-02T07:00:00Z"
+              }
+            }
+          ],
+          "calculated": {
+            "raw": {
+              "$numberDecimal": "4.30"
+            },
+            "result": {
+              "score": 4
+            }
+          }
+        }
+      ],
+      "corrections": [],
+      "initial": {
+        "result": {
+          "score": 3
+        },
+        "at": {
+          "$date": "2026-10-27T09:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "09bc14a82c286a674b433ea2"
+        }
+      },
+      "calculated": {
+        "raw": {
+          "$numberDecimal": "2.70"
+        },
+        "result": {
+          "score": 3
+        }
+      },
+      "current": {
+        "result": {
+          "score": 4
+        },
+        "at": {
+          "$date": "2027-02-02T07:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "09bc14a82c286a674b433ea2"
+        }
+      }
+    },
+    {
+      "_id": {
+        "$oid": "0f14bd0edba1669df9b2c3c9"
+      },
+      "student_id": {
+        "$oid": "b49e2ad080d05a06f44b1f42"
+      },
+      "offering_id": {
+        "$oid": "c43e2c06807a29139434a6f0"
+      },
+      "enrolled_at": {
+        "$date": "2026-09-01T05:00:00Z"
+      },
+      "results": [
+        {
+          "control_id": {
+            "$oid": "eb8151b09dd825c61b76e12b"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T10:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "4d2a981dfed365cd7d7d808a"
+          },
+          "score": 7
+        },
+        {
+          "control_id": {
+            "$oid": "d52e7757d839a331a7efebcb"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T10:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "4d2a981dfed365cd7d7d808a"
+          },
+          "score": 6
+        },
+        {
+          "control_id": {
+            "$oid": "4f2361464f31084c90f78cd9"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-12-11T10:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "4d2a981dfed365cd7d7d808a"
+          },
+          "score": 5
+        },
+        {
+          "control_id": {
+            "$oid": "6da355d684b1f4804de9af9e"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-12-24T13:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "4d2a981dfed365cd7d7d808a"
+          },
+          "score": 5
+        }
+      ],
+      "status": "passed",
+      "version": 7,
+      "retakes": [],
+      "corrections": [
+        {
+          "control_id": {
+            "$oid": "6da355d684b1f4804de9af9e"
+          },
+          "old_score": 4,
+          "new_score": 5,
+          "at": {
+            "$date": "2026-12-24T13:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "4d2a981dfed365cd7d7d808a"
+          },
+          "reason": "Ошибка переноса в ведомость",
+          "approval_ref": "УО-S081-3"
+        }
+      ],
+      "initial": {
+        "result": {
+          "score": 5
+        },
+        "at": {
+          "$date": "2026-12-24T11:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "4d2a981dfed365cd7d7d808a"
+        }
+      },
+      "calculated": {
+        "raw": {
+          "$numberDecimal": "5.40"
+        },
+        "result": {
+          "score": 5
+        }
+      },
+      "current": {
+        "result": {
+          "score": 5
+        },
+        "at": {
+          "$date": "2026-12-24T13:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "4d2a981dfed365cd7d7d808a"
+        }
+      }
+    },
+    {
+      "_id": {
+        "$oid": "0738297d67b31624d121d1fc"
+      },
+      "student_id": {
+        "$oid": "f7aba228b7871b58ed0a4909"
+      },
+      "offering_id": {
+        "$oid": "6b9bd41b98004eecbdd5d000"
+      },
+      "enrolled_at": {
+        "$date": "2026-09-01T05:00:00Z"
+      },
+      "results": [
+        {
+          "control_id": {
+            "$oid": "1386822774e66a6fb22ae547"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-11-10T15:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "2e896cb818bf68e2930a5f26"
+          },
+          "score": 9
+        },
+        {
+          "control_id": {
+            "$oid": "c7a3c3c6d51551f658096bad"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-11-20T15:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "2e896cb818bf68e2930a5f26"
+          },
+          "score": 7
+        },
+        {
+          "control_id": {
+            "$oid": "aa242f480f5c6cae233825ee"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-12-11T15:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "2e896cb818bf68e2930a5f26"
+          },
+          "score": 7
+        },
+        {
+          "control_id": {
+            "$oid": "7c16e842f49d8f8ba3e3e3fb"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-12-28T15:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "2e896cb818bf68e2930a5f26"
+          },
+          "score": 8
+        }
+      ],
+      "status": "passed",
+      "version": 6,
+      "retakes": [],
+      "corrections": [],
+      "initial": {
+        "result": {
+          "passed": true
+        },
+        "at": {
+          "$date": "2026-12-28T16:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "2e896cb818bf68e2930a5f26"
+        }
+      },
+      "calculated": {
+        "raw": {
+          "$numberDecimal": "7.60"
+        },
+        "result": {
+          "passed": true
+        }
+      },
+      "current": {
+        "result": {
+          "passed": true
+        },
+        "at": {
+          "$date": "2026-12-28T16:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "2e896cb818bf68e2930a5f26"
+        }
+      }
+    },
+    {
+      "_id": {
+        "$oid": "01d43761c5175b00dc828324"
+      },
+      "student_id": {
+        "$oid": "595af758f2bd35d3377c429c"
+      },
+      "offering_id": {
+        "$oid": "dc67b97c83b5472ae79fdf32"
+      },
+      "enrolled_at": {
+        "$date": "2026-09-01T05:00:00Z"
+      },
+      "results": [
+        {
+          "control_id": {
+            "$oid": "244e17124e651e21e500fe84"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2027-01-20T14:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "84cd42cbab1f493f1a75b5a1"
+          },
+          "score": 5
+        },
+        {
+          "control_id": {
+            "$oid": "320f504555a5a2950e050662"
+          },
+          "state": "review",
+          "at": {
+            "$date": "2027-02-24T14:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "84cd42cbab1f493f1a75b5a1"
+          }
+        },
+        {
+          "control_id": {
+            "$oid": "1eae8b4f7229b820b1d1c8e3"
+          },
+          "state": "planned"
+        },
+        {
+          "control_id": {
+            "$oid": "9b104d1ac200c0c85f03a2aa"
+          },
+          "state": "planned"
+        }
+      ],
+      "status": "active",
+      "version": 3,
+      "retakes": [],
+      "corrections": []
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "parameters": {
+    "program": "DE",
+    "year": "2026/2027",
+    "study_year": 1,
+    "half": 1,
+    "student": "S001"
+  },
+  "count": 0,
+  "rows": [],
+  "isolated": {
+    "before": [
+      {
+        "offering": {
+          "$oid": "6b9bd41b98004eecbdd5d000"
+        },
+        "course": "C09",
+        "title": "Облачные вычисления",
+        "credits": 3,
+        "slots": 1
+      },
+      {
+        "offering": {
+          "$oid": "291bed6e43ce1c59af020695"
+        },
+        "course": "C10",
+        "title": "MLOps",
+        "credits": 5,
+        "slots": 1
+      }
+    ],
+    "saved": {
+      "acknowledged": true,
+      "insertedId": {
+        "$oid": "6b2162ba19c43365660715a0"
+      }
+    },
+    "after": [],
+    "repeat": {
+      "error": "block filled"
+    },
+    "other": {
+      "error": "block filled"
+    },
+    "count": 1
+  },
+  "tests": [
+    {
+      "rule": "full plan",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "rule": "choice",
+      "expected": [
+        2,
+        0,
+        1,
+        "block filled",
+        "block filled"
+      ],
+      "actual": [
+        2,
+        0,
+        1,
+        "block filled",
+        "block filled"
+      ],
+      "pass": true
+    }
+  ],
+  "discrepancies": [],
+  "status": "ok"
+}

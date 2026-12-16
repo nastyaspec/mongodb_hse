@@ -1,0 +1,106 @@
+{
+  "name": "demo_race_IjEooxDI5M",
+  "before": {
+    "_id": {
+      "$oid": "2cc55e92e8590e2538b27212"
+    },
+    "student_id": {
+      "$oid": "f6f550b731c20f5c0bafb0d0"
+    },
+    "offering_id": {
+      "$oid": "87d128976aefc06970e12b01"
+    },
+    "enrolled_at": {
+      "$date": "2026-09-01T05:00:00Z"
+    },
+    "results": [
+      {
+        "control_id": {
+          "$oid": "517e10a287ca20949a551322"
+        },
+        "state": "graded",
+        "at": {
+          "$date": "2026-09-10T07:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "5c31e2ea1b75316addf6380a"
+        },
+        "score": 8
+      },
+      {
+        "control_id": {
+          "$oid": "95a22ed8c53868f37088591d"
+        },
+        "state": "graded",
+        "at": {
+          "$date": "2026-09-24T07:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "5c31e2ea1b75316addf6380a"
+        },
+        "score": 7
+      },
+      {
+        "control_id": {
+          "$oid": "dc598d5fb99f41bc1e954aab"
+        },
+        "state": "graded",
+        "at": {
+          "$date": "2026-10-14T07:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "5c31e2ea1b75316addf6380a"
+        },
+        "score": 9
+      },
+      {
+        "control_id": {
+          "$oid": "3bb177ce2407c0fcbccd5a5f"
+        },
+        "state": "graded",
+        "at": {
+          "$date": "2026-10-26T07:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "5c31e2ea1b75316addf6380a"
+        },
+        "score": 2
+      }
+    ],
+    "status": "debt",
+    "version": 6,
+    "retakes": [],
+    "corrections": [],
+    "initial": {
+      "result": {
+        "score": 3
+      },
+      "at": {
+        "$date": "2026-10-26T08:00:00Z"
+      },
+      "teacher_id": {
+        "$oid": "5c31e2ea1b75316addf6380a"
+      }
+    },
+    "calculated": {
+      "raw": {
+        "$numberDecimal": "5.70"
+      },
+      "result": {
+        "score": 3
+      }
+    },
+    "current": {
+      "result": {
+        "score": 3
+      },
+      "at": {
+        "$date": "2026-10-26T08:00:00Z"
+      },
+      "teacher_id": {
+        "$oid": "5c31e2ea1b75316addf6380a"
+      }
+    }
+  },
+  "validatorMatched": true
+}

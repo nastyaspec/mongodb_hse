@@ -1,0 +1,1366 @@
+{
+  "parameters": {
+    "program": "DE",
+    "year": "2026/2027",
+    "study_year": 1,
+    "half": 1,
+    "teacher": "T001",
+    "course": "C01",
+    "group": "DE-26-1"
+  },
+  "count": 20,
+  "rows": [
+    {
+      "results": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 8
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 7
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 9
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-26T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 2
+        }
+      ],
+      "status": "passed",
+      "version": 7,
+      "student": "S001",
+      "name": {
+        "family": "Юдин",
+        "given": "Павел",
+        "patronymic": "Алексеевич"
+      },
+      "current": {
+        "score": 8
+      }
+    },
+    {
+      "results": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 6
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 7
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 6
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-26T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 2
+        }
+      ],
+      "status": "passed",
+      "version": 8,
+      "student": "S002",
+      "name": {
+        "family": "Журавлёв",
+        "given": "Александр",
+        "patronymic": "Андреевич"
+      },
+      "current": {
+        "score": 7
+      }
+    },
+    {
+      "results": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 4
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 4
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 4
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-26T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 1
+        }
+      ],
+      "status": "debt",
+      "version": 8,
+      "student": "S003",
+      "name": {
+        "family": "Волкова",
+        "given": "Ульяна",
+        "patronymic": "Андреевна"
+      },
+      "current": {
+        "score": 3
+      }
+    },
+    {
+      "results": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 0
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 0
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 0
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-26T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 5
+        }
+      ],
+      "status": "passed",
+      "version": 7,
+      "student": "S004",
+      "name": {
+        "family": "Ларионова",
+        "given": "Ирина",
+        "patronymic": "Романовна"
+      },
+      "current": {
+        "score": 4
+      }
+    },
+    {
+      "results": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 8
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T09:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 8
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 9
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-26T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 6
+        }
+      ],
+      "status": "passed",
+      "version": 7,
+      "student": "S005",
+      "name": {
+        "family": "Сулейманова",
+        "given": "Лилия",
+        "patronymic": "Маратовна"
+      },
+      "current": {
+        "score": 8
+      }
+    },
+    {
+      "results": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 8
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 7
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 9
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-26T10:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 7
+        }
+      ],
+      "status": "passed",
+      "version": 7,
+      "student": "S006",
+      "name": {
+        "family": "Кобахидзе",
+        "given": "Гиорги"
+      },
+      "current": {
+        "score": 8
+      }
+    },
+    {
+      "results": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 10
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 8
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 8
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-26T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 8
+        }
+      ],
+      "status": "passed",
+      "version": 6,
+      "student": "S007",
+      "name": {
+        "family": "Князев",
+        "given": "Егор",
+        "patronymic": "Андреевич"
+      },
+      "current": {
+        "score": 8
+      }
+    },
+    {
+      "results": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 8
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 8
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 5
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-26T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 7
+        }
+      ],
+      "status": "passed",
+      "version": 6,
+      "student": "S008",
+      "name": {
+        "family": "Федосеева",
+        "given": "Софья",
+        "patronymic": "Дмитриевна"
+      },
+      "current": {
+        "score": 7
+      }
+    },
+    {
+      "results": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 5
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 4
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 4
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-26T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 2
+        }
+      ],
+      "status": "debt",
+      "version": 8,
+      "student": "S009",
+      "name": {
+        "family": "Осипова",
+        "given": "Мария",
+        "patronymic": "Владимировна"
+      },
+      "current": {
+        "score": 3
+      }
+    },
+    {
+      "results": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "state": "unexcused",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          }
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 10
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 10
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-26T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 9
+        }
+      ],
+      "status": "passed",
+      "version": 6,
+      "student": "S010",
+      "name": {
+        "family": "Суханов",
+        "given": "Артём",
+        "patronymic": "Ильич"
+      },
+      "current": {
+        "score": 9
+      }
+    },
+    {
+      "results": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 6
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 7
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 6
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-26T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 4
+        }
+      ],
+      "status": "passed",
+      "version": 6,
+      "student": "S011",
+      "name": {
+        "family": "Юсупов",
+        "given": "Айдар",
+        "patronymic": "Рустемович"
+      },
+      "current": {
+        "score": 5
+      }
+    },
+    {
+      "results": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 9
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 9
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 7
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-26T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 6
+        }
+      ],
+      "status": "passed",
+      "version": 6,
+      "student": "S012",
+      "name": {
+        "family": "Рзаев",
+        "given": "Эльдар"
+      },
+      "current": {
+        "score": 7
+      }
+    },
+    {
+      "results": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 7
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 7
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 6
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-26T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 7
+        }
+      ],
+      "status": "passed",
+      "version": 6,
+      "student": "S013",
+      "name": {
+        "family": "Белозёрова",
+        "given": "Елена",
+        "patronymic": "Алексеевна"
+      },
+      "current": {
+        "score": 7
+      }
+    },
+    {
+      "results": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 5
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 5
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 4
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-26T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 4
+        }
+      ],
+      "status": "passed",
+      "version": 6,
+      "student": "S014",
+      "name": {
+        "family": "Устинова",
+        "given": "Ольга",
+        "patronymic": "Константиновна"
+      },
+      "current": {
+        "score": 4
+      }
+    },
+    {
+      "results": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 10
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 8
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 9
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-26T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 9
+        }
+      ],
+      "status": "passed",
+      "version": 6,
+      "student": "S015",
+      "name": {
+        "family": "Ермаков",
+        "given": "Денис",
+        "patronymic": "Евгеньевич"
+      },
+      "current": {
+        "score": 9
+      }
+    },
+    {
+      "results": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 6
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 8
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 9
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-26T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 5
+        }
+      ],
+      "status": "passed",
+      "version": 6,
+      "student": "S016",
+      "name": {
+        "family": "Фомина",
+        "given": "Виктория",
+        "patronymic": "Алексеевна"
+      },
+      "current": {
+        "score": 7
+      }
+    },
+    {
+      "results": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 7
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 4
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 4
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-26T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 5
+        }
+      ],
+      "status": "passed",
+      "version": 6,
+      "student": "S017",
+      "name": {
+        "family": "Федосеев",
+        "given": "Николай",
+        "patronymic": "Алексеевич"
+      },
+      "current": {
+        "score": 5
+      }
+    },
+    {
+      "results": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 9
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 7
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "state": "unexcused",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          }
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-26T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 5
+        }
+      ],
+      "status": "passed",
+      "version": 6,
+      "student": "S018",
+      "name": {
+        "family": "Куликов",
+        "given": "Даниил",
+        "patronymic": "Константинович"
+      },
+      "current": {
+        "score": 4
+      }
+    },
+    {
+      "results": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 10
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 9
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 10
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-26T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 8
+        }
+      ],
+      "status": "passed",
+      "version": 6,
+      "student": "S019",
+      "name": {
+        "family": "Горшкова",
+        "given": "Алёна",
+        "patronymic": "Евгеньевна"
+      },
+      "current": {
+        "score": 9
+      }
+    },
+    {
+      "results": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 10
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 10
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 9
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-26T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 7
+        }
+      ],
+      "status": "passed",
+      "version": 6,
+      "student": "S020",
+      "name": {
+        "family": "Мельников",
+        "given": "Семён",
+        "patronymic": "Ильич"
+      },
+      "current": {
+        "score": 9
+      }
+    }
+  ],
+  "tests": [
+    {
+      "rule": "group",
+      "expected": 20,
+      "actual": 20,
+      "pass": true
+    },
+    {
+      "rule": "unique",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    }
+  ],
+  "discrepancies": [],
+  "status": "ok"
+}

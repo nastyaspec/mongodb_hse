@@ -1,0 +1,57 @@
+{
+  "parameters": {
+    "program": "DE",
+    "year": "2026/2027",
+    "study_year": 1,
+    "half": 1,
+    "student": "S001"
+  },
+  "count": 1,
+  "rows": [
+    {
+      "_id": "S001",
+      "size": 40,
+      "M": 29,
+      "modes": [
+        29
+      ],
+      "multimodal": false,
+      "load": 31,
+      "coefficient": {
+        "$numberDecimal": "0.9354838709677419354838709677419355"
+      },
+      "after": {
+        "K": 152,
+        "score": {
+          "$numberDecimal": "142.1935483870967741935483870967742"
+        },
+        "start": 35,
+        "end": 35
+      },
+      "before": {
+        "K": 40,
+        "score": {
+          "$numberDecimal": "37.41935483870967741935483870967742"
+        },
+        "start": 40,
+        "end": 40
+      }
+    }
+  ],
+  "tests": [
+    {
+      "rule": "whole cohort",
+      "expected": 40,
+      "actual": 40,
+      "pass": true
+    },
+    {
+      "rule": "matches Q14",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    }
+  ],
+  "discrepancies": [],
+  "status": "ok"
+}

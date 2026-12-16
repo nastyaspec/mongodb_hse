@@ -1,0 +1,179 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "hse_academic.enrollments",
+    "parsedQuery": {
+      "$and": [
+        {
+          "status": {
+            "$eq": "debt"
+          }
+        },
+        {
+          "student_id": {
+            "$eq": {
+              "$oid": "395a869a9598d8afaf9324cc"
+            }
+          }
+        }
+      ]
+    },
+    "indexFilterSet": false,
+    "queryHash": "7EAA27A2",
+    "planCacheShapeHash": "7EAA27A2",
+    "planCacheKey": "DC5A737B",
+    "optimizationTimeMillis": 0,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": true,
+      "stage": "FETCH",
+      "inputStage": {
+        "stage": "IXSCAN",
+        "keyPattern": {
+          "student_id": 1
+        },
+        "indexName": "ix_debt",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+          "student_id": []
+        },
+        "isUnique": false,
+        "isSparse": false,
+        "isPartial": true,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+          "student_id": [
+            "[ObjectId('395a869a9598d8afaf9324cc'), ObjectId('395a869a9598d8afaf9324cc')]"
+          ]
+        }
+      }
+    },
+    "rejectedPlans": [
+      {
+        "isCached": false,
+        "stage": "FETCH",
+        "filter": {
+          "status": {
+            "$eq": "debt"
+          }
+        },
+        "inputStage": {
+          "stage": "IXSCAN",
+          "keyPattern": {
+            "student_id": 1,
+            "offering_id": 1
+          },
+          "indexName": "uq_enrollment",
+          "isMultiKey": false,
+          "multiKeyPaths": {
+            "student_id": [],
+            "offering_id": []
+          },
+          "isUnique": true,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "student_id": [
+              "[ObjectId('395a869a9598d8afaf9324cc'), ObjectId('395a869a9598d8afaf9324cc')]"
+            ],
+            "offering_id": [
+              "[MinKey, MaxKey]"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 2,
+    "executionTimeMillis": 0,
+    "totalKeysExamined": 2,
+    "totalDocsExamined": 2,
+    "executionStages": {
+      "isCached": true,
+      "stage": "FETCH",
+      "nReturned": 2,
+      "executionTimeMillisEstimate": 0,
+      "works": 4,
+      "advanced": 2,
+      "needTime": 0,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "docsExamined": 2,
+      "alreadyHasObj": 0,
+      "inputStage": {
+        "stage": "IXSCAN",
+        "nReturned": 2,
+        "executionTimeMillisEstimate": 0,
+        "works": 3,
+        "advanced": 2,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 0,
+        "restoreState": 0,
+        "isEOF": 1,
+        "keyPattern": {
+          "student_id": 1
+        },
+        "indexName": "ix_debt",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+          "student_id": []
+        },
+        "isUnique": false,
+        "isSparse": false,
+        "isPartial": true,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+          "student_id": [
+            "[ObjectId('395a869a9598d8afaf9324cc'), ObjectId('395a869a9598d8afaf9324cc')]"
+          ]
+        },
+        "keysExamined": 2,
+        "seeks": 1,
+        "dupsTested": 0,
+        "dupsDropped": 0
+      }
+    }
+  },
+  "queryShapeHash": "5B285F91C2B5BC6CB03837738FFD46235C1955A5E84D4BAF299B2158016E8EDC",
+  "command": {
+    "find": "enrollments",
+    "filter": {
+      "student_id": {
+        "$oid": "395a869a9598d8afaf9324cc"
+      },
+      "status": "debt"
+    },
+    "$db": "hse_academic"
+  },
+  "serverInfo": {
+    "host": "4986ea77d821",
+    "port": 27017,
+    "version": "8.0.40",
+    "gitVersion": "64a02417d09c0fed482bc8ac72ac57125884961e"
+  },
+  "serverParameters": {
+    "internalQueryFacetBufferSizeBytes": 104857600,
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+    "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryMaxAddToSetBytes": 104857600,
+    "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1
+}

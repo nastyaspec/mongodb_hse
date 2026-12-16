@@ -1,0 +1,108 @@
+{
+  "parameters": {
+    "program": "DE",
+    "year": "2026/2027",
+    "study_year": 1,
+    "half": 1,
+    "teacher": "T006",
+    "course": "C06",
+    "element": 2
+  },
+  "count": 9,
+  "rows": [
+    {
+      "student": "S003",
+      "state": "review",
+      "deadline": {
+        "$date": "2027-02-24T12:00:00Z"
+      },
+      "overdue": true
+    },
+    {
+      "student": "S006",
+      "state": "excused",
+      "deadline": {
+        "$date": "2027-02-24T12:00:00Z"
+      },
+      "overdue": true
+    },
+    {
+      "student": "S007",
+      "state": "review",
+      "deadline": {
+        "$date": "2027-02-24T12:00:00Z"
+      },
+      "overdue": true
+    },
+    {
+      "student": "S008",
+      "state": "excused",
+      "deadline": {
+        "$date": "2027-02-24T12:00:00Z"
+      },
+      "overdue": true
+    },
+    {
+      "student": "S009",
+      "state": "review",
+      "deadline": {
+        "$date": "2027-02-24T12:00:00Z"
+      },
+      "overdue": true
+    },
+    {
+      "student": "S013",
+      "state": "review",
+      "deadline": {
+        "$date": "2027-02-24T12:00:00Z"
+      },
+      "overdue": true
+    },
+    {
+      "student": "S022",
+      "state": "review",
+      "deadline": {
+        "$date": "2027-02-24T12:00:00Z"
+      },
+      "overdue": true
+    },
+    {
+      "student": "S036",
+      "state": "review",
+      "deadline": {
+        "$date": "2027-02-24T12:00:00Z"
+      },
+      "overdue": true
+    },
+    {
+      "student": "S038",
+      "state": "review",
+      "deadline": {
+        "$date": "2027-02-24T12:00:00Z"
+      },
+      "overdue": true
+    }
+  ],
+  "tests": [
+    {
+      "rule": "missing",
+      "expected": 9,
+      "actual": 9,
+      "pass": true
+    },
+    {
+      "rule": "unique",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "rule": "graded excluded",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    }
+  ],
+  "discrepancies": [],
+  "status": "ok"
+}

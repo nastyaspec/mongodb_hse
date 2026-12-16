@@ -1,0 +1,38 @@
+{
+  "parameters": {
+    "program": "DE",
+    "year": "2026/2027",
+    "study_year": 1,
+    "half": 1,
+    "student": "S001",
+    "course": "C06"
+  },
+  "count": 1,
+  "rows": [
+    {
+      "course": "Системы хранения данных",
+      "weight": 40,
+      "blocked": [],
+      "ready": false,
+      "accumulated": {
+        "$numberDecimal": "2.4"
+      }
+    }
+  ],
+  "tests": [
+    {
+      "rule": "5×0.2+7×0.2",
+      "expected": 2.4,
+      "actual": 2.4,
+      "pass": true
+    },
+    {
+      "rule": "no graded entries",
+      "expected": null,
+      "actual": null,
+      "pass": true
+    }
+  ],
+  "discrepancies": [],
+  "status": "ok"
+}

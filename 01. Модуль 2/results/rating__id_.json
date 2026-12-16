@@ -1,0 +1,1980 @@
+{
+  "explainVersion": "1",
+  "stages": [
+    {
+      "$cursor": {
+        "queryPlanner": {
+          "namespace": "hse_academic.programs",
+          "parsedQuery": {
+            "_id": {
+              "$eq": {
+                "$oid": "b45f02762625093245512300"
+              }
+            }
+          },
+          "indexFilterSet": false,
+          "queryHash": "DC8404D9",
+          "planCacheShapeHash": "DC8404D9",
+          "planCacheKey": "46746CF1",
+          "optimizationTimeMillis": 0,
+          "maxIndexedOrSolutionsReached": false,
+          "maxIndexedAndSolutionsReached": false,
+          "maxScansToExplodeReached": false,
+          "prunedSimilarIndexes": false,
+          "winningPlan": {
+            "isCached": false,
+            "stage": "PROJECTION_SIMPLE",
+            "transformBy": {
+              "_id": 1,
+              "blocks": 1,
+              "groups": 1,
+              "plan": 1
+            },
+            "inputStage": {
+              "stage": "FETCH",
+              "inputStage": {
+                "stage": "IXSCAN",
+                "keyPattern": {
+                  "_id": 1
+                },
+                "indexName": "_id_",
+                "isMultiKey": false,
+                "isUnique": true,
+                "isSparse": false,
+                "isPartial": false,
+                "indexVersion": 2,
+                "direction": "forward",
+                "indexBounds": {
+                  "_id": [
+                    "[ObjectId('b45f02762625093245512300'), ObjectId('b45f02762625093245512300')]"
+                  ]
+                }
+              }
+            }
+          },
+          "rejectedPlans": []
+        },
+        "executionStats": {
+          "executionSuccess": true,
+          "nReturned": 1,
+          "executionTimeMillis": 12,
+          "totalKeysExamined": 1,
+          "totalDocsExamined": 1,
+          "executionStages": {
+            "isCached": false,
+            "stage": "PROJECTION_SIMPLE",
+            "nReturned": 1,
+            "executionTimeMillisEstimate": 0,
+            "works": 2,
+            "advanced": 1,
+            "needTime": 0,
+            "needYield": 0,
+            "saveState": 1,
+            "restoreState": 1,
+            "isEOF": 1,
+            "transformBy": {
+              "_id": 1,
+              "blocks": 1,
+              "groups": 1,
+              "plan": 1
+            },
+            "inputStage": {
+              "stage": "FETCH",
+              "nReturned": 1,
+              "executionTimeMillisEstimate": 0,
+              "works": 2,
+              "advanced": 1,
+              "needTime": 0,
+              "needYield": 0,
+              "saveState": 1,
+              "restoreState": 1,
+              "isEOF": 1,
+              "docsExamined": 1,
+              "alreadyHasObj": 0,
+              "inputStage": {
+                "stage": "IXSCAN",
+                "nReturned": 1,
+                "executionTimeMillisEstimate": 0,
+                "works": 2,
+                "advanced": 1,
+                "needTime": 0,
+                "needYield": 0,
+                "saveState": 1,
+                "restoreState": 1,
+                "isEOF": 1,
+                "keyPattern": {
+                  "_id": 1
+                },
+                "indexName": "_id_",
+                "isMultiKey": false,
+                "isUnique": true,
+                "isSparse": false,
+                "isPartial": false,
+                "indexVersion": 2,
+                "direction": "forward",
+                "indexBounds": {
+                  "_id": [
+                    "[ObjectId('b45f02762625093245512300'), ObjectId('b45f02762625093245512300')]"
+                  ]
+                },
+                "keysExamined": 1,
+                "seeks": 1,
+                "dupsTested": 0,
+                "dupsDropped": 0
+              }
+            }
+          }
+        }
+      },
+      "nReturned": 1,
+      "executionTimeMillisEstimate": 0
+    },
+    {
+      "$lookup": {
+        "from": "students",
+        "as": "s",
+        "localField": "_id",
+        "foreignField": "program_id",
+        "unwinding": {
+          "preserveNullAndEmptyArrays": false
+        }
+      },
+      "totalDocsExamined": 120,
+      "totalKeysExamined": 120,
+      "collectionScans": 0,
+      "indexesUsed": [
+        "ix_cohort"
+      ],
+      "nReturned": 40,
+      "executionTimeMillisEstimate": 0
+    },
+    {
+      "$lookup": {
+        "from": "enrollments",
+        "as": "rows",
+        "localField": "s._id",
+        "foreignField": "student_id"
+      },
+      "totalDocsExamined": 400,
+      "totalKeysExamined": 400,
+      "collectionScans": 0,
+      "indexesUsed": [
+        "uq_enrollment"
+      ],
+      "nReturned": 40,
+      "executionTimeMillisEstimate": 0
+    },
+    {
+      "$lookup": {
+        "from": "course_offerings",
+        "as": "fs",
+        "localField": "rows.offering_id",
+        "foreignField": "_id"
+      },
+      "totalDocsExamined": 400,
+      "totalKeysExamined": 640,
+      "collectionScans": 0,
+      "indexesUsed": [
+        "_id_"
+      ],
+      "nReturned": 40,
+      "executionTimeMillisEstimate": 3
+    },
+    {
+      "$set": {
+        "items": {
+          "$map": {
+            "input": "$rows",
+            "as": "x",
+            "in": {
+              "$mergeObjects": [
+                "$$x",
+                {
+                  "f": {
+                    "$first": [
+                      {
+                        "$filter": {
+                          "input": "$fs",
+                          "as": "f",
+                          "cond": {
+                            "$eq": [
+                              "$$f._id",
+                              "$$x.offering_id"
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "nReturned": 40,
+      "executionTimeMillisEstimate": 3
+    },
+    {
+      "$set": {
+        "period": {
+          "$filter": {
+            "input": "$items",
+            "as": "x",
+            "cond": {
+              "$in": [
+                {
+                  "$cond": [
+                    {
+                      "$lte": [
+                        {
+                          "$max": [
+                            "$$x.f.modules"
+                          ]
+                        },
+                        {
+                          "$const": 2
+                        }
+                      ]
+                    },
+                    {
+                      "$const": 1
+                    },
+                    {
+                      "$const": 2
+                    }
+                  ]
+                },
+                {
+                  "$const": [
+                    1
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "group": {
+          "$first": [
+            {
+              "$filter": {
+                "input": "$groups",
+                "as": "x",
+                "cond": {
+                  "$eq": [
+                    "$$x.group_id",
+                    "$s.group_id"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      },
+      "nReturned": 40,
+      "executionTimeMillisEstimate": 3
+    },
+    {
+      "$lookup": {
+        "from": "course_offerings",
+        "as": "catalog",
+        "localField": "_id",
+        "foreignField": "program_id"
+      },
+      "totalDocsExamined": 480,
+      "totalKeysExamined": 480,
+      "collectionScans": 0,
+      "indexesUsed": [
+        "uq_delivery"
+      ],
+      "nReturned": 40,
+      "executionTimeMillisEstimate": 10
+    },
+    {
+      "$set": {
+        "expected": {
+          "$map": {
+            "input": {
+              "$filter": {
+                "input": "$catalog",
+                "as": "x",
+                "cond": {
+                  "$in": [
+                    {
+                      "$cond": [
+                        {
+                          "$lte": [
+                            {
+                              "$max": [
+                                "$$x.modules"
+                              ]
+                            },
+                            {
+                              "$const": 2
+                            }
+                          ]
+                        },
+                        {
+                          "$const": 1
+                        },
+                        {
+                          "$const": 2
+                        }
+                      ]
+                    },
+                    {
+                      "$const": [
+                        1
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            "as": "x",
+            "in": "$$x.course_id"
+          }
+        },
+        "actual": "$period.f.course_id",
+        "required": {
+          "$map": {
+            "input": {
+              "$filter": {
+                "input": "$plan",
+                "as": "x",
+                "cond": {
+                  "$eq": [
+                    "$$x.kind",
+                    {
+                      "$const": "required"
+                    }
+                  ]
+                }
+              }
+            },
+            "as": "x",
+            "in": "$$x.course_id"
+          }
+        },
+        "load": {
+          "$sum": [
+            "$period.f.credits"
+          ]
+        },
+        "earned": {
+          "$sum": [
+            {
+              "$map": {
+                "input": "$period",
+                "as": "x",
+                "in": {
+                  "$cond": [
+                    {
+                      "$eq": [
+                        "$$x.status",
+                        {
+                          "$const": "passed"
+                        }
+                      ]
+                    },
+                    "$$x.f.credits",
+                    {
+                      "$const": 0
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      },
+      "nReturned": 40,
+      "executionTimeMillisEstimate": 10
+    },
+    {
+      "$set": {
+        "missing": {
+          "$setDifference": [
+            {
+              "$setIntersection": [
+                "$expected",
+                "$required"
+              ]
+            },
+            "$actual"
+          ]
+        },
+        "extra": {
+          "$setDifference": [
+            "$actual",
+            {
+              "$setIntersection": [
+                "$expected",
+                "$plan.course_id"
+              ]
+            }
+          ]
+        },
+        "violations": {
+          "$filter": {
+            "input": {
+              "$filter": {
+                "input": "$blocks",
+                "as": "x",
+                "cond": {
+                  "$in": [
+                    "$$x.half",
+                    {
+                      "$const": [
+                        1
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            "as": "x",
+            "cond": {
+              "$let": {
+                "vars": {
+                  "selected": {
+                    "$filter": {
+                      "input": "$period",
+                      "as": "a",
+                      "cond": {
+                        "$in": [
+                          "$$a.f.course_id",
+                          {
+                            "$map": {
+                              "input": {
+                                "$filter": {
+                                  "input": "$plan",
+                                  "as": "b",
+                                  "cond": {
+                                    "$eq": [
+                                      "$$b.block_id",
+                                      "$$x.block_id"
+                                    ]
+                                  }
+                                }
+                              },
+                              "as": "b",
+                              "in": "$$b.course_id"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  }
+                },
+                "in": {
+                  "$or": [
+                    {
+                      "$ne": [
+                        {
+                          "$size": [
+                            "$$selected"
+                          ]
+                        },
+                        "$$x.count"
+                      ]
+                    },
+                    {
+                      "$lt": [
+                        {
+                          "$sum": [
+                            "$$selected.f.credits"
+                          ]
+                        },
+                        "$$x.min_credits"
+                      ]
+                    },
+                    {
+                      "$gt": [
+                        {
+                          "$sum": [
+                            "$$selected.f.credits"
+                          ]
+                        },
+                        "$$x.max_credits"
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "unfinished": {
+          "$size": [
+            {
+              "$filter": {
+                "input": "$period",
+                "as": "x",
+                "cond": {
+                  "$eq": [
+                    "$$x.status",
+                    {
+                      "$const": "active"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      },
+      "nReturned": 40,
+      "executionTimeMillisEstimate": 10
+    },
+    {
+      "$set": {
+        "valid": {
+          "$and": [
+            {
+              "$eq": [
+                {
+                  "$size": [
+                    "$missing"
+                  ]
+                },
+                {
+                  "$const": 0
+                }
+              ]
+            },
+            {
+              "$eq": [
+                {
+                  "$size": [
+                    "$extra"
+                  ]
+                },
+                {
+                  "$const": 0
+                }
+              ]
+            },
+            {
+              "$eq": [
+                {
+                  "$size": [
+                    "$violations"
+                  ]
+                },
+                {
+                  "$const": 0
+                }
+              ]
+            },
+            {
+              "$eq": [
+                {
+                  "$size": [
+                    "$rows"
+                  ]
+                },
+                {
+                  "$size": [
+                    "$fs"
+                  ]
+                }
+              ]
+            },
+            {
+              "$eq": [
+                {
+                  "$size": [
+                    "$period"
+                  ]
+                },
+                {
+                  "$size": [
+                    {
+                      "$setUnion": [
+                        "$actual",
+                        {
+                          "$const": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$eq": [
+                {
+                  "$size": [
+                    {
+                      "$filter": {
+                        "input": "$items",
+                        "as": "x",
+                        "cond": {
+                          "$ne": [
+                            "$$x.f.program_id",
+                            "$_id"
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$const": 0
+                }
+              ]
+            },
+            {
+              "$gt": [
+                "$load",
+                {
+                  "$const": 0
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "nReturned": 40,
+      "executionTimeMillisEstimate": 10
+    },
+    {
+      "$project": {
+        "load": true,
+        "valid": true,
+        "unfinished": true,
+        "missing": true,
+        "violations": true,
+        "extra": true,
+        "student": "$s.student_no",
+        "versions": [
+          {
+            "kind": {
+              "$const": "before"
+            },
+            "K": {
+              "$sum": [
+                {
+                  "$map": {
+                    "input": "$period",
+                    "as": "x",
+                    "in": {
+                      "$multiply": [
+                        "$$x.f.credits",
+                        {
+                          "$switch": {
+                            "branches": [
+                              {
+                                "case": {
+                                  "$eq": [
+                                    "$$x.calculated.result.passed",
+                                    {
+                                      "$const": true
+                                    }
+                                  ]
+                                },
+                                "then": {
+                                  "$const": 4
+                                }
+                              },
+                              {
+                                "case": {
+                                  "$gte": [
+                                    "$$x.calculated.result.score",
+                                    {
+                                      "$const": 4
+                                    }
+                                  ]
+                                },
+                                "then": "$$x.calculated.result.score"
+                              }
+                            ],
+                            "default": {
+                              "$const": 0
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": {
+              "$const": "after"
+            },
+            "K": {
+              "$sum": [
+                {
+                  "$map": {
+                    "input": "$period",
+                    "as": "x",
+                    "in": {
+                      "$multiply": [
+                        "$$x.f.credits",
+                        {
+                          "$switch": {
+                            "branches": [
+                              {
+                                "case": {
+                                  "$eq": [
+                                    "$$x.current.result.passed",
+                                    {
+                                      "$const": true
+                                    }
+                                  ]
+                                },
+                                "then": {
+                                  "$const": 4
+                                }
+                              },
+                              {
+                                "case": {
+                                  "$gte": [
+                                    "$$x.current.result.score",
+                                    {
+                                      "$const": 4
+                                    }
+                                  ]
+                                },
+                                "then": "$$x.current.result.score"
+                              }
+                            ],
+                            "default": {
+                              "$const": 0
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "_id": false
+      },
+      "nReturned": 40,
+      "executionTimeMillisEstimate": 10
+    },
+    {
+      "$facet": {
+        "issues": [
+          {
+            "$internalFacetTeeConsumer": {},
+            "nReturned": 40,
+            "executionTimeMillisEstimate": 10
+          },
+          {
+            "$match": {
+              "$or": [
+                {
+                  "unfinished": {
+                    "$gt": 0
+                  }
+                },
+                {
+                  "valid": {
+                    "$eq": false
+                  }
+                }
+              ]
+            },
+            "nReturned": 0,
+            "executionTimeMillisEstimate": 10
+          },
+          {
+            "$project": {
+              "versions": false,
+              "_id": true
+            },
+            "nReturned": 0,
+            "executionTimeMillisEstimate": 10
+          }
+        ],
+        "rows": [
+          {
+            "$internalFacetTeeConsumer": {},
+            "nReturned": 40,
+            "executionTimeMillisEstimate": 0
+          },
+          {
+            "$group": {
+              "_id": "$load",
+              "frequency": {
+                "$sum": {
+                  "$const": 1
+                }
+              },
+              "people": {
+                "$push": "$$ROOT"
+              }
+            },
+            "maxAccumulatorMemoryUsageBytes": {
+              "frequency": 256,
+              "people": 53224
+            },
+            "totalOutputDataSizeBytes": 53714,
+            "usedDisk": false,
+            "spills": 0,
+            "spilledDataStorageSize": 0,
+            "numBytesSpilledEstimate": 0,
+            "spilledRecords": 0,
+            "nReturned": 2,
+            "executionTimeMillisEstimate": 0
+          },
+          {
+            "$sort": {
+              "sortKey": {
+                "_id": 1
+              }
+            },
+            "totalDataSizeSortedBytesEstimate": 53730,
+            "usedDisk": false,
+            "spills": 0,
+            "spilledDataStorageSize": 0,
+            "nReturned": 2,
+            "executionTimeMillisEstimate": 0
+          },
+          {
+            "$group": {
+              "_id": {
+                "$const": null
+              },
+              "peak": {
+                "$max": "$frequency"
+              },
+              "buckets": {
+                "$push": "$$ROOT"
+              }
+            },
+            "maxAccumulatorMemoryUsageBytes": {
+              "peak": 72,
+              "buckets": 53818
+            },
+            "totalOutputDataSizeBytes": 54063,
+            "usedDisk": false,
+            "spills": 0,
+            "spilledDataStorageSize": 0,
+            "numBytesSpilledEstimate": 0,
+            "spilledRecords": 0,
+            "nReturned": 1,
+            "executionTimeMillisEstimate": 0
+          },
+          {
+            "$set": {
+              "modes": {
+                "$map": {
+                  "input": {
+                    "$filter": {
+                      "input": "$buckets",
+                      "as": "x",
+                      "cond": {
+                        "$eq": [
+                          "$$x.frequency",
+                          "$peak"
+                        ]
+                      }
+                    }
+                  },
+                  "as": "x",
+                  "in": "$$x._id"
+                }
+              }
+            },
+            "nReturned": 1,
+            "executionTimeMillisEstimate": 0
+          },
+          {
+            "$unwind": {
+              "path": "$buckets"
+            },
+            "nReturned": 2,
+            "executionTimeMillisEstimate": 0
+          },
+          {
+            "$unwind": {
+              "path": "$buckets.people"
+            },
+            "nReturned": 40,
+            "executionTimeMillisEstimate": 0
+          },
+          {
+            "$replaceRoot": {
+              "newRoot": {
+                "$mergeObjects": [
+                  "$buckets.people",
+                  {
+                    "M": {
+                      "$min": [
+                        "$modes"
+                      ]
+                    },
+                    "modes": "$modes",
+                    "multimodal": {
+                      "$gt": [
+                        {
+                          "$size": [
+                            "$modes"
+                          ]
+                        },
+                        {
+                          "$const": 1
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            "nReturned": 40,
+            "executionTimeMillisEstimate": 0
+          },
+          {
+            "$unwind": {
+              "path": "$versions"
+            },
+            "nReturned": 80,
+            "executionTimeMillisEstimate": 0
+          },
+          {
+            "$set": {
+              "kind": "$versions.kind",
+              "K": "$versions.K",
+              "coefficient": {
+                "$divide": [
+                  {
+                    "$convert": {
+                      "input": {
+                        "$min": [
+                          "$load",
+                          "$M"
+                        ]
+                      },
+                      "to": {
+                        "$const": "decimal"
+                      }
+                    }
+                  },
+                  "$load"
+                ]
+              },
+              "score": {
+                "$divide": [
+                  {
+                    "$convert": {
+                      "input": {
+                        "$multiply": [
+                          "$versions.K",
+                          {
+                            "$min": [
+                              "$load",
+                              "$M"
+                            ]
+                          }
+                        ]
+                      },
+                      "to": {
+                        "$const": "decimal"
+                      }
+                    }
+                  },
+                  "$load"
+                ]
+              }
+            },
+            "nReturned": 80,
+            "executionTimeMillisEstimate": 0
+          },
+          {
+            "$sort": {
+              "sortKey": {
+                "kind": 1,
+                "score": -1
+              }
+            },
+            "totalDataSizeSortedBytesEstimate": 139040,
+            "usedDisk": false,
+            "spills": 0,
+            "spilledDataStorageSize": 0,
+            "nReturned": 80,
+            "executionTimeMillisEstimate": 0
+          },
+          {
+            "$_internalSetWindowFields": {
+              "partitionBy": "$kind",
+              "sortBy": {
+                "score": -1
+              },
+              "output": {
+                "start": {
+                  "$rank": {}
+                },
+                "size": {
+                  "$sum": {
+                    "$const": 1
+                  },
+                  "window": {
+                    "documents": [
+                      "unbounded",
+                      "unbounded"
+                    ]
+                  }
+                }
+              }
+            },
+            "maxFunctionMemoryUsageBytes": {
+              "start": 360,
+              "size": 128
+            },
+            "maxTotalMemoryUsageBytes": 67186,
+            "usedDisk": false,
+            "nReturned": 80,
+            "executionTimeMillisEstimate": 0
+          },
+          {
+            "$addFields": {
+              "__internal_setWindowFields_partition_key": {
+                "$expr": {
+                  "v": "$kind",
+                  "s": "$score"
+                }
+              }
+            },
+            "nReturned": 80,
+            "executionTimeMillisEstimate": 0
+          },
+          {
+            "$sort": {
+              "sortKey": {
+                "__internal_setWindowFields_partition_key": 1
+              }
+            },
+            "totalDataSizeSortedBytesEstimate": 175040,
+            "usedDisk": false,
+            "spills": 0,
+            "spilledDataStorageSize": 0,
+            "nReturned": 80,
+            "executionTimeMillisEstimate": 0
+          },
+          {
+            "$_internalSetWindowFields": {
+              "partitionBy": "$__internal_setWindowFields_partition_key",
+              "output": {
+                "ties": {
+                  "$sum": {
+                    "$const": 1
+                  },
+                  "window": {
+                    "documents": [
+                      "unbounded",
+                      "unbounded"
+                    ]
+                  }
+                }
+              }
+            },
+            "maxFunctionMemoryUsageBytes": {
+              "ties": 128
+            },
+            "maxTotalMemoryUsageBytes": 6423,
+            "usedDisk": false,
+            "nReturned": 80,
+            "executionTimeMillisEstimate": 0
+          },
+          {
+            "$project": {
+              "__internal_setWindowFields_partition_key": false,
+              "_id": true
+            },
+            "nReturned": 80,
+            "executionTimeMillisEstimate": 0
+          },
+          {
+            "$set": {
+              "end": {
+                "$subtract": [
+                  {
+                    "$add": [
+                      "$start",
+                      "$ties"
+                    ]
+                  },
+                  {
+                    "$const": 1
+                  }
+                ]
+              }
+            },
+            "nReturned": 80,
+            "executionTimeMillisEstimate": 0
+          },
+          {
+            "$group": {
+              "_id": "$student",
+              "size": {
+                "$first": "$size"
+              },
+              "M": {
+                "$first": "$M"
+              },
+              "modes": {
+                "$first": "$modes"
+              },
+              "multimodal": {
+                "$first": "$multimodal"
+              },
+              "load": {
+                "$first": "$load"
+              },
+              "coefficient": {
+                "$first": "$coefficient"
+              },
+              "pairs": {
+                "$push": {
+                  "k": "$kind",
+                  "v": {
+                    "K": "$K",
+                    "score": "$score",
+                    "start": "$start",
+                    "end": "$end"
+                  }
+                }
+              }
+            },
+            "maxAccumulatorMemoryUsageBytes": {
+              "size": 2880,
+              "M": 2880,
+              "modes": 5120,
+              "multimodal": 2880,
+              "load": 2880,
+              "coefficient": 4160,
+              "pairs": 56160
+            },
+            "totalOutputDataSizeBytes": 75880,
+            "usedDisk": false,
+            "spills": 0,
+            "spilledDataStorageSize": 0,
+            "numBytesSpilledEstimate": 0,
+            "spilledRecords": 0,
+            "nReturned": 40,
+            "executionTimeMillisEstimate": 0
+          },
+          {
+            "$replaceRoot": {
+              "newRoot": {
+                "$mergeObjects": [
+                  "$$ROOT",
+                  {
+                    "$arrayToObject": [
+                      "$pairs"
+                    ]
+                  }
+                ]
+              }
+            },
+            "nReturned": 40,
+            "executionTimeMillisEstimate": 0
+          },
+          {
+            "$project": {
+              "pairs": false,
+              "_id": true
+            },
+            "nReturned": 40,
+            "executionTimeMillisEstimate": 0
+          },
+          {
+            "$sort": {
+              "sortKey": {
+                "after.start": 1,
+                "_id": 1
+              }
+            },
+            "totalDataSizeSortedBytesEstimate": 64280,
+            "usedDisk": false,
+            "spills": 0,
+            "spilledDataStorageSize": 0,
+            "nReturned": 40,
+            "executionTimeMillisEstimate": 0
+          }
+        ]
+      },
+      "nReturned": 1,
+      "executionTimeMillisEstimate": 10
+    }
+  ],
+  "queryShapeHash": "3A86B49D78CB574CEB25A8D0BE150B6AB6AE29945FE46CDC073E7CD678C9E7CE",
+  "serverInfo": {
+    "host": "4986ea77d821",
+    "port": 27017,
+    "version": "8.0.40",
+    "gitVersion": "64a02417d09c0fed482bc8ac72ac57125884961e"
+  },
+  "serverParameters": {
+    "internalQueryFacetBufferSizeBytes": 104857600,
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+    "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryMaxAddToSetBytes": 104857600,
+    "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "command": {
+    "aggregate": "programs",
+    "pipeline": [
+      {
+        "$match": {
+          "_id": {
+            "$oid": "b45f02762625093245512300"
+          }
+        }
+      },
+      {
+        "$lookup": {
+          "from": "students",
+          "localField": "_id",
+          "foreignField": "program_id",
+          "as": "s"
+        }
+      },
+      {
+        "$unwind": "$s"
+      },
+      {
+        "$lookup": {
+          "from": "enrollments",
+          "localField": "s._id",
+          "foreignField": "student_id",
+          "as": "rows"
+        }
+      },
+      {
+        "$lookup": {
+          "from": "course_offerings",
+          "localField": "rows.offering_id",
+          "foreignField": "_id",
+          "as": "fs"
+        }
+      },
+      {
+        "$set": {
+          "items": {
+            "$map": {
+              "input": "$rows",
+              "as": "x",
+              "in": {
+                "$mergeObjects": [
+                  "$$x",
+                  {
+                    "f": {
+                      "$first": {
+                        "$filter": {
+                          "input": "$fs",
+                          "as": "f",
+                          "cond": {
+                            "$eq": [
+                              "$$f._id",
+                              "$$x.offering_id"
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "$set": {
+          "period": {
+            "$filter": {
+              "input": "$items",
+              "as": "x",
+              "cond": {
+                "$in": [
+                  {
+                    "$cond": [
+                      {
+                        "$lte": [
+                          {
+                            "$max": "$$x.f.modules"
+                          },
+                          2
+                        ]
+                      },
+                      1,
+                      2
+                    ]
+                  },
+                  [
+                    1
+                  ]
+                ]
+              }
+            }
+          },
+          "group": {
+            "$first": {
+              "$filter": {
+                "input": "$groups",
+                "as": "x",
+                "cond": {
+                  "$eq": [
+                    "$$x.group_id",
+                    "$s.group_id"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "$lookup": {
+          "from": "course_offerings",
+          "localField": "_id",
+          "foreignField": "program_id",
+          "as": "catalog"
+        }
+      },
+      {
+        "$set": {
+          "expected": {
+            "$map": {
+              "input": {
+                "$filter": {
+                  "input": "$catalog",
+                  "as": "x",
+                  "cond": {
+                    "$in": [
+                      {
+                        "$cond": [
+                          {
+                            "$lte": [
+                              {
+                                "$max": "$$x.modules"
+                              },
+                              2
+                            ]
+                          },
+                          1,
+                          2
+                        ]
+                      },
+                      [
+                        1
+                      ]
+                    ]
+                  }
+                }
+              },
+              "as": "x",
+              "in": "$$x.course_id"
+            }
+          },
+          "actual": "$period.f.course_id",
+          "required": {
+            "$map": {
+              "input": {
+                "$filter": {
+                  "input": "$plan",
+                  "as": "x",
+                  "cond": {
+                    "$eq": [
+                      "$$x.kind",
+                      "required"
+                    ]
+                  }
+                }
+              },
+              "as": "x",
+              "in": "$$x.course_id"
+            }
+          },
+          "load": {
+            "$sum": "$period.f.credits"
+          },
+          "earned": {
+            "$sum": {
+              "$map": {
+                "input": "$period",
+                "as": "x",
+                "in": {
+                  "$cond": [
+                    {
+                      "$eq": [
+                        "$$x.status",
+                        "passed"
+                      ]
+                    },
+                    "$$x.f.credits",
+                    0
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "$set": {
+          "missing": {
+            "$setDifference": [
+              {
+                "$setIntersection": [
+                  "$expected",
+                  "$required"
+                ]
+              },
+              "$actual"
+            ]
+          },
+          "extra": {
+            "$setDifference": [
+              "$actual",
+              {
+                "$setIntersection": [
+                  "$expected",
+                  "$plan.course_id"
+                ]
+              }
+            ]
+          },
+          "violations": {
+            "$filter": {
+              "input": {
+                "$filter": {
+                  "input": "$blocks",
+                  "as": "x",
+                  "cond": {
+                    "$in": [
+                      "$$x.half",
+                      [
+                        1
+                      ]
+                    ]
+                  }
+                }
+              },
+              "as": "x",
+              "cond": {
+                "$let": {
+                  "vars": {
+                    "selected": {
+                      "$filter": {
+                        "input": "$period",
+                        "as": "a",
+                        "cond": {
+                          "$in": [
+                            "$$a.f.course_id",
+                            {
+                              "$map": {
+                                "input": {
+                                  "$filter": {
+                                    "input": "$plan",
+                                    "as": "b",
+                                    "cond": {
+                                      "$eq": [
+                                        "$$b.block_id",
+                                        "$$x.block_id"
+                                      ]
+                                    }
+                                  }
+                                },
+                                "as": "b",
+                                "in": "$$b.course_id"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  "in": {
+                    "$or": [
+                      {
+                        "$ne": [
+                          {
+                            "$size": "$$selected"
+                          },
+                          "$$x.count"
+                        ]
+                      },
+                      {
+                        "$lt": [
+                          {
+                            "$sum": "$$selected.f.credits"
+                          },
+                          "$$x.min_credits"
+                        ]
+                      },
+                      {
+                        "$gt": [
+                          {
+                            "$sum": "$$selected.f.credits"
+                          },
+                          "$$x.max_credits"
+                        ]
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "unfinished": {
+            "$size": {
+              "$filter": {
+                "input": "$period",
+                "as": "x",
+                "cond": {
+                  "$eq": [
+                    "$$x.status",
+                    "active"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "$set": {
+          "valid": {
+            "$and": [
+              {
+                "$eq": [
+                  {
+                    "$size": "$missing"
+                  },
+                  0
+                ]
+              },
+              {
+                "$eq": [
+                  {
+                    "$size": "$extra"
+                  },
+                  0
+                ]
+              },
+              {
+                "$eq": [
+                  {
+                    "$size": "$violations"
+                  },
+                  0
+                ]
+              },
+              {
+                "$eq": [
+                  {
+                    "$size": "$rows"
+                  },
+                  {
+                    "$size": "$fs"
+                  }
+                ]
+              },
+              {
+                "$eq": [
+                  {
+                    "$size": "$period"
+                  },
+                  {
+                    "$size": {
+                      "$setUnion": [
+                        "$actual",
+                        []
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "$eq": [
+                  {
+                    "$size": {
+                      "$filter": {
+                        "input": "$items",
+                        "as": "x",
+                        "cond": {
+                          "$ne": [
+                            "$$x.f.program_id",
+                            "$_id"
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  0
+                ]
+              },
+              {
+                "$gt": [
+                  "$load",
+                  0
+                ]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "$project": {
+          "_id": 0,
+          "student": "$s.student_no",
+          "load": 1,
+          "valid": 1,
+          "unfinished": 1,
+          "missing": 1,
+          "violations": 1,
+          "extra": 1,
+          "versions": [
+            {
+              "kind": "before",
+              "K": {
+                "$sum": {
+                  "$map": {
+                    "input": "$period",
+                    "as": "x",
+                    "in": {
+                      "$multiply": [
+                        "$$x.f.credits",
+                        {
+                          "$switch": {
+                            "branches": [
+                              {
+                                "case": {
+                                  "$eq": [
+                                    "$$x.calculated.result.passed",
+                                    true
+                                  ]
+                                },
+                                "then": 4
+                              },
+                              {
+                                "case": {
+                                  "$gte": [
+                                    "$$x.calculated.result.score",
+                                    4
+                                  ]
+                                },
+                                "then": "$$x.calculated.result.score"
+                              }
+                            ],
+                            "default": 0
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "kind": "after",
+              "K": {
+                "$sum": {
+                  "$map": {
+                    "input": "$period",
+                    "as": "x",
+                    "in": {
+                      "$multiply": [
+                        "$$x.f.credits",
+                        {
+                          "$switch": {
+                            "branches": [
+                              {
+                                "case": {
+                                  "$eq": [
+                                    "$$x.current.result.passed",
+                                    true
+                                  ]
+                                },
+                                "then": 4
+                              },
+                              {
+                                "case": {
+                                  "$gte": [
+                                    "$$x.current.result.score",
+                                    4
+                                  ]
+                                },
+                                "then": "$$x.current.result.score"
+                              }
+                            ],
+                            "default": 0
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "$facet": {
+          "issues": [
+            {
+              "$match": {
+                "$or": [
+                  {
+                    "valid": false
+                  },
+                  {
+                    "unfinished": {
+                      "$gt": 0
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "$unset": "versions"
+            }
+          ],
+          "rows": [
+            {
+              "$group": {
+                "_id": "$load",
+                "frequency": {
+                  "$sum": 1
+                },
+                "people": {
+                  "$push": "$$ROOT"
+                }
+              }
+            },
+            {
+              "$sort": {
+                "_id": 1
+              }
+            },
+            {
+              "$group": {
+                "_id": null,
+                "peak": {
+                  "$max": "$frequency"
+                },
+                "buckets": {
+                  "$push": "$$ROOT"
+                }
+              }
+            },
+            {
+              "$set": {
+                "modes": {
+                  "$map": {
+                    "input": {
+                      "$filter": {
+                        "input": "$buckets",
+                        "as": "x",
+                        "cond": {
+                          "$eq": [
+                            "$$x.frequency",
+                            "$peak"
+                          ]
+                        }
+                      }
+                    },
+                    "as": "x",
+                    "in": "$$x._id"
+                  }
+                }
+              }
+            },
+            {
+              "$unwind": "$buckets"
+            },
+            {
+              "$unwind": "$buckets.people"
+            },
+            {
+              "$replaceWith": {
+                "$mergeObjects": [
+                  "$buckets.people",
+                  {
+                    "M": {
+                      "$min": "$modes"
+                    },
+                    "modes": "$modes",
+                    "multimodal": {
+                      "$gt": [
+                        {
+                          "$size": "$modes"
+                        },
+                        1
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "$unwind": "$versions"
+            },
+            {
+              "$set": {
+                "kind": "$versions.kind",
+                "K": "$versions.K",
+                "coefficient": {
+                  "$divide": [
+                    {
+                      "$toDecimal": {
+                        "$min": [
+                          "$load",
+                          "$M"
+                        ]
+                      }
+                    },
+                    "$load"
+                  ]
+                },
+                "score": {
+                  "$divide": [
+                    {
+                      "$toDecimal": {
+                        "$multiply": [
+                          "$versions.K",
+                          {
+                            "$min": [
+                              "$load",
+                              "$M"
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    "$load"
+                  ]
+                }
+              }
+            },
+            {
+              "$setWindowFields": {
+                "partitionBy": "$kind",
+                "sortBy": {
+                  "score": -1
+                },
+                "output": {
+                  "start": {
+                    "$rank": {}
+                  },
+                  "size": {
+                    "$count": {},
+                    "window": {
+                      "documents": [
+                        "unbounded",
+                        "unbounded"
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "$setWindowFields": {
+                "partitionBy": {
+                  "v": "$kind",
+                  "s": "$score"
+                },
+                "output": {
+                  "ties": {
+                    "$count": {}
+                  }
+                }
+              }
+            },
+            {
+              "$set": {
+                "end": {
+                  "$subtract": [
+                    {
+                      "$add": [
+                        "$start",
+                        "$ties"
+                      ]
+                    },
+                    1
+                  ]
+                }
+              }
+            },
+            {
+              "$group": {
+                "_id": "$student",
+                "size": {
+                  "$first": "$size"
+                },
+                "M": {
+                  "$first": "$M"
+                },
+                "modes": {
+                  "$first": "$modes"
+                },
+                "multimodal": {
+                  "$first": "$multimodal"
+                },
+                "load": {
+                  "$first": "$load"
+                },
+                "coefficient": {
+                  "$first": "$coefficient"
+                },
+                "pairs": {
+                  "$push": {
+                    "k": "$kind",
+                    "v": {
+                      "K": "$K",
+                      "score": "$score",
+                      "start": "$start",
+                      "end": "$end"
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "$replaceWith": {
+                "$mergeObjects": [
+                  "$$ROOT",
+                  {
+                    "$arrayToObject": "$pairs"
+                  }
+                ]
+              }
+            },
+            {
+              "$unset": "pairs"
+            },
+            {
+              "$sort": {
+                "after.start": 1,
+                "_id": 1
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "hint": "_id_",
+    "cursor": {},
+    "$db": "hse_academic"
+  },
+  "ok": 1
+}

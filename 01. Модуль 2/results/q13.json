@@ -1,0 +1,159 @@
+{
+  "parameters": {
+    "program": "DE",
+    "year": "2026/2027",
+    "study_year": 1,
+    "half": 1,
+    "teacher": "T001",
+    "course": "C01"
+  },
+  "count": 8,
+  "rows": [
+    {
+      "_id": {
+        "score": 3
+      },
+      "n": 2,
+      "total": 40,
+      "share": 0.05
+    },
+    {
+      "_id": {
+        "score": 4
+      },
+      "n": 4,
+      "total": 40,
+      "share": 0.1
+    },
+    {
+      "_id": {
+        "score": 5
+      },
+      "n": 3,
+      "total": 40,
+      "share": 0.075
+    },
+    {
+      "_id": {
+        "score": 6
+      },
+      "n": 1,
+      "total": 40,
+      "share": 0.025
+    },
+    {
+      "_id": {
+        "score": 7
+      },
+      "n": 9,
+      "total": 40,
+      "share": 0.225
+    },
+    {
+      "_id": {
+        "score": 8
+      },
+      "n": 10,
+      "total": 40,
+      "share": 0.25
+    },
+    {
+      "_id": {
+        "score": 9
+      },
+      "n": 10,
+      "total": 40,
+      "share": 0.25
+    },
+    {
+      "_id": {
+        "score": 10
+      },
+      "n": 1,
+      "total": 40,
+      "share": 0.025
+    }
+  ],
+  "tests": [
+    {
+      "rule": "frequency",
+      "expected": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "actual": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "rule": "empty sheet",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    }
+  ],
+  "discrepancies": [],
+  "status": "ok"
+}

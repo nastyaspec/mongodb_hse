@@ -1,0 +1,214 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "hse_academic.demo_6b216708d2b9074134250ed1",
+    "parsedQuery": {
+      "$and": [
+        {
+          "results": {
+            "$elemMatch": {
+              "$and": [
+                {
+                  "control_id": {
+                    "$eq": {
+                      "$oid": "ca2112aa30c812057b11baa4"
+                    }
+                  }
+                },
+                {
+                  "state": {
+                    "$not": {
+                      "$eq": "graded"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "offering_id": {
+            "$eq": {
+              "$oid": "5fb06da3d045316c1cf2a0f1"
+            }
+          }
+        }
+      ]
+    },
+    "indexFilterSet": false,
+    "queryHash": "E93C5BA6",
+    "planCacheShapeHash": "E93C5BA6",
+    "planCacheKey": "ADCC24C7",
+    "optimizationTimeMillis": 0,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "FETCH",
+      "filter": {
+        "results": {
+          "$elemMatch": {
+            "$and": [
+              {
+                "state": {
+                  "$not": {
+                    "$eq": "graded"
+                  }
+                }
+              },
+              {
+                "control_id": {
+                  "$eq": {
+                    "$oid": "ca2112aa30c812057b11baa4"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "inputStage": {
+        "stage": "IXSCAN",
+        "keyPattern": {
+          "offering_id": 1
+        },
+        "indexName": "single",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+          "offering_id": []
+        },
+        "isUnique": false,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+          "offering_id": [
+            "[ObjectId('5fb06da3d045316c1cf2a0f1'), ObjectId('5fb06da3d045316c1cf2a0f1')]"
+          ]
+        }
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 9,
+    "executionTimeMillis": 0,
+    "totalKeysExamined": 40,
+    "totalDocsExamined": 40,
+    "executionStages": {
+      "isCached": false,
+      "stage": "FETCH",
+      "filter": {
+        "results": {
+          "$elemMatch": {
+            "$and": [
+              {
+                "state": {
+                  "$not": {
+                    "$eq": "graded"
+                  }
+                }
+              },
+              {
+                "control_id": {
+                  "$eq": {
+                    "$oid": "ca2112aa30c812057b11baa4"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "nReturned": 9,
+      "executionTimeMillisEstimate": 0,
+      "works": 41,
+      "advanced": 9,
+      "needTime": 31,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "docsExamined": 40,
+      "alreadyHasObj": 0,
+      "inputStage": {
+        "stage": "IXSCAN",
+        "nReturned": 40,
+        "executionTimeMillisEstimate": 0,
+        "works": 41,
+        "advanced": 40,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 0,
+        "restoreState": 0,
+        "isEOF": 1,
+        "keyPattern": {
+          "offering_id": 1
+        },
+        "indexName": "single",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+          "offering_id": []
+        },
+        "isUnique": false,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+          "offering_id": [
+            "[ObjectId('5fb06da3d045316c1cf2a0f1'), ObjectId('5fb06da3d045316c1cf2a0f1')]"
+          ]
+        },
+        "keysExamined": 40,
+        "seeks": 1,
+        "dupsTested": 0,
+        "dupsDropped": 0
+      }
+    }
+  },
+  "queryShapeHash": "7B89876266480A6DF2ECE713CA9254340802946592209A2BA7F82072204A3471",
+  "command": {
+    "find": "demo_6b216708d2b9074134250ed1",
+    "filter": {
+      "offering_id": {
+        "$oid": "5fb06da3d045316c1cf2a0f1"
+      },
+      "results": {
+        "$elemMatch": {
+          "control_id": {
+            "$oid": "ca2112aa30c812057b11baa4"
+          },
+          "state": {
+            "$ne": "graded"
+          }
+        }
+      }
+    },
+    "hint": "single",
+    "$db": "hse_academic"
+  },
+  "serverInfo": {
+    "host": "4986ea77d821",
+    "port": 27017,
+    "version": "8.0.40",
+    "gitVersion": "64a02417d09c0fed482bc8ac72ac57125884961e"
+  },
+  "serverParameters": {
+    "internalQueryFacetBufferSizeBytes": 104857600,
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+    "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryMaxAddToSetBytes": 104857600,
+    "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1
+}

@@ -1,0 +1,84 @@
+{
+  "parameters": {
+    "program": "DE",
+    "year": "2026/2027",
+    "study_year": 1,
+    "half": 1,
+    "scope": "all"
+  },
+  "count": 1,
+  "rows": [
+    {
+      "debts": 56,
+      "participants": 56,
+      "second": 22,
+      "first_success": 34,
+      "second_success": 15,
+      "attempts": 78,
+      "resolved": 49,
+      "remaining": 7,
+      "overall": 0.875,
+      "among_participants": 0.875
+    }
+  ],
+  "no_attempts": [
+    {
+      "debts": 1,
+      "participants": 0,
+      "second": 0,
+      "first_success": 0,
+      "second_success": 0,
+      "attempts": 0,
+      "resolved": 0,
+      "remaining": 1,
+      "overall": 0,
+      "among_participants": null
+    }
+  ],
+  "tests": [
+    {
+      "rule": "recovery",
+      "expected": [
+        56,
+        56,
+        34,
+        22,
+        15,
+        78,
+        49,
+        7,
+        0.875
+      ],
+      "actual": [
+        56,
+        56,
+        34,
+        22,
+        15,
+        78,
+        49,
+        7,
+        0.875
+      ],
+      "pass": true
+    },
+    {
+      "rule": "no participants",
+      "expected": [
+        1,
+        0,
+        0,
+        null
+      ],
+      "actual": [
+        1,
+        0,
+        0,
+        null
+      ],
+      "pass": true
+    }
+  ],
+  "discrepancies": [],
+  "status": "ok"
+}

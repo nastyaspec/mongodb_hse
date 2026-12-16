@@ -1,0 +1,656 @@
+[
+  {
+    "excused": false,
+    "before": {
+      "_id": {
+        "$oid": "2cc55e92e8590e2538b27212"
+      },
+      "student_id": {
+        "$oid": "f6f550b731c20f5c0bafb0d0"
+      },
+      "offering_id": {
+        "$oid": "87d128976aefc06970e12b01"
+      },
+      "enrolled_at": {
+        "$date": "2026-09-01T05:00:00Z"
+      },
+      "results": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 8
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 7
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 9
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "state": "review",
+          "at": {
+            "$date": "2026-10-26T07:00:00Z"
+          }
+        }
+      ],
+      "status": "active",
+      "version": 5,
+      "retakes": [],
+      "corrections": []
+    },
+    "incomplete": {
+      "error": "incomplete"
+    },
+    "boundary": {
+      "error": "not open"
+    },
+    "ordinaryLate": {
+      "error": "not open"
+    },
+    "accepted": {
+      "command": {
+        "collection": "demo_6b216705b5d6826105fc775d",
+        "operation": "updateOne",
+        "filter": {
+          "_id": {
+            "$oid": "2cc55e92e8590e2538b27212"
+          },
+          "version": 5,
+          "status": "active"
+        },
+        "update": {
+          "$set": {
+            "results": [
+              {
+                "control_id": {
+                  "$oid": "517e10a287ca20949a551322"
+                },
+                "state": "graded",
+                "at": {
+                  "$date": "2026-09-10T07:00:00Z"
+                },
+                "teacher_id": {
+                  "$oid": "5c31e2ea1b75316addf6380a"
+                },
+                "score": 8
+              },
+              {
+                "control_id": {
+                  "$oid": "95a22ed8c53868f37088591d"
+                },
+                "state": "graded",
+                "at": {
+                  "$date": "2026-09-24T07:00:00Z"
+                },
+                "teacher_id": {
+                  "$oid": "5c31e2ea1b75316addf6380a"
+                },
+                "score": 7
+              },
+              {
+                "control_id": {
+                  "$oid": "dc598d5fb99f41bc1e954aab"
+                },
+                "state": "graded",
+                "at": {
+                  "$date": "2026-10-14T07:00:00Z"
+                },
+                "teacher_id": {
+                  "$oid": "5c31e2ea1b75316addf6380a"
+                },
+                "score": 9
+              },
+              {
+                "control_id": {
+                  "$oid": "3bb177ce2407c0fcbccd5a5f"
+                },
+                "state": "graded",
+                "at": {
+                  "$date": "2026-10-26T07:15:00Z"
+                },
+                "score": 6,
+                "teacher_id": {
+                  "$oid": "5c31e2ea1b75316addf6380a"
+                }
+              }
+            ],
+            "calculated": {
+              "raw": {
+                "$numberDecimal": "7.30"
+              },
+              "result": {
+                "score": 7
+              }
+            }
+          },
+          "$inc": {
+            "version": 1
+          }
+        }
+      },
+      "result": {
+        "acknowledged": true,
+        "insertedId": null,
+        "matchedCount": 1,
+        "modifiedCount": 1,
+        "upsertedCount": 0
+      }
+    },
+    "limit": {
+      "error": "closed or outside session"
+    },
+    "approval": {
+      "command": {
+        "collection": "demo_6b216705b5d6826105fc775d",
+        "operation": "updateOne",
+        "filter": {
+          "_id": {
+            "$oid": "2cc55e92e8590e2538b27212"
+          },
+          "version": 6,
+          "status": "active"
+        },
+        "update": {
+          "$set": {
+            "initial": {
+              "result": {
+                "score": 7
+              },
+              "at": {
+                "$date": "2026-10-26T08:00:00Z"
+              },
+              "teacher_id": {
+                "$oid": "5c31e2ea1b75316addf6380a"
+              }
+            },
+            "current": {
+              "result": {
+                "score": 7
+              },
+              "at": {
+                "$date": "2026-10-26T08:00:00Z"
+              },
+              "teacher_id": {
+                "$oid": "5c31e2ea1b75316addf6380a"
+              }
+            },
+            "status": "passed"
+          },
+          "$inc": {
+            "version": 1
+          }
+        }
+      },
+      "result": {
+        "acknowledged": true,
+        "insertedId": null,
+        "matchedCount": 1,
+        "modifiedCount": 1,
+        "upsertedCount": 0
+      }
+    },
+    "after": {
+      "_id": {
+        "$oid": "2cc55e92e8590e2538b27212"
+      },
+      "student_id": {
+        "$oid": "f6f550b731c20f5c0bafb0d0"
+      },
+      "offering_id": {
+        "$oid": "87d128976aefc06970e12b01"
+      },
+      "enrolled_at": {
+        "$date": "2026-09-01T05:00:00Z"
+      },
+      "results": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 8
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 7
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 9
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-26T07:15:00Z"
+          },
+          "score": 6,
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          }
+        }
+      ],
+      "status": "passed",
+      "version": 7,
+      "retakes": [],
+      "corrections": [],
+      "calculated": {
+        "raw": {
+          "$numberDecimal": "7.30"
+        },
+        "result": {
+          "score": 7
+        }
+      },
+      "current": {
+        "result": {
+          "score": 7
+        },
+        "at": {
+          "$date": "2026-10-26T08:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "5c31e2ea1b75316addf6380a"
+        }
+      },
+      "initial": {
+        "result": {
+          "score": 7
+        },
+        "at": {
+          "$date": "2026-10-26T08:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "5c31e2ea1b75316addf6380a"
+        }
+      }
+    },
+    "passed": true
+  },
+  {
+    "excused": true,
+    "before": {
+      "_id": {
+        "$oid": "2cc55e92e8590e2538b27212"
+      },
+      "student_id": {
+        "$oid": "f6f550b731c20f5c0bafb0d0"
+      },
+      "offering_id": {
+        "$oid": "87d128976aefc06970e12b01"
+      },
+      "enrolled_at": {
+        "$date": "2026-09-01T05:00:00Z"
+      },
+      "results": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 8
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 7
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 9
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "state": "excused",
+          "at": {
+            "$date": "2026-10-26T07:00:00Z"
+          }
+        }
+      ],
+      "status": "active",
+      "version": 5,
+      "retakes": [],
+      "corrections": []
+    },
+    "incomplete": {
+      "error": "incomplete"
+    },
+    "boundary": {
+      "error": "not open"
+    },
+    "ordinaryLate": null,
+    "accepted": {
+      "command": {
+        "collection": "demo_6b216705b5d6826105fc775e",
+        "operation": "updateOne",
+        "filter": {
+          "_id": {
+            "$oid": "2cc55e92e8590e2538b27212"
+          },
+          "version": 5,
+          "status": "active"
+        },
+        "update": {
+          "$set": {
+            "results": [
+              {
+                "control_id": {
+                  "$oid": "517e10a287ca20949a551322"
+                },
+                "state": "graded",
+                "at": {
+                  "$date": "2026-09-10T07:00:00Z"
+                },
+                "teacher_id": {
+                  "$oid": "5c31e2ea1b75316addf6380a"
+                },
+                "score": 8
+              },
+              {
+                "control_id": {
+                  "$oid": "95a22ed8c53868f37088591d"
+                },
+                "state": "graded",
+                "at": {
+                  "$date": "2026-09-24T07:00:00Z"
+                },
+                "teacher_id": {
+                  "$oid": "5c31e2ea1b75316addf6380a"
+                },
+                "score": 7
+              },
+              {
+                "control_id": {
+                  "$oid": "dc598d5fb99f41bc1e954aab"
+                },
+                "state": "graded",
+                "at": {
+                  "$date": "2026-10-14T07:00:00Z"
+                },
+                "teacher_id": {
+                  "$oid": "5c31e2ea1b75316addf6380a"
+                },
+                "score": 9
+              },
+              {
+                "control_id": {
+                  "$oid": "3bb177ce2407c0fcbccd5a5f"
+                },
+                "state": "graded",
+                "at": {
+                  "$date": "2026-11-02T09:00:00Z"
+                },
+                "excused_at": {
+                  "$date": "2026-10-26T07:00:00Z"
+                },
+                "score": 6,
+                "teacher_id": {
+                  "$oid": "5c31e2ea1b75316addf6380a"
+                }
+              }
+            ],
+            "calculated": {
+              "raw": {
+                "$numberDecimal": "7.30"
+              },
+              "result": {
+                "score": 7
+              }
+            }
+          },
+          "$inc": {
+            "version": 1
+          }
+        }
+      },
+      "result": {
+        "acknowledged": true,
+        "insertedId": null,
+        "matchedCount": 1,
+        "modifiedCount": 1,
+        "upsertedCount": 0
+      }
+    },
+    "limit": {
+      "error": "closed or outside session"
+    },
+    "approval": {
+      "command": {
+        "collection": "demo_6b216705b5d6826105fc775e",
+        "operation": "updateOne",
+        "filter": {
+          "_id": {
+            "$oid": "2cc55e92e8590e2538b27212"
+          },
+          "version": 6,
+          "status": "active"
+        },
+        "update": {
+          "$set": {
+            "initial": {
+              "result": {
+                "score": 7
+              },
+              "at": {
+                "$date": "2026-11-02T10:00:00Z"
+              },
+              "teacher_id": {
+                "$oid": "5c31e2ea1b75316addf6380a"
+              }
+            },
+            "current": {
+              "result": {
+                "score": 7
+              },
+              "at": {
+                "$date": "2026-11-02T10:00:00Z"
+              },
+              "teacher_id": {
+                "$oid": "5c31e2ea1b75316addf6380a"
+              }
+            },
+            "status": "passed"
+          },
+          "$inc": {
+            "version": 1
+          }
+        }
+      },
+      "result": {
+        "acknowledged": true,
+        "insertedId": null,
+        "matchedCount": 1,
+        "modifiedCount": 1,
+        "upsertedCount": 0
+      }
+    },
+    "after": {
+      "_id": {
+        "$oid": "2cc55e92e8590e2538b27212"
+      },
+      "student_id": {
+        "$oid": "f6f550b731c20f5c0bafb0d0"
+      },
+      "offering_id": {
+        "$oid": "87d128976aefc06970e12b01"
+      },
+      "enrolled_at": {
+        "$date": "2026-09-01T05:00:00Z"
+      },
+      "results": [
+        {
+          "control_id": {
+            "$oid": "517e10a287ca20949a551322"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-10T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 8
+        },
+        {
+          "control_id": {
+            "$oid": "95a22ed8c53868f37088591d"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-09-24T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 7
+        },
+        {
+          "control_id": {
+            "$oid": "dc598d5fb99f41bc1e954aab"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-10-14T07:00:00Z"
+          },
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          },
+          "score": 9
+        },
+        {
+          "control_id": {
+            "$oid": "3bb177ce2407c0fcbccd5a5f"
+          },
+          "state": "graded",
+          "at": {
+            "$date": "2026-11-02T09:00:00Z"
+          },
+          "excused_at": {
+            "$date": "2026-10-26T07:00:00Z"
+          },
+          "score": 6,
+          "teacher_id": {
+            "$oid": "5c31e2ea1b75316addf6380a"
+          }
+        }
+      ],
+      "status": "passed",
+      "version": 7,
+      "retakes": [],
+      "corrections": [],
+      "calculated": {
+        "raw": {
+          "$numberDecimal": "7.30"
+        },
+        "result": {
+          "score": 7
+        }
+      },
+      "current": {
+        "result": {
+          "score": 7
+        },
+        "at": {
+          "$date": "2026-11-02T10:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "5c31e2ea1b75316addf6380a"
+        }
+      },
+      "initial": {
+        "result": {
+          "score": 7
+        },
+        "at": {
+          "$date": "2026-11-02T10:00:00Z"
+        },
+        "teacher_id": {
+          "$oid": "5c31e2ea1b75316addf6380a"
+        }
+      }
+    },
+    "passed": true
+  }
+]

@@ -1,0 +1,161 @@
+{
+  "documents": {
+    "academic_years": 1,
+    "programs": 3,
+    "students": 120,
+    "teachers": 20,
+    "courses": 20,
+    "course_offerings": 36,
+    "enrollments": 1200
+  },
+  "programs": {
+    "DE": 40,
+    "DS": 40,
+    "SE": 40
+  },
+  "groups": {
+    "DE-26-1": 20,
+    "DE-26-2": 20,
+    "DS-26-1": 20,
+    "DS-26-2": 20,
+    "SE-26-1": 20,
+    "SE-26-2": 20
+  },
+  "international": 12,
+  "elements": 4800,
+  "due": 3600,
+  "states": {
+    "graded": 3464,
+    "planned": 1200,
+    "review": 57,
+    "unexcused": 51,
+    "excused": 28
+  },
+  "numeric": 3464,
+  "missing": 1336,
+  "grades": {
+    "0": 3,
+    "1": 4,
+    "2": 9,
+    "3": 66,
+    "4": 171,
+    "5": 316,
+    "6": 478,
+    "7": 703,
+    "8": 796,
+    "9": 621,
+    "10": 297
+  },
+  "approved": 720,
+  "approved_forms": {
+    "exam": 480,
+    "graded_credit": 160,
+    "pass_fail": 80
+  },
+  "all_forms": {
+    "exam": 840,
+    "graded_credit": 231,
+    "pass_fail": 129
+  },
+  "initial_debt": 56,
+  "before_retake_debt": 56,
+  "open_debt": 7,
+  "debts_per_student": {
+    "0": 116,
+    "1": 1,
+    "2": 3
+  },
+  "attempts": 78,
+  "attempt_breakdown": {
+    "1_passed": 34,
+    "1_failed": 22,
+    "2_passed": 15,
+    "2_failed": 7
+  },
+  "corrections": {
+    "after": 12,
+    "before": 20
+  },
+  "credits": {
+    "semester1": {
+      "DS": {
+        "M": 29,
+        "freq": {
+          "29": 30,
+          "31": 10
+        }
+      },
+      "SE": {
+        "M": 29,
+        "freq": {
+          "29": 27,
+          "31": 13
+        }
+      },
+      "DE": {
+        "M": 29,
+        "freq": {
+          "29": 23,
+          "31": 17
+        }
+      }
+    },
+    "annual": {
+      "58": 32,
+      "60": 65,
+      "62": 23
+    },
+    "earned": {
+      "19": 1,
+      "20": 1,
+      "22": 1,
+      "25": 1,
+      "29": 79,
+      "31": 37
+    }
+  },
+  "choices": {
+    "DE_C12": 23,
+    "SE_C12": 20,
+    "SE_C11": 20,
+    "DS_C12": 28,
+    "DE_C09": 23,
+    "SE_C10": 13,
+    "DE_C11": 17,
+    "DS_C11": 12,
+    "DE_C10": 17,
+    "SE_C09": 27,
+    "DS_C09": 30,
+    "DS_C10": 10
+  },
+  "bson_bytes": {
+    "academic_years": {
+      "average": 625,
+      "maximum": 625
+    },
+    "programs": {
+      "average": 1121,
+      "maximum": 1139
+    },
+    "students": {
+      "average": 203.70833333333334,
+      "maximum": 221
+    },
+    "teachers": {
+      "average": 141.1,
+      "maximum": 156
+    },
+    "courses": {
+      "average": 93.25,
+      "maximum": 136
+    },
+    "course_offerings": {
+      "average": 735.1666666666666,
+      "maximum": 747
+    },
+    "enrollments": {
+      "average": 657.5008333333334,
+      "maximum": 1286
+    }
+  }
+}

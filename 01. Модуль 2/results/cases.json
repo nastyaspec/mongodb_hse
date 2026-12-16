@@ -1,0 +1,1538 @@
+[
+  {
+    "n": 1,
+    "title": "Высокая средняя оценка",
+    "student_no": "S010",
+    "student_id": {
+      "$oid": "f7aba228b7871b58ed0a4909"
+    },
+    "course": "C09",
+    "course_id": {
+      "$oid": "a2e48a3f829ade94c35b7d30"
+    },
+    "offering_id": {
+      "$oid": "6b9bd41b98004eecbdd5d000"
+    },
+    "enrollment_id": {
+      "$oid": "0738297d67b31624d121d1fc"
+    },
+    "average": 8.2,
+    "debts": 0,
+    "credits": 29,
+    "mode": 29,
+    "metrics": [
+      {
+        "K": 226,
+        "num": 6554,
+        "den": 29,
+        "start": 11,
+        "end": 11
+      },
+      {
+        "K": 226,
+        "num": 6554,
+        "den": 29,
+        "start": 12,
+        "end": 12
+      }
+    ],
+    "rows": [
+      {
+        "student_no": "S010",
+        "student_id": {
+          "$oid": "f7aba228b7871b58ed0a4909"
+        },
+        "course": "C09",
+        "course_id": {
+          "$oid": "a2e48a3f829ade94c35b7d30"
+        },
+        "offering_id": {
+          "$oid": "6b9bd41b98004eecbdd5d000"
+        },
+        "enrollment_id": {
+          "$oid": "0738297d67b31624d121d1fc"
+        }
+      },
+      {
+        "student_no": "S010",
+        "student_id": {
+          "$oid": "f7aba228b7871b58ed0a4909"
+        },
+        "course": "C05",
+        "course_id": {
+          "$oid": "b476fd3eea52520ba4568fb4"
+        },
+        "offering_id": {
+          "$oid": "99849dd9d6e4d0843a91afc0"
+        },
+        "enrollment_id": {
+          "$oid": "15658ebec8def1fd5dac97b7"
+        }
+      },
+      {
+        "student_no": "S010",
+        "student_id": {
+          "$oid": "f7aba228b7871b58ed0a4909"
+        },
+        "course": "C04",
+        "course_id": {
+          "$oid": "7cf1a5935fb776b00eda1cbb"
+        },
+        "offering_id": {
+          "$oid": "0120d527c4844dd774d01c80"
+        },
+        "enrollment_id": {
+          "$oid": "3ec3f1feb29ad94573486e8b"
+        }
+      },
+      {
+        "student_no": "S010",
+        "student_id": {
+          "$oid": "f7aba228b7871b58ed0a4909"
+        },
+        "course": "C03",
+        "course_id": {
+          "$oid": "171ad5ec27a8160ed3798256"
+        },
+        "offering_id": {
+          "$oid": "a0584bf21a3e112bed6c8b4c"
+        },
+        "enrollment_id": {
+          "$oid": "612a8310e6e4d1a8c0c8831b"
+        }
+      },
+      {
+        "student_no": "S010",
+        "student_id": {
+          "$oid": "f7aba228b7871b58ed0a4909"
+        },
+        "course": "C01",
+        "course_id": {
+          "$oid": "3c4233abca14e1eb6ce2a8a0"
+        },
+        "offering_id": {
+          "$oid": "87d128976aefc06970e12b01"
+        },
+        "enrollment_id": {
+          "$oid": "78166220d3587fb76939f65d"
+        }
+      },
+      {
+        "student_no": "S010",
+        "student_id": {
+          "$oid": "f7aba228b7871b58ed0a4909"
+        },
+        "course": "C02",
+        "course_id": {
+          "$oid": "ad48ee9a59aac8d25c9cdf8b"
+        },
+        "offering_id": {
+          "$oid": "0744e94326731d440cfe35af"
+        },
+        "enrollment_id": {
+          "$oid": "f06f1571a22665c5176af594"
+        }
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "title": "Средняя успеваемость",
+    "student_no": "S001",
+    "student_id": {
+      "$oid": "f6f550b731c20f5c0bafb0d0"
+    },
+    "course": "C01",
+    "course_id": {
+      "$oid": "3c4233abca14e1eb6ce2a8a0"
+    },
+    "offering_id": {
+      "$oid": "87d128976aefc06970e12b01"
+    },
+    "enrollment_id": {
+      "$oid": "2cc55e92e8590e2538b27212"
+    },
+    "average": 5,
+    "debts": 0,
+    "credits": 31,
+    "mode": 29,
+    "metrics": [
+      {
+        "K": 40,
+        "num": 1160,
+        "den": 31,
+        "start": 40,
+        "end": 40
+      },
+      {
+        "K": 152,
+        "num": 4408,
+        "den": 31,
+        "start": 35,
+        "end": 35
+      }
+    ],
+    "rows": [
+      {
+        "student_no": "S001",
+        "student_id": {
+          "$oid": "f6f550b731c20f5c0bafb0d0"
+        },
+        "course": "C01",
+        "course_id": {
+          "$oid": "3c4233abca14e1eb6ce2a8a0"
+        },
+        "offering_id": {
+          "$oid": "87d128976aefc06970e12b01"
+        },
+        "enrollment_id": {
+          "$oid": "2cc55e92e8590e2538b27212"
+        }
+      },
+      {
+        "student_no": "S001",
+        "student_id": {
+          "$oid": "f6f550b731c20f5c0bafb0d0"
+        },
+        "course": "C02",
+        "course_id": {
+          "$oid": "ad48ee9a59aac8d25c9cdf8b"
+        },
+        "offering_id": {
+          "$oid": "0744e94326731d440cfe35af"
+        },
+        "enrollment_id": {
+          "$oid": "70078fb0260dbd210efb1b98"
+        }
+      },
+      {
+        "student_no": "S001",
+        "student_id": {
+          "$oid": "f6f550b731c20f5c0bafb0d0"
+        },
+        "course": "C05",
+        "course_id": {
+          "$oid": "b476fd3eea52520ba4568fb4"
+        },
+        "offering_id": {
+          "$oid": "99849dd9d6e4d0843a91afc0"
+        },
+        "enrollment_id": {
+          "$oid": "738526bceee825d431ac9e6b"
+        }
+      },
+      {
+        "student_no": "S001",
+        "student_id": {
+          "$oid": "f6f550b731c20f5c0bafb0d0"
+        },
+        "course": "C10",
+        "course_id": {
+          "$oid": "b026623f8580aaacef32da7a"
+        },
+        "offering_id": {
+          "$oid": "291bed6e43ce1c59af020695"
+        },
+        "enrollment_id": {
+          "$oid": "d68faae00164a46571752abb"
+        }
+      },
+      {
+        "student_no": "S001",
+        "student_id": {
+          "$oid": "f6f550b731c20f5c0bafb0d0"
+        },
+        "course": "C03",
+        "course_id": {
+          "$oid": "171ad5ec27a8160ed3798256"
+        },
+        "offering_id": {
+          "$oid": "a0584bf21a3e112bed6c8b4c"
+        },
+        "enrollment_id": {
+          "$oid": "e1c417a54af0d4a686d82593"
+        }
+      },
+      {
+        "student_no": "S001",
+        "student_id": {
+          "$oid": "f6f550b731c20f5c0bafb0d0"
+        },
+        "course": "C04",
+        "course_id": {
+          "$oid": "7cf1a5935fb776b00eda1cbb"
+        },
+        "offering_id": {
+          "$oid": "0120d527c4844dd774d01c80"
+        },
+        "enrollment_id": {
+          "$oid": "e340f06b72f61f80a9729eab"
+        }
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "title": "Нет долгов",
+    "student_no": "S001",
+    "student_id": {
+      "$oid": "f6f550b731c20f5c0bafb0d0"
+    },
+    "course": "C01",
+    "course_id": {
+      "$oid": "3c4233abca14e1eb6ce2a8a0"
+    },
+    "offering_id": {
+      "$oid": "87d128976aefc06970e12b01"
+    },
+    "enrollment_id": {
+      "$oid": "2cc55e92e8590e2538b27212"
+    },
+    "average": 5,
+    "debts": 0,
+    "credits": 31,
+    "mode": 29,
+    "metrics": [
+      {
+        "K": 40,
+        "num": 1160,
+        "den": 31,
+        "start": 40,
+        "end": 40
+      },
+      {
+        "K": 152,
+        "num": 4408,
+        "den": 31,
+        "start": 35,
+        "end": 35
+      }
+    ],
+    "rows": [
+      {
+        "student_no": "S001",
+        "student_id": {
+          "$oid": "f6f550b731c20f5c0bafb0d0"
+        },
+        "course": "C01",
+        "course_id": {
+          "$oid": "3c4233abca14e1eb6ce2a8a0"
+        },
+        "offering_id": {
+          "$oid": "87d128976aefc06970e12b01"
+        },
+        "enrollment_id": {
+          "$oid": "2cc55e92e8590e2538b27212"
+        }
+      },
+      {
+        "student_no": "S001",
+        "student_id": {
+          "$oid": "f6f550b731c20f5c0bafb0d0"
+        },
+        "course": "C02",
+        "course_id": {
+          "$oid": "ad48ee9a59aac8d25c9cdf8b"
+        },
+        "offering_id": {
+          "$oid": "0744e94326731d440cfe35af"
+        },
+        "enrollment_id": {
+          "$oid": "70078fb0260dbd210efb1b98"
+        }
+      },
+      {
+        "student_no": "S001",
+        "student_id": {
+          "$oid": "f6f550b731c20f5c0bafb0d0"
+        },
+        "course": "C05",
+        "course_id": {
+          "$oid": "b476fd3eea52520ba4568fb4"
+        },
+        "offering_id": {
+          "$oid": "99849dd9d6e4d0843a91afc0"
+        },
+        "enrollment_id": {
+          "$oid": "738526bceee825d431ac9e6b"
+        }
+      },
+      {
+        "student_no": "S001",
+        "student_id": {
+          "$oid": "f6f550b731c20f5c0bafb0d0"
+        },
+        "course": "C10",
+        "course_id": {
+          "$oid": "b026623f8580aaacef32da7a"
+        },
+        "offering_id": {
+          "$oid": "291bed6e43ce1c59af020695"
+        },
+        "enrollment_id": {
+          "$oid": "d68faae00164a46571752abb"
+        }
+      },
+      {
+        "student_no": "S001",
+        "student_id": {
+          "$oid": "f6f550b731c20f5c0bafb0d0"
+        },
+        "course": "C03",
+        "course_id": {
+          "$oid": "171ad5ec27a8160ed3798256"
+        },
+        "offering_id": {
+          "$oid": "a0584bf21a3e112bed6c8b4c"
+        },
+        "enrollment_id": {
+          "$oid": "e1c417a54af0d4a686d82593"
+        }
+      },
+      {
+        "student_no": "S001",
+        "student_id": {
+          "$oid": "f6f550b731c20f5c0bafb0d0"
+        },
+        "course": "C04",
+        "course_id": {
+          "$oid": "7cf1a5935fb776b00eda1cbb"
+        },
+        "offering_id": {
+          "$oid": "0120d527c4844dd774d01c80"
+        },
+        "enrollment_id": {
+          "$oid": "e340f06b72f61f80a9729eab"
+        }
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "title": "Один долг",
+    "student_no": "S009",
+    "student_id": {
+      "$oid": "c87de82d051723feddf8343b"
+    },
+    "course": "C01",
+    "course_id": {
+      "$oid": "3c4233abca14e1eb6ce2a8a0"
+    },
+    "offering_id": {
+      "$oid": "87d128976aefc06970e12b01"
+    },
+    "enrollment_id": {
+      "$oid": "c730b9f656ca427cb1add139"
+    },
+    "average": 4.8,
+    "debts": 1,
+    "credits": 29,
+    "mode": 29,
+    "metrics": [
+      {
+        "K": 72,
+        "num": 2088,
+        "den": 29,
+        "start": 36,
+        "end": 36
+      },
+      {
+        "K": 127,
+        "num": 3683,
+        "den": 29,
+        "start": 39,
+        "end": 39
+      }
+    ],
+    "rows": [
+      {
+        "student_no": "S009",
+        "student_id": {
+          "$oid": "c87de82d051723feddf8343b"
+        },
+        "course": "C09",
+        "course_id": {
+          "$oid": "a2e48a3f829ade94c35b7d30"
+        },
+        "offering_id": {
+          "$oid": "6b9bd41b98004eecbdd5d000"
+        },
+        "enrollment_id": {
+          "$oid": "4ecf2991adc0eeaaa5801392"
+        }
+      },
+      {
+        "student_no": "S009",
+        "student_id": {
+          "$oid": "c87de82d051723feddf8343b"
+        },
+        "course": "C03",
+        "course_id": {
+          "$oid": "171ad5ec27a8160ed3798256"
+        },
+        "offering_id": {
+          "$oid": "a0584bf21a3e112bed6c8b4c"
+        },
+        "enrollment_id": {
+          "$oid": "5ca1061d858e411953b0c3e0"
+        }
+      },
+      {
+        "student_no": "S009",
+        "student_id": {
+          "$oid": "c87de82d051723feddf8343b"
+        },
+        "course": "C01",
+        "course_id": {
+          "$oid": "3c4233abca14e1eb6ce2a8a0"
+        },
+        "offering_id": {
+          "$oid": "87d128976aefc06970e12b01"
+        },
+        "enrollment_id": {
+          "$oid": "c730b9f656ca427cb1add139"
+        }
+      },
+      {
+        "student_no": "S009",
+        "student_id": {
+          "$oid": "c87de82d051723feddf8343b"
+        },
+        "course": "C05",
+        "course_id": {
+          "$oid": "b476fd3eea52520ba4568fb4"
+        },
+        "offering_id": {
+          "$oid": "99849dd9d6e4d0843a91afc0"
+        },
+        "enrollment_id": {
+          "$oid": "c9bbfd4707aa3061340dc308"
+        }
+      },
+      {
+        "student_no": "S009",
+        "student_id": {
+          "$oid": "c87de82d051723feddf8343b"
+        },
+        "course": "C02",
+        "course_id": {
+          "$oid": "ad48ee9a59aac8d25c9cdf8b"
+        },
+        "offering_id": {
+          "$oid": "0744e94326731d440cfe35af"
+        },
+        "enrollment_id": {
+          "$oid": "d0d5322a0ffda4d308f6c487"
+        }
+      },
+      {
+        "student_no": "S009",
+        "student_id": {
+          "$oid": "c87de82d051723feddf8343b"
+        },
+        "course": "C04",
+        "course_id": {
+          "$oid": "7cf1a5935fb776b00eda1cbb"
+        },
+        "offering_id": {
+          "$oid": "0120d527c4844dd774d01c80"
+        },
+        "enrollment_id": {
+          "$oid": "fc2cdc848ff72516a570a3cb"
+        }
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "title": "Несколько долгов",
+    "student_no": "S003",
+    "student_id": {
+      "$oid": "395a869a9598d8afaf9324cc"
+    },
+    "course": "C01",
+    "course_id": {
+      "$oid": "3c4233abca14e1eb6ce2a8a0"
+    },
+    "offering_id": {
+      "$oid": "87d128976aefc06970e12b01"
+    },
+    "enrollment_id": {
+      "$oid": "5a239e1cef4e7a79f9656018"
+    },
+    "average": 5.666666666666667,
+    "debts": 2,
+    "credits": 31,
+    "mode": 29,
+    "metrics": [
+      {
+        "K": 154,
+        "num": 4466,
+        "den": 31,
+        "start": 31,
+        "end": 31
+      },
+      {
+        "K": 154,
+        "num": 4466,
+        "den": 31,
+        "start": 33,
+        "end": 33
+      }
+    ],
+    "rows": [
+      {
+        "student_no": "S003",
+        "student_id": {
+          "$oid": "395a869a9598d8afaf9324cc"
+        },
+        "course": "C05",
+        "course_id": {
+          "$oid": "b476fd3eea52520ba4568fb4"
+        },
+        "offering_id": {
+          "$oid": "99849dd9d6e4d0843a91afc0"
+        },
+        "enrollment_id": {
+          "$oid": "58a0b12a1bf07cd3245f9aae"
+        }
+      },
+      {
+        "student_no": "S003",
+        "student_id": {
+          "$oid": "395a869a9598d8afaf9324cc"
+        },
+        "course": "C01",
+        "course_id": {
+          "$oid": "3c4233abca14e1eb6ce2a8a0"
+        },
+        "offering_id": {
+          "$oid": "87d128976aefc06970e12b01"
+        },
+        "enrollment_id": {
+          "$oid": "5a239e1cef4e7a79f9656018"
+        }
+      },
+      {
+        "student_no": "S003",
+        "student_id": {
+          "$oid": "395a869a9598d8afaf9324cc"
+        },
+        "course": "C10",
+        "course_id": {
+          "$oid": "b026623f8580aaacef32da7a"
+        },
+        "offering_id": {
+          "$oid": "291bed6e43ce1c59af020695"
+        },
+        "enrollment_id": {
+          "$oid": "7009ccdc35e0023993e59b3a"
+        }
+      },
+      {
+        "student_no": "S003",
+        "student_id": {
+          "$oid": "395a869a9598d8afaf9324cc"
+        },
+        "course": "C04",
+        "course_id": {
+          "$oid": "7cf1a5935fb776b00eda1cbb"
+        },
+        "offering_id": {
+          "$oid": "0120d527c4844dd774d01c80"
+        },
+        "enrollment_id": {
+          "$oid": "b9784b6266a95753620b5169"
+        }
+      },
+      {
+        "student_no": "S003",
+        "student_id": {
+          "$oid": "395a869a9598d8afaf9324cc"
+        },
+        "course": "C02",
+        "course_id": {
+          "$oid": "ad48ee9a59aac8d25c9cdf8b"
+        },
+        "offering_id": {
+          "$oid": "0744e94326731d440cfe35af"
+        },
+        "enrollment_id": {
+          "$oid": "e668f16ea58fd5bf95317c13"
+        }
+      },
+      {
+        "student_no": "S003",
+        "student_id": {
+          "$oid": "395a869a9598d8afaf9324cc"
+        },
+        "course": "C03",
+        "course_id": {
+          "$oid": "171ad5ec27a8160ed3798256"
+        },
+        "offering_id": {
+          "$oid": "a0584bf21a3e112bed6c8b4c"
+        },
+        "enrollment_id": {
+          "$oid": "ecef5739489f8776e79595ef"
+        }
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "title": "Успех с первой попытки",
+    "student_no": "S072",
+    "student_id": {
+      "$oid": "fba449b46e3482604f044de7"
+    },
+    "course": "C03",
+    "course_id": {
+      "$oid": "171ad5ec27a8160ed3798256"
+    },
+    "offering_id": {
+      "$oid": "d1df067d4e8845dfbfc4c7e1"
+    },
+    "enrollment_id": {
+      "$oid": "00504e8568df11d6383fcb39"
+    }
+  },
+  {
+    "n": 7,
+    "title": "Успех со второй попытки",
+    "student_no": "S105",
+    "student_id": {
+      "$oid": "7ae8f8d584dc17cce6a3e997"
+    },
+    "course": "C07",
+    "course_id": {
+      "$oid": "e0cad7d60e2dd12ac7935847"
+    },
+    "offering_id": {
+      "$oid": "1fa3e4610cf7af770ce935f0"
+    },
+    "enrollment_id": {
+      "$oid": "1204b51b7a5359c2a185f474"
+    }
+  },
+  {
+    "n": 8,
+    "title": "Обе попытки неуспешны",
+    "student_no": "S072",
+    "student_id": {
+      "$oid": "fba449b46e3482604f044de7"
+    },
+    "course": "C13",
+    "course_id": {
+      "$oid": "1874178a45b8f249946bd582"
+    },
+    "offering_id": {
+      "$oid": "7e3e90ae39beea72ad83f991"
+    },
+    "enrollment_id": {
+      "$oid": "1359941ce1ecb523d4038c56"
+    }
+  },
+  {
+    "n": 9,
+    "title": "Правка до утверждения",
+    "student_no": "S110",
+    "student_id": {
+      "$oid": "665098f22c682e12f3354478"
+    },
+    "course": "C03",
+    "course_id": {
+      "$oid": "171ad5ec27a8160ed3798256"
+    },
+    "offering_id": {
+      "$oid": "20a5cbf92f8b983d0573c0a3"
+    },
+    "enrollment_id": {
+      "$oid": "177117ab645c0bce05cdb167"
+    }
+  },
+  {
+    "n": 10,
+    "title": "Правка с разрешением",
+    "student_no": "S081",
+    "student_id": {
+      "$oid": "b49e2ad080d05a06f44b1f42"
+    },
+    "course": "C15",
+    "course_id": {
+      "$oid": "5b37c441d84b3323d430f682"
+    },
+    "offering_id": {
+      "$oid": "c43e2c06807a29139434a6f0"
+    },
+    "enrollment_id": {
+      "$oid": "0f14bd0edba1669df9b2c3c9"
+    }
+  },
+  {
+    "n": 11,
+    "title": "Блокировка",
+    "student_no": "S072",
+    "student_id": {
+      "$oid": "fba449b46e3482604f044de7"
+    },
+    "course": "C03",
+    "course_id": {
+      "$oid": "171ad5ec27a8160ed3798256"
+    },
+    "offering_id": {
+      "$oid": "d1df067d4e8845dfbfc4c7e1"
+    },
+    "enrollment_id": {
+      "$oid": "00504e8568df11d6383fcb39"
+    }
+  },
+  {
+    "n": 12,
+    "title": "Долг при пройденном минимуме",
+    "student_no": "S011",
+    "student_id": {
+      "$oid": "595af758f2bd35d3377c429c"
+    },
+    "course": "C05",
+    "course_id": {
+      "$oid": "b476fd3eea52520ba4568fb4"
+    },
+    "offering_id": {
+      "$oid": "99849dd9d6e4d0843a91afc0"
+    },
+    "enrollment_id": {
+      "$oid": "6ba213df43c48a5f6fa5689d"
+    }
+  },
+  {
+    "n": 13,
+    "title": "zero",
+    "student_no": "S004",
+    "student_id": {
+      "$oid": "b5fb702a22012fb4b2a46780"
+    },
+    "course": "C01",
+    "course_id": {
+      "$oid": "3c4233abca14e1eb6ce2a8a0"
+    },
+    "offering_id": {
+      "$oid": "87d128976aefc06970e12b01"
+    },
+    "enrollment_id": {
+      "$oid": "ae7a579621043c2d719ac0dc"
+    },
+    "control_id": {
+      "$oid": "517e10a287ca20949a551322"
+    }
+  },
+  {
+    "n": 14,
+    "title": "excused",
+    "student_no": "S019",
+    "student_id": {
+      "$oid": "158a688b0d96c2924ff34f25"
+    },
+    "course": "C08",
+    "course_id": {
+      "$oid": "0496591709ac1bc090e65259"
+    },
+    "offering_id": {
+      "$oid": "f60cad958a4a003b8fdfddd6"
+    },
+    "enrollment_id": {
+      "$oid": "16d49281f1a671dc6dd8f961"
+    },
+    "control_id": {
+      "$oid": "008b0d25c84ddf76688045bd"
+    }
+  },
+  {
+    "n": 15,
+    "title": "unexcused",
+    "student_no": "S011",
+    "student_id": {
+      "$oid": "595af758f2bd35d3377c429c"
+    },
+    "course": "C04",
+    "course_id": {
+      "$oid": "7cf1a5935fb776b00eda1cbb"
+    },
+    "offering_id": {
+      "$oid": "0120d527c4844dd774d01c80"
+    },
+    "enrollment_id": {
+      "$oid": "0ceec30eaacb677e89964163"
+    },
+    "control_id": {
+      "$oid": "9a79b90a4932ab686178dcb6"
+    }
+  },
+  {
+    "n": 16,
+    "title": "review",
+    "student_no": "S011",
+    "student_id": {
+      "$oid": "595af758f2bd35d3377c429c"
+    },
+    "course": "C19",
+    "course_id": {
+      "$oid": "b5dc9c2ef2a8bb1704fac51f"
+    },
+    "offering_id": {
+      "$oid": "dc67b97c83b5472ae79fdf32"
+    },
+    "enrollment_id": {
+      "$oid": "01d43761c5175b00dc828324"
+    },
+    "control_id": {
+      "$oid": "320f504555a5a2950e050662"
+    }
+  },
+  {
+    "n": 17,
+    "title": "planned",
+    "student_no": "S006",
+    "student_id": {
+      "$oid": "478afbd5cf8dd67865b2b377"
+    },
+    "course": "C12",
+    "course_id": {
+      "$oid": "8583f352f4a507444bcaf9cf"
+    },
+    "offering_id": {
+      "$oid": "23703942c5fcf78dd62a8f25"
+    },
+    "enrollment_id": {
+      "$oid": "00aa5af26a8cef81e55c42db"
+    },
+    "control_id": {
+      "$oid": "0a3c4ffd804fa663f9fe618c"
+    }
+  },
+  {
+    "n": 18,
+    "title": "Зачёт",
+    "student_no": "S010",
+    "student_id": {
+      "$oid": "f7aba228b7871b58ed0a4909"
+    },
+    "course": "C09",
+    "course_id": {
+      "$oid": "a2e48a3f829ade94c35b7d30"
+    },
+    "offering_id": {
+      "$oid": "6b9bd41b98004eecbdd5d000"
+    },
+    "enrollment_id": {
+      "$oid": "0738297d67b31624d121d1fc"
+    }
+  },
+  {
+    "n": 19,
+    "title": "Дифференцированный зачёт",
+    "student_no": "S047",
+    "student_id": {
+      "$oid": "894ced918817d0768041cb74"
+    },
+    "course": "C14",
+    "course_id": {
+      "$oid": "0d21dd92a9a264b1adaca14d"
+    },
+    "offering_id": {
+      "$oid": "23b416d4b6389ad7aea34729"
+    },
+    "enrollment_id": {
+      "$oid": "0227509633247d9b63d098a6"
+    }
+  },
+  {
+    "n": 20,
+    "title": "Два модуля",
+    "student_no": "S112",
+    "student_id": {
+      "$oid": "6ebf8a0c542534b849c11819"
+    },
+    "course": "C15",
+    "course_id": {
+      "$oid": "5b37c441d84b3323d430f682"
+    },
+    "offering_id": {
+      "$oid": "c43e2c06807a29139434a6f0"
+    },
+    "enrollment_id": {
+      "$oid": "00abbb4fae8b59662775676d"
+    }
+  },
+  {
+    "n": 21,
+    "title": "Совпали нормированные КРО",
+    "student_no": "S021",
+    "student_id": {
+      "$oid": "deb9a8bbc16d65dcdcf1513c"
+    },
+    "course": "C04",
+    "course_id": {
+      "$oid": "7cf1a5935fb776b00eda1cbb"
+    },
+    "offering_id": {
+      "$oid": "0120d527c4844dd774d01c80"
+    },
+    "enrollment_id": {
+      "$oid": "338665785b40cec050ebb30a"
+    },
+    "average": 7,
+    "debts": 0,
+    "credits": 31,
+    "mode": 29,
+    "metrics": [
+      {
+        "K": 217,
+        "num": 6293,
+        "den": 31,
+        "start": 18,
+        "end": 19
+      },
+      {
+        "K": 217,
+        "num": 6293,
+        "den": 31,
+        "start": 19,
+        "end": 20
+      }
+    ],
+    "rows": [
+      {
+        "student_no": "S021",
+        "student_id": {
+          "$oid": "deb9a8bbc16d65dcdcf1513c"
+        },
+        "course": "C04",
+        "course_id": {
+          "$oid": "7cf1a5935fb776b00eda1cbb"
+        },
+        "offering_id": {
+          "$oid": "0120d527c4844dd774d01c80"
+        },
+        "enrollment_id": {
+          "$oid": "338665785b40cec050ebb30a"
+        }
+      },
+      {
+        "student_no": "S021",
+        "student_id": {
+          "$oid": "deb9a8bbc16d65dcdcf1513c"
+        },
+        "course": "C01",
+        "course_id": {
+          "$oid": "3c4233abca14e1eb6ce2a8a0"
+        },
+        "offering_id": {
+          "$oid": "87d128976aefc06970e12b01"
+        },
+        "enrollment_id": {
+          "$oid": "49b9b4b22c9c3ac338252dbb"
+        }
+      },
+      {
+        "student_no": "S021",
+        "student_id": {
+          "$oid": "deb9a8bbc16d65dcdcf1513c"
+        },
+        "course": "C10",
+        "course_id": {
+          "$oid": "b026623f8580aaacef32da7a"
+        },
+        "offering_id": {
+          "$oid": "291bed6e43ce1c59af020695"
+        },
+        "enrollment_id": {
+          "$oid": "5013b928ccff02cf2d7cdbee"
+        }
+      },
+      {
+        "student_no": "S021",
+        "student_id": {
+          "$oid": "deb9a8bbc16d65dcdcf1513c"
+        },
+        "course": "C02",
+        "course_id": {
+          "$oid": "ad48ee9a59aac8d25c9cdf8b"
+        },
+        "offering_id": {
+          "$oid": "0744e94326731d440cfe35af"
+        },
+        "enrollment_id": {
+          "$oid": "50499c5f062473759ec3a575"
+        }
+      },
+      {
+        "student_no": "S021",
+        "student_id": {
+          "$oid": "deb9a8bbc16d65dcdcf1513c"
+        },
+        "course": "C03",
+        "course_id": {
+          "$oid": "171ad5ec27a8160ed3798256"
+        },
+        "offering_id": {
+          "$oid": "a0584bf21a3e112bed6c8b4c"
+        },
+        "enrollment_id": {
+          "$oid": "5ca644ffbbf8c6c69299bd94"
+        }
+      },
+      {
+        "student_no": "S021",
+        "student_id": {
+          "$oid": "deb9a8bbc16d65dcdcf1513c"
+        },
+        "course": "C05",
+        "course_id": {
+          "$oid": "b476fd3eea52520ba4568fb4"
+        },
+        "offering_id": {
+          "$oid": "99849dd9d6e4d0843a91afc0"
+        },
+        "enrollment_id": {
+          "$oid": "d511bf732b2c09bff22ec9f3"
+        }
+      }
+    ],
+    "peer": "S033",
+    "peer_rows": [
+      {
+        "student_no": "S033",
+        "student_id": {
+          "$oid": "59d5d17cdcc94ae33ad09109"
+        },
+        "course": "C09",
+        "course_id": {
+          "$oid": "a2e48a3f829ade94c35b7d30"
+        },
+        "offering_id": {
+          "$oid": "6b9bd41b98004eecbdd5d000"
+        },
+        "enrollment_id": {
+          "$oid": "2861f68a0a2fc10e31dcbd3c"
+        }
+      },
+      {
+        "student_no": "S033",
+        "student_id": {
+          "$oid": "59d5d17cdcc94ae33ad09109"
+        },
+        "course": "C04",
+        "course_id": {
+          "$oid": "7cf1a5935fb776b00eda1cbb"
+        },
+        "offering_id": {
+          "$oid": "0120d527c4844dd774d01c80"
+        },
+        "enrollment_id": {
+          "$oid": "2eed279b9b09e5ffad52215a"
+        }
+      },
+      {
+        "student_no": "S033",
+        "student_id": {
+          "$oid": "59d5d17cdcc94ae33ad09109"
+        },
+        "course": "C01",
+        "course_id": {
+          "$oid": "3c4233abca14e1eb6ce2a8a0"
+        },
+        "offering_id": {
+          "$oid": "87d128976aefc06970e12b01"
+        },
+        "enrollment_id": {
+          "$oid": "67b2e0eeda00f5a2adc64f03"
+        }
+      },
+      {
+        "student_no": "S033",
+        "student_id": {
+          "$oid": "59d5d17cdcc94ae33ad09109"
+        },
+        "course": "C03",
+        "course_id": {
+          "$oid": "171ad5ec27a8160ed3798256"
+        },
+        "offering_id": {
+          "$oid": "a0584bf21a3e112bed6c8b4c"
+        },
+        "enrollment_id": {
+          "$oid": "bc10fdbc279a4dc88db4e3ba"
+        }
+      },
+      {
+        "student_no": "S033",
+        "student_id": {
+          "$oid": "59d5d17cdcc94ae33ad09109"
+        },
+        "course": "C05",
+        "course_id": {
+          "$oid": "b476fd3eea52520ba4568fb4"
+        },
+        "offering_id": {
+          "$oid": "99849dd9d6e4d0843a91afc0"
+        },
+        "enrollment_id": {
+          "$oid": "c493bf1f611f888c0d44333f"
+        }
+      },
+      {
+        "student_no": "S033",
+        "student_id": {
+          "$oid": "59d5d17cdcc94ae33ad09109"
+        },
+        "course": "C02",
+        "course_id": {
+          "$oid": "ad48ee9a59aac8d25c9cdf8b"
+        },
+        "offering_id": {
+          "$oid": "0744e94326731d440cfe35af"
+        },
+        "enrollment_id": {
+          "$oid": "d6d8d3862e06783f36aca1c3"
+        }
+      }
+    ],
+    "peer_metrics": [
+      {
+        "K": 203,
+        "num": 5887,
+        "den": 29,
+        "start": 18,
+        "end": 19
+      },
+      {
+        "K": 203,
+        "num": 5887,
+        "den": 29,
+        "start": 19,
+        "end": 20
+      }
+    ]
+  },
+  {
+    "n": 22,
+    "title": "Повышенная нагрузка",
+    "student_no": "S001",
+    "student_id": {
+      "$oid": "f6f550b731c20f5c0bafb0d0"
+    },
+    "course": "C01",
+    "course_id": {
+      "$oid": "3c4233abca14e1eb6ce2a8a0"
+    },
+    "offering_id": {
+      "$oid": "87d128976aefc06970e12b01"
+    },
+    "enrollment_id": {
+      "$oid": "2cc55e92e8590e2538b27212"
+    },
+    "average": 5,
+    "debts": 0,
+    "credits": 31,
+    "mode": 29,
+    "metrics": [
+      {
+        "K": 40,
+        "num": 1160,
+        "den": 31,
+        "start": 40,
+        "end": 40
+      },
+      {
+        "K": 152,
+        "num": 4408,
+        "den": 31,
+        "start": 35,
+        "end": 35
+      }
+    ],
+    "rows": [
+      {
+        "student_no": "S001",
+        "student_id": {
+          "$oid": "f6f550b731c20f5c0bafb0d0"
+        },
+        "course": "C01",
+        "course_id": {
+          "$oid": "3c4233abca14e1eb6ce2a8a0"
+        },
+        "offering_id": {
+          "$oid": "87d128976aefc06970e12b01"
+        },
+        "enrollment_id": {
+          "$oid": "2cc55e92e8590e2538b27212"
+        }
+      },
+      {
+        "student_no": "S001",
+        "student_id": {
+          "$oid": "f6f550b731c20f5c0bafb0d0"
+        },
+        "course": "C02",
+        "course_id": {
+          "$oid": "ad48ee9a59aac8d25c9cdf8b"
+        },
+        "offering_id": {
+          "$oid": "0744e94326731d440cfe35af"
+        },
+        "enrollment_id": {
+          "$oid": "70078fb0260dbd210efb1b98"
+        }
+      },
+      {
+        "student_no": "S001",
+        "student_id": {
+          "$oid": "f6f550b731c20f5c0bafb0d0"
+        },
+        "course": "C05",
+        "course_id": {
+          "$oid": "b476fd3eea52520ba4568fb4"
+        },
+        "offering_id": {
+          "$oid": "99849dd9d6e4d0843a91afc0"
+        },
+        "enrollment_id": {
+          "$oid": "738526bceee825d431ac9e6b"
+        }
+      },
+      {
+        "student_no": "S001",
+        "student_id": {
+          "$oid": "f6f550b731c20f5c0bafb0d0"
+        },
+        "course": "C10",
+        "course_id": {
+          "$oid": "b026623f8580aaacef32da7a"
+        },
+        "offering_id": {
+          "$oid": "291bed6e43ce1c59af020695"
+        },
+        "enrollment_id": {
+          "$oid": "d68faae00164a46571752abb"
+        }
+      },
+      {
+        "student_no": "S001",
+        "student_id": {
+          "$oid": "f6f550b731c20f5c0bafb0d0"
+        },
+        "course": "C03",
+        "course_id": {
+          "$oid": "171ad5ec27a8160ed3798256"
+        },
+        "offering_id": {
+          "$oid": "a0584bf21a3e112bed6c8b4c"
+        },
+        "enrollment_id": {
+          "$oid": "e1c417a54af0d4a686d82593"
+        }
+      },
+      {
+        "student_no": "S001",
+        "student_id": {
+          "$oid": "f6f550b731c20f5c0bafb0d0"
+        },
+        "course": "C04",
+        "course_id": {
+          "$oid": "7cf1a5935fb776b00eda1cbb"
+        },
+        "offering_id": {
+          "$oid": "0120d527c4844dd774d01c80"
+        },
+        "enrollment_id": {
+          "$oid": "e340f06b72f61f80a9729eab"
+        }
+      }
+    ]
+  },
+  {
+    "n": 23,
+    "title": "Смена места после пересдачи",
+    "student_no": "S001",
+    "student_id": {
+      "$oid": "f6f550b731c20f5c0bafb0d0"
+    },
+    "course": "C01",
+    "course_id": {
+      "$oid": "3c4233abca14e1eb6ce2a8a0"
+    },
+    "offering_id": {
+      "$oid": "87d128976aefc06970e12b01"
+    },
+    "enrollment_id": {
+      "$oid": "2cc55e92e8590e2538b27212"
+    },
+    "average": 5,
+    "debts": 0,
+    "credits": 31,
+    "mode": 29,
+    "metrics": [
+      {
+        "K": 40,
+        "num": 1160,
+        "den": 31,
+        "start": 40,
+        "end": 40
+      },
+      {
+        "K": 152,
+        "num": 4408,
+        "den": 31,
+        "start": 35,
+        "end": 35
+      }
+    ],
+    "rows": [
+      {
+        "student_no": "S001",
+        "student_id": {
+          "$oid": "f6f550b731c20f5c0bafb0d0"
+        },
+        "course": "C01",
+        "course_id": {
+          "$oid": "3c4233abca14e1eb6ce2a8a0"
+        },
+        "offering_id": {
+          "$oid": "87d128976aefc06970e12b01"
+        },
+        "enrollment_id": {
+          "$oid": "2cc55e92e8590e2538b27212"
+        }
+      },
+      {
+        "student_no": "S001",
+        "student_id": {
+          "$oid": "f6f550b731c20f5c0bafb0d0"
+        },
+        "course": "C02",
+        "course_id": {
+          "$oid": "ad48ee9a59aac8d25c9cdf8b"
+        },
+        "offering_id": {
+          "$oid": "0744e94326731d440cfe35af"
+        },
+        "enrollment_id": {
+          "$oid": "70078fb0260dbd210efb1b98"
+        }
+      },
+      {
+        "student_no": "S001",
+        "student_id": {
+          "$oid": "f6f550b731c20f5c0bafb0d0"
+        },
+        "course": "C05",
+        "course_id": {
+          "$oid": "b476fd3eea52520ba4568fb4"
+        },
+        "offering_id": {
+          "$oid": "99849dd9d6e4d0843a91afc0"
+        },
+        "enrollment_id": {
+          "$oid": "738526bceee825d431ac9e6b"
+        }
+      },
+      {
+        "student_no": "S001",
+        "student_id": {
+          "$oid": "f6f550b731c20f5c0bafb0d0"
+        },
+        "course": "C10",
+        "course_id": {
+          "$oid": "b026623f8580aaacef32da7a"
+        },
+        "offering_id": {
+          "$oid": "291bed6e43ce1c59af020695"
+        },
+        "enrollment_id": {
+          "$oid": "d68faae00164a46571752abb"
+        }
+      },
+      {
+        "student_no": "S001",
+        "student_id": {
+          "$oid": "f6f550b731c20f5c0bafb0d0"
+        },
+        "course": "C03",
+        "course_id": {
+          "$oid": "171ad5ec27a8160ed3798256"
+        },
+        "offering_id": {
+          "$oid": "a0584bf21a3e112bed6c8b4c"
+        },
+        "enrollment_id": {
+          "$oid": "e1c417a54af0d4a686d82593"
+        }
+      },
+      {
+        "student_no": "S001",
+        "student_id": {
+          "$oid": "f6f550b731c20f5c0bafb0d0"
+        },
+        "course": "C04",
+        "course_id": {
+          "$oid": "7cf1a5935fb776b00eda1cbb"
+        },
+        "offering_id": {
+          "$oid": "0120d527c4844dd774d01c80"
+        },
+        "enrollment_id": {
+          "$oid": "e340f06b72f61f80a9729eab"
+        }
+      }
+    ]
+  },
+  {
+    "n": 24,
+    "title": "Спрос на элективы",
+    "student_no": "S010",
+    "student_id": {
+      "$oid": "f7aba228b7871b58ed0a4909"
+    },
+    "course": "C09",
+    "course_id": {
+      "$oid": "a2e48a3f829ade94c35b7d30"
+    },
+    "offering_id": {
+      "$oid": "6b9bd41b98004eecbdd5d000"
+    },
+    "enrollment_id": {
+      "$oid": "0738297d67b31624d121d1fc"
+    },
+    "other": {
+      "student_no": "S020",
+      "student_id": {
+        "$oid": "3885d9b1bfa09e5a8e2ade90"
+      },
+      "course": "C10",
+      "course_id": {
+        "$oid": "b026623f8580aaacef32da7a"
+      },
+      "offering_id": {
+        "$oid": "291bed6e43ce1c59af020695"
+      },
+      "enrollment_id": {
+        "$oid": "13f7f8cd3c75b17fe240595f"
+      }
+    },
+    "choices": {
+      "DE_C12": 23,
+      "SE_C12": 20,
+      "SE_C11": 20,
+      "DS_C12": 28,
+      "DE_C09": 23,
+      "SE_C10": 13,
+      "DE_C11": 17,
+      "DS_C11": 12,
+      "DE_C10": 17,
+      "SE_C09": 27,
+      "DS_C09": 30,
+      "DS_C10": 10
+    }
+  }
+]

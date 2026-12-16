@@ -1,0 +1,1466 @@
+{
+  "students": [
+    {
+      "id": {
+        "$oid": "f6f550b731c20f5c0bafb0d0"
+      },
+      "student_no": "S001",
+      "full_name": "Юдин Павел Алексеевич",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "43b95f166bd042ca643bfb97"
+      },
+      "student_no": "S002",
+      "full_name": "Журавлёв Александр Андреевич",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "395a869a9598d8afaf9324cc"
+      },
+      "student_no": "S003",
+      "full_name": "Волкова Ульяна Андреевна",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "b5fb702a22012fb4b2a46780"
+      },
+      "student_no": "S004",
+      "full_name": "Ларионова Ирина Романовна",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "36f4dedb077d188f1b53527e"
+      },
+      "student_no": "S005",
+      "full_name": "Сулейманова Лилия Маратовна",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "478afbd5cf8dd67865b2b377"
+      },
+      "student_no": "S006",
+      "full_name": "Кобахидзе Гиорги",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "1dbb84ee35d68ae4af495a32"
+      },
+      "student_no": "S007",
+      "full_name": "Князев Егор Андреевич",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "ca9cac012ff65dd41eceef0b"
+      },
+      "student_no": "S008",
+      "full_name": "Федосеева Софья Дмитриевна",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "c87de82d051723feddf8343b"
+      },
+      "student_no": "S009",
+      "full_name": "Осипова Мария Владимировна",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "f7aba228b7871b58ed0a4909"
+      },
+      "student_no": "S010",
+      "full_name": "Суханов Артём Ильич",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "595af758f2bd35d3377c429c"
+      },
+      "student_no": "S011",
+      "full_name": "Юсупов Айдар Рустемович",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-1",
+      "is_international": true
+    },
+    {
+      "id": {
+        "$oid": "38a6f61818864ce74e84f1d2"
+      },
+      "student_no": "S012",
+      "full_name": "Рзаев Эльдар",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "d6abe668badb6779d7295d78"
+      },
+      "student_no": "S013",
+      "full_name": "Белозёрова Елена Алексеевна",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-1",
+      "is_international": true
+    },
+    {
+      "id": {
+        "$oid": "d4ad7a56040659b757b9222d"
+      },
+      "student_no": "S014",
+      "full_name": "Устинова Ольга Константиновна",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-1",
+      "is_international": true
+    },
+    {
+      "id": {
+        "$oid": "5d937463e675e579f086ccdb"
+      },
+      "student_no": "S015",
+      "full_name": "Ермаков Денис Евгеньевич",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "953649fdb4f8191d56602bdc"
+      },
+      "student_no": "S016",
+      "full_name": "Фомина Виктория Алексеевна",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-1",
+      "is_international": true
+    },
+    {
+      "id": {
+        "$oid": "f3b558de5d0716b2571115ad"
+      },
+      "student_no": "S017",
+      "full_name": "Федосеев Николай Алексеевич",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "d05961aca1066629d0d9b741"
+      },
+      "student_no": "S018",
+      "full_name": "Куликов Даниил Константинович",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-1",
+      "is_international": true
+    },
+    {
+      "id": {
+        "$oid": "158a688b0d96c2924ff34f25"
+      },
+      "student_no": "S019",
+      "full_name": "Горшкова Алёна Евгеньевна",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "3885d9b1bfa09e5a8e2ade90"
+      },
+      "student_no": "S020",
+      "full_name": "Мельников Семён Ильич",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "deb9a8bbc16d65dcdcf1513c"
+      },
+      "student_no": "S021",
+      "full_name": "Ким Виктория Олеговна",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "857e1d00d5111899307be43a"
+      },
+      "student_no": "S022",
+      "full_name": "Горшков Антон Дмитриевич",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "5f1f28e650188d2ba709867e"
+      },
+      "student_no": "S023",
+      "full_name": "Игнатова Ульяна Дмитриевна",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "ae4b4fad85bb7e9ef9773b64"
+      },
+      "student_no": "S024",
+      "full_name": "Селиванова Вероника Андреевна",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "b376b2185ab74395ec334009"
+      },
+      "student_no": "S025",
+      "full_name": "Макаров Никита Евгеньевич",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "fbba60c021af3b382458ade6"
+      },
+      "student_no": "S026",
+      "full_name": "Голубева Дарья Олеговна",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "30b4521d7b71817e5183190f"
+      },
+      "student_no": "S027",
+      "full_name": "Ситников Григорий Ильич",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "a46ddc3c8b3b804935d8e1ce"
+      },
+      "student_no": "S028",
+      "full_name": "Дорофеев Денис Максимович",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "f04239b2989c13f1f89b52d9"
+      },
+      "student_no": "S029",
+      "full_name": "Крылова Дарья Владимировна",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "8588ec2ceec437040254bf6d"
+      },
+      "student_no": "S030",
+      "full_name": "Беридзе Тамар",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-2",
+      "is_international": true
+    },
+    {
+      "id": {
+        "$oid": "ffcde2f55f76c2dbf9cf22e8"
+      },
+      "student_no": "S031",
+      "full_name": "Руднев Константин Константинович",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "863d5e3bc7171a58ffed557a"
+      },
+      "student_no": "S032",
+      "full_name": "Керимова Лейла",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "59d5d17cdcc94ae33ad09109"
+      },
+      "student_no": "S033",
+      "full_name": "Сафонова Яна Аркадьевна",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "edd5160e68696a9838caedb9"
+      },
+      "student_no": "S034",
+      "full_name": "Королёва Алина Андреевна",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "ace658456af330b982351a0b"
+      },
+      "student_no": "S035",
+      "full_name": "Саркисян Ваган",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "30ea53248353523af2c9dabd"
+      },
+      "student_no": "S036",
+      "full_name": "Макарова Евгения Владимировна",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "b4d9bf9003626946c4558785"
+      },
+      "student_no": "S037",
+      "full_name": "Тихонов Дмитрий Романович",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "58041c49529bf11008731235"
+      },
+      "student_no": "S038",
+      "full_name": "Лыткина Полина Павловна",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "da2c7283298cf2b95f155dd9"
+      },
+      "student_no": "S039",
+      "full_name": "Хасанова Дина Азатовна",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "04d0a336ff9abfedff14c04a"
+      },
+      "student_no": "S040",
+      "full_name": "Ярова Ольга Евгеньевна",
+      "program": "Инженерия данных",
+      "code": "DE",
+      "group": "DE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "9c0183291e683b9cfa96207a"
+      },
+      "student_no": "S041",
+      "full_name": "Яров Илья Олегович",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "9ed4341176d374e63618ba5f"
+      },
+      "student_no": "S042",
+      "full_name": "Харитонова Екатерина Аркадьевна",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "77e81d423c828b07fe2f5a14"
+      },
+      "student_no": "S043",
+      "full_name": "Куликова Анастасия Максимовна",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "1a17883cfc83f1fca387d671"
+      },
+      "student_no": "S044",
+      "full_name": "Ситникова Екатерина Романовна",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "67b9f904d388d17103e165b6"
+      },
+      "student_no": "S045",
+      "full_name": "Панкратова Валерия Вадимовна",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "cf1e77da41a0b62fffffcbd0"
+      },
+      "student_no": "S046",
+      "full_name": "Зимин Роман Игоревич",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "894ced918817d0768041cb74"
+      },
+      "student_no": "S047",
+      "full_name": "Никифоров Даниил Дмитриевич",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "19e0d8f2c1880f38a99cd901"
+      },
+      "student_no": "S048",
+      "full_name": "Киселёва Василиса Константиновна",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "85ac9b997a226f65dccb6c9c"
+      },
+      "student_no": "S049",
+      "full_name": "Барсукова Светлана Аркадьевна",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-1",
+      "is_international": true
+    },
+    {
+      "id": {
+        "$oid": "064b19c5ae654dd2cf3fb303"
+      },
+      "student_no": "S050",
+      "full_name": "Сафонов Михаил Романович",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "5303298c66e132c204fa863a"
+      },
+      "student_no": "S051",
+      "full_name": "Зорина Ксения Евгеньевна",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "8101e1377fbd7f78e4ee6196"
+      },
+      "student_no": "S052",
+      "full_name": "Сазонов Константин Сергеевич",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "318963e0c8a3a0910db1b18b"
+      },
+      "student_no": "S053",
+      "full_name": "Дорофеева Александра Павловна",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "632a20b0b81b3f2ff4601a35"
+      },
+      "student_no": "S054",
+      "full_name": "Крылов Илья Максимович",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "b4b73ac199b4c93dcf23af76"
+      },
+      "student_no": "S055",
+      "full_name": "Верещагин Матвей Павлович",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "d36f1b00cf7a9bb85bf2498f"
+      },
+      "student_no": "S056",
+      "full_name": "Зорин Виктор Алексеевич",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "86b1c14191adea246ba3efe5"
+      },
+      "student_no": "S057",
+      "full_name": "Цветков Никита Вадимович",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-1",
+      "is_international": true
+    },
+    {
+      "id": {
+        "$oid": "cc37886ab69e7fc63813e8de"
+      },
+      "student_no": "S058",
+      "full_name": "Аветисян Нарине",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "b0b6395d3e6b976ef9e69aa3"
+      },
+      "student_no": "S059",
+      "full_name": "Ахметов Рамиль Рафаэлевич",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "9a0a8b7af580265f36867523"
+      },
+      "student_no": "S060",
+      "full_name": "Борисова Полина Константиновна",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "580b8dbfb8ca2ab35752d14c"
+      },
+      "student_no": "S061",
+      "full_name": "Захаров Степан Владимирович",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "7e4d089626a539750ddd50e0"
+      },
+      "student_no": "S062",
+      "full_name": "Прохорова Алина Алексеевна",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-2",
+      "is_international": true
+    },
+    {
+      "id": {
+        "$oid": "1d1c80a990b0624c8ce3caaa"
+      },
+      "student_no": "S063",
+      "full_name": "Королёв Егор Аркадьевич",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "72f993253458b5e841b826e3"
+      },
+      "student_no": "S064",
+      "full_name": "Демидова Анастасия Дмитриевна",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-2",
+      "is_international": true
+    },
+    {
+      "id": {
+        "$oid": "5911e493f4049ea0577c72b4"
+      },
+      "student_no": "S065",
+      "full_name": "Линь Цзяи",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "c21a77570a3d17af5abbdaba"
+      },
+      "student_no": "S066",
+      "full_name": "Юдина Надежда Максимовна",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "964c18bc2b4ce90fb3bb4071"
+      },
+      "student_no": "S067",
+      "full_name": "Кудрявцев Михаил Романович",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "941821569c6468f02bbf4061"
+      },
+      "student_no": "S068",
+      "full_name": "Кудрявцева Людмила Владимировна",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "1bab0c8c9674498ea2cf1c6a"
+      },
+      "student_no": "S069",
+      "full_name": "Воронцов Максим Вадимович",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "540c0b568a7c391cac4587b3"
+      },
+      "student_no": "S070",
+      "full_name": "Алиева Зарина Эльдаровна",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "cb9a2a6bdf7fe343fec6df9e"
+      },
+      "student_no": "S071",
+      "full_name": "Чжао Минсюань",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "fba449b46e3482604f044de7"
+      },
+      "student_no": "S072",
+      "full_name": "Верещагина Ирина Павловна",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "01b0e71aa6aeadd2a1a8673a"
+      },
+      "student_no": "S073",
+      "full_name": "Елизарова Варвара Сергеевна",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "39c2b9b4a7c87e315bfcf816"
+      },
+      "student_no": "S074",
+      "full_name": "Ильин Олег Владимирович",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "c5cfaad23687568e4d2c7e1e"
+      },
+      "student_no": "S075",
+      "full_name": "Третьяков Сергей Николаевич",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-2",
+      "is_international": true
+    },
+    {
+      "id": {
+        "$oid": "19eed9bbdde238c56e0e3566"
+      },
+      "student_no": "S076",
+      "full_name": "Князева Наталья Алексеевна",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "99e7f26fbb8ae48bab7fbad9"
+      },
+      "student_no": "S077",
+      "full_name": "Магомедов Руслан Шамилевич",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "7dfc1875f7daddde798835f7"
+      },
+      "student_no": "S078",
+      "full_name": "Зуев Павел Павлович",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "748d5ce811a5055b1ee8fe09"
+      },
+      "student_no": "S079",
+      "full_name": "Руднева Арина Максимовна",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "dadd80994404eb389243c2da"
+      },
+      "student_no": "S080",
+      "full_name": "Чэнь Юйхань",
+      "program": "Науки о данных (Data Science)",
+      "code": "DS",
+      "group": "DS-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "b49e2ad080d05a06f44b1f42"
+      },
+      "student_no": "S081",
+      "full_name": "Прохоров Андрей Аркадьевич",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "a7fef14cc1858cd5b16421d5"
+      },
+      "student_no": "S082",
+      "full_name": "Жданова Арина Николаевна",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "88e088ce9c78465229d53e73"
+      },
+      "student_no": "S083",
+      "full_name": "Логинов Кирилл Игоревич",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "916883be0eed7c3431e2e89c"
+      },
+      "student_no": "S084",
+      "full_name": "Сорокина Елизавета Николаевна",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "51db611c4a30e99fc789f53e"
+      },
+      "student_no": "S085",
+      "full_name": "Елизаров Владислав Сергеевич",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "ed32c4a69171d4b8ab8115a0"
+      },
+      "student_no": "S086",
+      "full_name": "Аверин Кирилл Вадимович",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-1",
+      "is_international": true
+    },
+    {
+      "id": {
+        "$oid": "2593249941efe3b9ff2f9adb"
+      },
+      "student_no": "S087",
+      "full_name": "Белозёров Григорий Ильич",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "dd46c49dbba3aae0342aa50f"
+      },
+      "student_no": "S088",
+      "full_name": "Воронцова Виктория Романовна",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "bf02808618004bd831f12caf"
+      },
+      "student_no": "S089",
+      "full_name": "Никифорова Софья Игоревна",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "d9d565a2ccd70995d7d217bd"
+      },
+      "student_no": "S090",
+      "full_name": "Голубев Антон Дмитриевич",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "77f9d0927258e51d2f73a3aa"
+      },
+      "student_no": "S091",
+      "full_name": "Сафина Амина Ринатовна",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "b47c9c5e4c5171b27bfad1f9"
+      },
+      "student_no": "S092",
+      "full_name": "Галимов Тимур Ильдарович",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "a963e2afb482b4d8779d7b75"
+      },
+      "student_no": "S093",
+      "full_name": "Наср Карим",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "8f0b9feccd7caf383c939e67"
+      },
+      "student_no": "S094",
+      "full_name": "Жданов Семён Владимирович",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "72156cc307e888c25fc5cc7e"
+      },
+      "student_no": "S095",
+      "full_name": "Матвеева Кира Аркадьевна",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "d82042db4c8333eda25d0223"
+      },
+      "student_no": "S096",
+      "full_name": "Панкратов Дмитрий Аркадьевич",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "7aa9f01aaf3c8543ac634a07"
+      },
+      "student_no": "S097",
+      "full_name": "Тарасов Лев Аркадьевич",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "41b658fb2e517fbcc238d3ad"
+      },
+      "student_no": "S098",
+      "full_name": "Фарид Юсеф",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "8093c64849f2f9f1106afe9a"
+      },
+      "student_no": "S099",
+      "full_name": "Фомин Роман Игоревич",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "4091932ea13540b36fdf8286"
+      },
+      "student_no": "S100",
+      "full_name": "Демидов Ярослав Павлович",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-1",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "e4db50d4318fdd364d236a45"
+      },
+      "student_no": "S101",
+      "full_name": "Третьякова Мария Андреевна",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "02cd2aa0483e8fe909a80a58"
+      },
+      "student_no": "S102",
+      "full_name": "Лобанова Марина Константиновна",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "5b24af4dfd90d7406b3d971b"
+      },
+      "student_no": "S103",
+      "full_name": "Мартынов Александр Сергеевич",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "355610946b56fab5d680fb16"
+      },
+      "student_no": "S104",
+      "full_name": "Гусева Варвара Дмитриевна",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "7ae8f8d584dc17cce6a3e997"
+      },
+      "student_no": "S105",
+      "full_name": "Нестеров Николай Андреевич",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "e9ff0170a755088a1d9e9fae"
+      },
+      "student_no": "S106",
+      "full_name": "Логинова Татьяна Николаевна",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "f8995f2cfeba9f8f0e2e0107"
+      },
+      "student_no": "S107",
+      "full_name": "Журавлёва Вероника Дмитриевна",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "849b15976fff7e962e2618c6"
+      },
+      "student_no": "S108",
+      "full_name": "Чистякова Валерия Вадимовна",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "09a4b6ba0416d31a326daaf3"
+      },
+      "student_no": "S109",
+      "full_name": "Осипов Вадим Андреевич",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "665098f22c682e12f3354478"
+      },
+      "student_no": "S110",
+      "full_name": "Матвеев Олег Аркадьевич",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "79446a5039fe7536b23e6824"
+      },
+      "student_no": "S111",
+      "full_name": "Киреев Иван Олегович",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "6ebf8a0c542534b849c11819"
+      },
+      "student_no": "S112",
+      "full_name": "Захарова Татьяна Алексеевна",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "1f81dce0e452b2f4cf947e65"
+      },
+      "student_no": "S113",
+      "full_name": "Барсуков Максим Николаевич",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "adb9c3e61a32ab1bf5f9be8b"
+      },
+      "student_no": "S114",
+      "full_name": "Мартынова Евгения Ильинична",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "1207733112bd3aa64fd702ee"
+      },
+      "student_no": "S115",
+      "full_name": "Лыткин Артём Дмитриевич",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "d2947da5a1c107357f4f08fb"
+      },
+      "student_no": "S116",
+      "full_name": "Баранова Яна Олеговна",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "a2d680e53505a7b6a90a4d1c"
+      },
+      "student_no": "S117",
+      "full_name": "Рябова Елизавета Максимовна",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "73cb37cc481517ff2c9b890f"
+      },
+      "student_no": "S118",
+      "full_name": "Волков Матвей Вадимович",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "be9f0ce7dd2dafc3c3fdacb1"
+      },
+      "student_no": "S119",
+      "full_name": "Киреева Ксения Игоревна",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-2",
+      "is_international": false
+    },
+    {
+      "id": {
+        "$oid": "7e296fba66fc4cab5d2e0814"
+      },
+      "student_no": "S120",
+      "full_name": "Борисов Алексей Николаевич",
+      "program": "Системная и программная инженерия",
+      "code": "SE",
+      "group": "SE-26-2",
+      "is_international": false
+    }
+  ],
+  "teachers": [
+    {
+      "id": {
+        "$oid": "5c31e2ea1b75316addf6380a"
+      },
+      "teacher_no": "T001",
+      "full_name": "Ильина Светлана Романовна"
+    },
+    {
+      "id": {
+        "$oid": "fa4222f1a7298375c587690b"
+      },
+      "teacher_no": "T002",
+      "full_name": "Игнатов Степан Дмитриевич"
+    },
+    {
+      "id": {
+        "$oid": "274942c0a3f003f20d2d39f4"
+      },
+      "teacher_no": "T003",
+      "full_name": "Сорокин Вадим Владимирович"
+    },
+    {
+      "id": {
+        "$oid": "d2f21a87ddaefdc91cc43c01"
+      },
+      "teacher_no": "T004",
+      "full_name": "Тарасова Марина Ильинична"
+    },
+    {
+      "id": {
+        "$oid": "69e3a05685e9ce1c4f9b29ef"
+      },
+      "teacher_no": "T005",
+      "full_name": "Котов Сергей Андреевич"
+    },
+    {
+      "id": {
+        "$oid": "a8bad305a00d12bb9e215428"
+      },
+      "teacher_no": "T006",
+      "full_name": "Мельникова Александра Аркадьевна"
+    },
+    {
+      "id": {
+        "$oid": "09bc14a82c286a674b433ea2"
+      },
+      "teacher_no": "T007",
+      "full_name": "Аверина Наталья Олеговна"
+    },
+    {
+      "id": {
+        "$oid": "ad9f39c2cbf2b1fac7f30f5e"
+      },
+      "teacher_no": "T008",
+      "full_name": "Шилов Алексей Олегович"
+    },
+    {
+      "id": {
+        "$oid": "2e896cb818bf68e2930a5f26"
+      },
+      "teacher_no": "T009",
+      "full_name": "Котова Надежда Павловна"
+    },
+    {
+      "id": {
+        "$oid": "937eb740c70b9aadd9916526"
+      },
+      "teacher_no": "T010",
+      "full_name": "Зуева Василиса Игоревна"
+    },
+    {
+      "id": {
+        "$oid": "8eceeb17e750ecf37aa7cdb9"
+      },
+      "teacher_no": "T011",
+      "full_name": "Лобанов Иван Евгеньевич"
+    },
+    {
+      "id": {
+        "$oid": "c2ef895fc078e98c1ca9362c"
+      },
+      "teacher_no": "T012",
+      "full_name": "Зимина Елена Алексеевна"
+    },
+    {
+      "id": {
+        "$oid": "8cbdee96d6762e96aceedecb"
+      },
+      "teacher_no": "T013",
+      "full_name": "Рябов Андрей Алексеевич"
+    },
+    {
+      "id": {
+        "$oid": "9c0220ae635bf8dfd2f122f3"
+      },
+      "teacher_no": "T014",
+      "full_name": "Шилова Людмила Игоревна"
+    },
+    {
+      "id": {
+        "$oid": "4d2a981dfed365cd7d7d808a"
+      },
+      "teacher_no": "T015",
+      "full_name": "Харитонов Виктор Владимирович"
+    },
+    {
+      "id": {
+        "$oid": "de9af9a3e3ec49589b5a263f"
+      },
+      "teacher_no": "T016",
+      "full_name": "Чистяков Лев Андреевич"
+    },
+    {
+      "id": {
+        "$oid": "0cb90c683b964e4a3c8dc25b"
+      },
+      "teacher_no": "T017",
+      "full_name": "Гусев Владислав Константинович"
+    },
+    {
+      "id": {
+        "$oid": "44c5c47912591f66f4975f70"
+      },
+      "teacher_no": "T018",
+      "full_name": "Устинов Ярослав Алексеевич"
+    },
+    {
+      "id": {
+        "$oid": "84cd42cbab1f493f1a75b5a1"
+      },
+      "teacher_no": "T019",
+      "full_name": "Ермакова Кира Олеговна"
+    },
+    {
+      "id": {
+        "$oid": "acdea892438f0f393a0b532b"
+      },
+      "teacher_no": "T020",
+      "full_name": "Цветкова Алёна Павловна"
+    }
+  ]
+}

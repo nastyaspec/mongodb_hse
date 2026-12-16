@@ -1,0 +1,158 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "hse_academic.demo_6b216708d2b9074134250ed1",
+    "parsedQuery": {
+      "$and": [
+        {
+          "offering_id": {
+            "$eq": {
+              "$oid": "87d128976aefc06970e12b01"
+            }
+          }
+        },
+        {
+          "student_id": {
+            "$eq": {
+              "$oid": "395a869a9598d8afaf9324cc"
+            }
+          }
+        }
+      ]
+    },
+    "indexFilterSet": false,
+    "queryHash": "0601E107",
+    "planCacheShapeHash": "0601E107",
+    "planCacheKey": "FDFF02C9",
+    "optimizationTimeMillis": 0,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "FETCH",
+      "inputStage": {
+        "stage": "IXSCAN",
+        "keyPattern": {
+          "offering_id": 1,
+          "student_id": 1
+        },
+        "indexName": "ix_sheet",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+          "offering_id": [],
+          "student_id": []
+        },
+        "isUnique": false,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+          "offering_id": [
+            "[ObjectId('87d128976aefc06970e12b01'), ObjectId('87d128976aefc06970e12b01')]"
+          ],
+          "student_id": [
+            "[ObjectId('395a869a9598d8afaf9324cc'), ObjectId('395a869a9598d8afaf9324cc')]"
+          ]
+        }
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 1,
+    "executionTimeMillis": 0,
+    "totalKeysExamined": 1,
+    "totalDocsExamined": 1,
+    "executionStages": {
+      "isCached": false,
+      "stage": "FETCH",
+      "nReturned": 1,
+      "executionTimeMillisEstimate": 0,
+      "works": 2,
+      "advanced": 1,
+      "needTime": 0,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "docsExamined": 1,
+      "alreadyHasObj": 0,
+      "inputStage": {
+        "stage": "IXSCAN",
+        "nReturned": 1,
+        "executionTimeMillisEstimate": 0,
+        "works": 2,
+        "advanced": 1,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 0,
+        "restoreState": 0,
+        "isEOF": 1,
+        "keyPattern": {
+          "offering_id": 1,
+          "student_id": 1
+        },
+        "indexName": "ix_sheet",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+          "offering_id": [],
+          "student_id": []
+        },
+        "isUnique": false,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+          "offering_id": [
+            "[ObjectId('87d128976aefc06970e12b01'), ObjectId('87d128976aefc06970e12b01')]"
+          ],
+          "student_id": [
+            "[ObjectId('395a869a9598d8afaf9324cc'), ObjectId('395a869a9598d8afaf9324cc')]"
+          ]
+        },
+        "keysExamined": 1,
+        "seeks": 1,
+        "dupsTested": 0,
+        "dupsDropped": 0
+      }
+    }
+  },
+  "queryShapeHash": "A352E8B01A6E0D5B1EDDC7AF3F48F617344A92E79283AE42E01091E532097E85",
+  "command": {
+    "find": "demo_6b216708d2b9074134250ed1",
+    "filter": {
+      "student_id": {
+        "$oid": "395a869a9598d8afaf9324cc"
+      },
+      "offering_id": {
+        "$oid": "87d128976aefc06970e12b01"
+      }
+    },
+    "hint": "ix_sheet",
+    "$db": "hse_academic"
+  },
+  "serverInfo": {
+    "host": "4986ea77d821",
+    "port": 27017,
+    "version": "8.0.40",
+    "gitVersion": "64a02417d09c0fed482bc8ac72ac57125884961e"
+  },
+  "serverParameters": {
+    "internalQueryFacetBufferSizeBytes": 104857600,
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+    "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryMaxAddToSetBytes": 104857600,
+    "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1
+}

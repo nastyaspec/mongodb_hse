@@ -1,0 +1,16 @@
+NAME                           IMAGE       COMMAND                  SERVICE   CREATED         STATUS                   PORTS
+hseclean262ce5857549-mongo-1   mongo:8.0   "docker-entrypoint.s…"   mongo     6 seconds ago   Up 5 seconds (healthy)   27017/tcp
+{
+  version: '8.0.40',
+  ping: {
+    ok: 1
+  },
+  roles: [
+    {
+      role: 'readWrite',
+      db: 'hse_academic_records'
+    }
+  ],
+  collections: []
+}
+["mongo@sha256:a41c17abd625b1417858c7c316906cf295f219a8d2fa19340b96be04b3233908"]
